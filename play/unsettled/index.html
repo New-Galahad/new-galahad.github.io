@@ -10,18 +10,23 @@
 <body>
 <header id="bar"></header>
 <main>
-  <section id="houseWrap"><div id="house" dir="ltr"></div></section>
-  <p id="status" role="status" aria-live="polite"></p>
-  <div id="actions"></div>
-  <section id="panel"></section>
+  <section id="stage" dir="ltr"><canvas id="view" aria-hidden="true"></canvas><div id="rooms"></div><div id="people" aria-hidden="true"></div></section>
+  <div id="side">
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="actions"></div>
+    <div id="list"></div>
+    <section id="panel"></section>
+  </div>
 </main>
 <dialog id="sheet"></dialog>
 <script src="lang/en.js"></script>
 <script src="lang/fr.js"></script>
 <script src="lang/ar.js"></script>
 <script src="lang/hi.js"></script>
+<script src="vendor/three.js"></script>
 <script src="src/sim.js"></script>
 <script src="src/art.js"></script>
+<script src="src/view3d.js"></script>
 <script src="src/ui.js"></script>
 </body>
 </html>

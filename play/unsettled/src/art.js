@@ -2,7 +2,12 @@
 (function () {
   const svg = (body, box) => `<svg viewBox="${box || '0 0 48 48'}" aria-hidden="true" focusable="false">${body}</svg>`;
   window.Art = {
+    house: svg('<path d="M4 24L24 6l20 18z" class="o2"/><rect x="9" y="24" width="30" height="19" class="o1"/><rect x="20" y="30" width="8" height="13" class="o3"/>'),
+    wisp: svg('<path d="M24 5c3 9 13 13 13 24a13 13 0 0 1-26 0c0-7 5-9 6-15 3 2 4 4 4 7 3-4 4-9 3-16z" class="w"/>'),
     object: {
+      dollhouse: svg('<path d="M5 22L24 5l19 17z" class="o2"/><rect x="9" y="22" width="30" height="21" class="o1"/><rect x="14" y="27" width="7" height="7" class="o3"/><rect x="27" y="27" width="7" height="7" class="o3"/>'),
+      bookcase: svg('<rect x="7" y="5" width="34" height="38" rx="2" class="o1"/><path d="M11 9h26v9H11zM11 21h26v9H11zM11 33h26v7H11z" class="o3"/><path d="M15 9v9M20 9v9M27 9v9M17 21v9M24 21v9M31 21v9" class="line"/>'),
+      trunk: svg('<path d="M6 24a10 12 0 0 1 10-12h16a10 12 0 0 1 10 12z" class="o2"/><rect x="6" y="24" width="36" height="17" rx="2" class="o1"/><rect x="21" y="21" width="6" height="8" class="o3"/>'),
       bed: svg('<rect x="9" y="5" width="30" height="38" rx="3" class="o1"/><rect x="13" y="8" width="22" height="9" rx="3" class="o3"/><path d="M9 22h30v18a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z" class="o2"/>'),
       mirror: svg('<ellipse cx="24" cy="24" rx="14" ry="19" class="o1"/><ellipse cx="24" cy="24" rx="10" ry="15" class="o3"/><path d="M19 30l9-13" class="line"/>'),
       clock: svg('<rect x="12" y="4" width="24" height="40" rx="3" class="o1"/><circle cx="24" cy="16" r="8" class="o3"/><path d="M24 11v5l4 3" class="line"/><circle cx="24" cy="35" r="4" class="o2"/>'),
