@@ -1,0 +1,25 @@
+// All drawings are simple shapes written by hand in code. Every kind has its own outline, so colour is never the only clue.
+(function () {
+  const svg = (body, box) => `<svg viewBox="${box || '0 0 48 48'}" aria-hidden="true" focusable="false">${body}</svg>`;
+  window.Art = {
+    object: {
+      bed: svg('<rect x="9" y="5" width="30" height="38" rx="3" class="o1"/><rect x="13" y="8" width="22" height="9" rx="3" class="o3"/><path d="M9 22h30v18a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3z" class="o2"/>'),
+      mirror: svg('<ellipse cx="24" cy="24" rx="14" ry="19" class="o1"/><ellipse cx="24" cy="24" rx="10" ry="15" class="o3"/><path d="M19 30l9-13" class="line"/>'),
+      clock: svg('<rect x="12" y="4" width="24" height="40" rx="3" class="o1"/><circle cx="24" cy="16" r="8" class="o3"/><path d="M24 11v5l4 3" class="line"/><circle cx="24" cy="35" r="4" class="o2"/>'),
+      stove: svg('<rect x="7" y="7" width="34" height="34" rx="3" class="o1"/><circle cx="17" cy="17" r="6" class="o2"/><circle cx="31" cy="17" r="6" class="o2"/><circle cx="17" cy="31" r="6" class="o2"/><circle cx="31" cy="31" r="6" class="o2"/>'),
+      portrait: svg('<rect x="8" y="5" width="32" height="38" rx="2" class="o1"/><rect x="13" y="10" width="22" height="28" class="o3"/><circle cx="24" cy="20" r="5" class="o2"/><path d="M15 38c0-8 4-11 9-11s9 3 9 11z" class="o2"/>'),
+      piano: svg('<path d="M6 40V16C6 8 14 5 22 8s6 12 20 12v20z" class="o1"/><rect x="6" y="33" width="36" height="8" class="o3"/><path d="M12 33v5M18 33v5M24 33v5M30 33v5M36 33v5" class="line"/>')
+    },
+    ghost: {
+      murmur: svg('<path d="M10 42V22a14 14 0 0 1 28 0v20l-5-4-4 4-5-4-5 4-4-4z" class="g"/><circle cx="19" cy="21" r="2.5" class="e"/><circle cx="29" cy="21" r="2.5" class="e"/><path d="M19 29q5 4 10 0" class="el"/>'),
+      knocker: svg('<path d="M8 42V14h32v28l-6-4-5 4-5-4-5 4-5-4z" class="g"/><circle cx="18" cy="23" r="3" class="e"/><circle cx="30" cy="23" r="3" class="e"/><rect x="18" y="30" width="12" height="4" class="e"/>'),
+      chill: svg('<path d="M24 4l16 38-7-4-4 5-5-5-5 5-4-5-7 4z" class="g"/><circle cx="20" cy="26" r="2.5" class="e"/><circle cx="28" cy="26" r="2.5" class="e"/><path d="M20 33h8" class="el"/>'),
+      shade: svg('<path d="M24 3c14 6 17 20 14 40l-6-6-8 7-8-7-6 6C7 23 10 9 24 3z" class="g"/><path d="M14 20l8 5M34 20l-8 5" class="el"/><ellipse cx="24" cy="33" rx="4" ry="5" class="e"/>')
+    },
+    person: {
+      mover: svg('<ellipse cx="24" cy="28" rx="17" ry="11" class="p1"/><rect x="14" y="12" width="20" height="20" rx="4" class="p2"/><path d="M14 16h20" class="pl"/>'),
+      sceptic: svg('<ellipse cx="24" cy="28" rx="17" ry="11" class="p1"/><circle cx="24" cy="22" r="11" class="p2"/><circle cx="19" cy="22" r="4" class="pg"/><circle cx="29" cy="22" r="4" class="pg"/>'),
+      cleanser: svg('<ellipse cx="24" cy="28" rx="17" ry="11" class="p1"/><path d="M24 8l12 22H12z" class="p2"/><circle cx="24" cy="24" r="3" class="pg"/>')
+    }
+  };
+})();
