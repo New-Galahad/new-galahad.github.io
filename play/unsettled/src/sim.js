@@ -9,12 +9,14 @@
   const NEXT = ROOMS.map((_, i) => [i - 3, i + 3, i % 3 ? i - 1 : -1, i % 3 < 2 ? i + 1 : -1].filter(j => j >= 0 && j < 9));
   const DOOR = 7, NIGHTS = 5, OPEN_COST = { 1: 160, 0: 420, 2: 950 };
 
+  // base is where a kind starts out: fright, speed, grip. Every ghost is rolled from it, so no two are quite alike.
   const GHOSTS = {
-    murmur:  { cost: 25, scare: 16, wait: 5,  hum: 4, likes: ['mirror', 'portrait', 'bookcase'] },
-    knocker: { cost: 35, scare: 13, wait: 6,  hum: 2, likes: ['piano', 'stove', 'trunk'] },
-    chill:   { cost: 45, scare: 11, wait: 7,  hum: 3, likes: ['bed', 'mirror', 'dollhouse'] },
-    shade:   { cost: 70, scare: 34, wait: 11, hum: 0, likes: ['clock', 'portrait', 'trunk'] }
+    murmur:  { cost: 25, scare: 16, wait: 5,  hum: 4, base: [2, 3, 1] },
+    knocker: { cost: 30, scare: 13, wait: 6,  hum: 2, base: [2, 1, 3] },
+    chill:   { cost: 32, scare: 11, wait: 7,  hum: 3, base: [1, 2, 3] },
+    shade:   { cost: 40, scare: 34, wait: 11, hum: 0, base: [4, 1, 1] }
   };
+  const STATS = ['fright', 'speed', 'grip'], KNACKS = ['loner', 'friendly', 'nightowl', 'showoff', 'patient', 'restless'], NAMES = 24, ROSTER = 12, CALLERS = 3;
   const TYPES = Object.keys(GHOSTS);
   // What a ghost can make each object do. scare 0 means the trick helps in another way.
   const TRICKS = {
@@ -25,7 +27,7 @@
   const BOONS = ['echo', 'frost', 'quick', 'loud', 'heavy', 'greedy', 'wisps', 'dark', 'grip', 'keen'];
   const TWISTS = ['plain', 'crowd', 'brave', 'blackout', 'bells'];
   const NERVE = { mover: 35, sceptic: 55, cleanser: 43 };
-  const GROW = { nerve: 1.24, pay: 1.12, level: 1.5, house: 1.6 }, DAWN = 60, LIVES = 3, STEP = 2.2, HUM_EVERY = 3, CHAIN_TIME = 6;
+  const GROW = { nerve: 1.24, pay: 1.12, invest: 1.16, house: 1.6 }, DAWN = 60, LIVES = 3, STEP = 2.2, HUM_EVERY = 3, CHAIN_TIME = 6;
 
   function rng(seed) {
     let a = seed >>> 0;
@@ -38,37 +40,80 @@
   }
 
   function create(seed, saved) {
-    const g = { rand: rng(seed || 1), phase: 'home', run: 0, rank: 1, wins: 0, dread: 45, presence: 1, open: ROOMS.map((_, i) => i > 2), book: {}, ghosts: [], nextId: 1, events: [] };
-    if (saved && saved.v === 2) for (const k of ['run', 'rank', 'wins', 'dread', 'presence', 'open', 'nextId', 'book']) if (saved[k] !== undefined) g[k] = saved[k];
-    if (saved && saved.v === 2) g.ghosts = saved.ghosts.map(x => fresh(x)); else recruitFree(g, 'murmur', DOOR);
+    const g = { rand: rng(seed || 1), phase: 'home', run: 0, rank: 1, wins: 0, dread: 45, presence: 1, open: ROOMS.map((_, i) => i > 2), book: {}, ghosts: [], callers: [], nextId: 1, events: [] };
+    const old = saved && saved.v === 2 ? older(g, saved) : saved && saved.v === 3 ? saved : null;
+    if (old) { for (const k of ['run', 'rank', 'wins', 'dread', 'presence', 'open', 'nextId', 'book', 'callers']) if (old[k] !== undefined) g[k] = old[k]; g.ghosts = old.ghosts.map(fresh); }
+    else g.ghosts.push(fresh({ id: g.nextId++, type: 'murmur', name: 0, stats: { fright: 2, speed: 3, grip: 2 }, spent: 0, paid: 0, loves: [7, 4], hates: 6, knack: 'restless', room: DOOR }));
     clearRun(g);
     g.twist = pick(g, TWISTS.slice(0, g.rank < 2 ? 1 : TWISTS.length));
+    if (!g.callers.length) newCallers(g);
+    if (old && old.mid) resume(g, old);
     return g;
   }
-  const fresh = x => ({ id: x.id, type: x.type, level: x.level, room: x.room, home: x.room, post: x.room, wait: 0, trick: 0, hum: 0, quiet: false, travel: 0, busy: 0 });
+  const fresh = x => ({ id: x.id, type: x.type, name: x.name, stats: Object.assign({}, x.stats), spent: x.spent, paid: x.paid, loves: x.loves, hates: x.hates, knack: x.knack, room: x.room, home: x.room, post: x.room, wait: 0, trick: 0, hum: 0, quiet: false, travel: 0, busy: 0, todo: false });
+  // Houses from the version before this one had levels in place of stats.
+  function older(g, saved) {
+    return Object.assign({}, saved, { ghosts: saved.ghosts.map(x => {
+      const y = roll(g, x.type, 0, saved.ghosts.map(o => o.name)), n = x.level - 1; y.id = x.id; y.room = x.room;
+      STATS.forEach((k, i) => { y.stats[k] += Math.floor((n + 2 - i) / 3) + (i ? 0 : Math.floor(n / 3)); }); y.spent = n; y.paid = GHOSTS[x.type].cost; x.name = y.name; return y;
+    }) });
+  }
+  function roll(g, type, extra, used) {
+    const stats = {}; STATS.forEach((k, i) => { stats[k] = GHOSTS[type].base[i]; });
+    for (let i = 0; i < 1 + extra; i++) stats[pick(g, STATS)]++;
+    const free = [...Array(NAMES).keys()].filter(n => !used.includes(n)), rooms = ROOMS.map((_, i) => i), loves = [];
+    while (loves.length < 2) loves.push(rooms.splice(Math.floor(g.rand() * rooms.length), 1)[0]);
+    return { id: 0, type, name: pick(g, free), stats, spent: 0, paid: 0, loves, hates: pick(g, rooms), knack: pick(g, KNACKS), room: -1 };
+  }
+  // Three ghosts wait in the garden. New ones come after every run, and later ones arrive stronger.
+  function newCallers(g) {
+    g.callers = []; const used = g.ghosts.map(x => x.name);
+    for (let i = 0; i < CALLERS; i++) { const c = roll(g, pick(g, TYPES), Math.floor(g.rand() * 3) + Math.floor(g.rank / 3), used); used.push(c.name); g.callers.push(c); }
+  }
+  const points = x => STATS.reduce((n, k) => n + x.stats[k], 0);
   function clearRun(g) {
     Object.assign(g, { night: 1, objects: ROOMS.map((_, i) => g.open[i]), boons: {}, offer: [], people: [], queue: [], wisps: [], moved: {}, argue: null, calm: false, time: 0, dark: 0, darkLeft: 0, shut: 0, uneasy: 0, earned: 0, runEarned: 0, lostTonight: 0, last: null });
     for (const x of g.ghosts) { x.room = x.post = x.home; x.quiet = false; x.travel = 0; }
   }
-  const save = g => ({ v: 2, run: g.run, rank: g.rank, wins: g.wins, dread: g.dread, presence: g.presence, open: g.open, book: g.book, nextId: g.nextId, ghosts: g.ghosts.map(x => ({ id: x.id, type: x.type, level: x.level, room: x.home })) });
+  function save(g) {
+    const keep = { v: 3, ghosts: g.ghosts.map(x => ({ id: x.id, type: x.type, name: x.name, stats: x.stats, spent: x.spent, paid: x.paid, loves: x.loves, hates: x.hates, knack: x.knack, room: x.home, post: x.post })) };
+    for (const k of ['run', 'rank', 'wins', 'dread', 'presence', 'open', 'nextId', 'book', 'callers', 'twist']) keep[k] = g[k];
+    if (g.phase === 'day' || g.phase === 'boon') keep.mid = { phase: g.phase, night: g.night, objects: g.objects, boons: g.boons, offer: g.offer, runEarned: g.runEarned };
+    return JSON.parse(JSON.stringify(keep));
+  }
+  function resume(g, old) { Object.assign(g, old.mid); g.twist = old.twist; old.ghosts.forEach((x, i) => { g.ghosts[i].room = g.ghosts[i].post = x.post; }); }
 
   const pick = (g, list) => list[Math.floor(g.rand() * list.length)];
   const emit = (g, name, data) => g.events.push(Object.assign({ name }, data));
   const has = (g, boon) => g.boons[boon] || 0;
   const ghostIn = (g, room) => g.ghosts.find(x => x.room === room) || null;
   const calmTime = g => g.phase === 'home' || g.phase === 'day';
-  const likes = (x, room) => room >= 0 && GHOSTS[x.type].likes.includes(OBJECTS[room]);
+  const likes = (x, room) => x.loves.includes(room);
 
-  const recruitCost = (g, type) => Math.round(GHOSTS[type].cost * Math.pow(1.7, g.ghosts.length - 1));
-  const levelCost = x => Math.round(GHOSTS[x.type].cost * 0.9 * Math.pow(GROW.level, x.level - 1));
+  const recruitCost = (g, c) => Math.round(GHOSTS[c.type].cost * points(c) / 7 * Math.pow(1.4, g.ghosts.length - 1) * Math.pow(1.06, g.rank - 1));
+  const investCost = x => Math.round(14 * Math.pow(GROW.invest, x.spent));
   const presenceCost = g => Math.round(60 * Math.pow(GROW.house, g.presence - 1));
   const reclaimCost = g => Math.round(22 * Math.pow(GROW.pay, g.rank - 1));
-  const power = (g, x) => Math.pow(1.13, x.level - 1) * Math.pow(1.09, g.presence - 1) * (likes(x, x.room) ? 1.3 : 1) * (1 + 0.25 * has(g, 'loud'));
+  const refund = x => Math.round(x.paid * 0.5);
+  // How a ghost feels about where it is and who is about.
+  function mood(g, x, crowd) {
+    const near = NEXT[x.room < 0 ? DOOR : x.room].filter(r => ghostIn(g, r)).length;
+    const knack = x.knack === 'loner' ? (near ? 1 : 1.3) : x.knack === 'friendly' ? 1 + 0.1 * near : x.knack === 'nightowl' ? (g.dark > 0 ? 1.6 : 1) : x.knack === 'showoff' ? 1 + 0.2 * Math.max(0, (crowd || 1) - 1) : 1;
+    return knack * (likes(x, x.room) ? 1.3 : x.hates === x.room ? 0.75 : 1);
+  }
+  const strength = (g, x, stat, crowd) => Math.pow(1.12, x.stats[stat] - 2) * Math.pow(1.09, g.presence - 1) * mood(g, x, crowd) * (1 + 0.25 * has(g, 'loud'));
+  const power = (g, x, crowd) => strength(g, x, 'fright', crowd), hold = (g, x, crowd) => strength(g, x, 'grip', crowd);
+  const scareWait = (g, x) => GHOSTS[x.type].wait * Math.max(0.4, Math.pow(0.95, x.stats.speed - 2)) * Math.pow(0.8, has(g, 'quick'));
+  const trickWait = (g, x, room) => TRICKS[OBJECTS[room]].wait * Math.max(0.5, Math.pow(0.97, x.stats.grip - 2)) * Math.pow(0.75, has(g, 'grip'));
 
   function pay(g, cost) { if (!calmTime(g) || g.dread < cost) return false; g.dread -= cost; return true; }
-  function recruitFree(g, type, room) { const x = fresh({ id: g.nextId++, type, level: 1, room }); g.ghosts.push(x); return x; }
-  function recruit(g, type) { return g.ghosts.length < ROOMS.length && pay(g, recruitCost(g, type)) ? recruitFree(g, type, -1) : null; }
-  function strengthen(g, id) { const x = g.ghosts.find(y => y.id === id); if (!x || !pay(g, levelCost(x))) return false; x.level++; return true; }
+  function recruit(g, k) {
+    const c = g.callers[k]; if (!c || g.ghosts.length >= ROSTER) return null;
+    const cost = recruitCost(g, c); if (!pay(g, cost)) return null;
+    g.callers[k] = null; const x = fresh(c); x.id = g.nextId++; x.paid = cost; g.ghosts.push(x); return x;
+  }
+  function invest(g, id, stat) { const x = g.ghosts.find(y => y.id === id), cost = x && investCost(x); if (!x || !STATS.includes(stat) || !pay(g, cost)) return false; x.stats[stat]++; x.spent++; x.paid += cost; return true; }
+  function letGo(g, id) { const x = g.ghosts.find(y => y.id === id); if (!calmTime(g) || !x || g.ghosts.length < 2) return false; g.dread += refund(x); g.ghosts = g.ghosts.filter(y => y !== x); return true; }
   function deepen(g) { if (!pay(g, presenceCost(g))) return false; g.presence++; return true; }
   function openRoom(g, room) { if (g.open[room] || !pay(g, OPEN_COST[room])) return false; g.open[room] = true; g.objects[room] = true; return true; }
   function reclaim(g, room) { if (!g.open[room] || g.objects[room] || !pay(g, reclaimCost(g))) return false; g.objects[room] = true; return true; }
@@ -100,7 +145,7 @@
     g.phase = 'night';
     Object.assign(g, { time: 0, sunrise: false, people: [], wisps: [], moved: {}, argue: null, nextArgue: 8 + 8 * g.rand(), calm: false, nextWisp: 4, lostTonight: 0, earned: 0, shut: 0, uneasy: 0, dark: g.twist === 'blackout' ? 10 : 0, darkLeft: 1 + has(g, 'dark') });
     g.queue = crew(g).map((kind, i) => ({ kind, at: 1 + i * 3.6 })); g.arrivals = g.queue.length;
-    for (const x of g.ghosts) Object.assign(x, { wait: 0, trick: 0, hum: 0, quiet: false, travel: 0, busy: 0, ride: false, rode: false });
+    for (const x of g.ghosts) Object.assign(x, { wait: 0, trick: 0, hum: 0, quiet: false, travel: 0, busy: 0, todo: false, ride: false, rode: false });
     return true;
   }
 
@@ -177,10 +222,11 @@
   // Things a player does at night. All of them are "choose a room".
   function haunt(g, room) {
     const x = awake(g, room); if (!x || x.wait > 0) return false;
-    x.wait = GHOSTS[x.type].wait * Math.pow(0.8, has(g, 'quick'));
+    x.wait = scareWait(g, x);
     emit(g, 'haunt', { room, type: x.type });
-    for (const p of inRoom(g, room)) {
-      frighten(g, p, GHOSTS[x.type].scare * power(g, x), x.type);
+    const crowd = inRoom(g, room);
+    for (const p of crowd) {
+      frighten(g, p, GHOSTS[x.type].scare * power(g, x, crowd.length) * (x.knack === 'patient' && p.moment > 0 ? 1.4 : 1), x.type);
       if (p.state === 'flee') continue;
       if (x.type === 'chill') p.stun = 3.5 + 2 * has(g, 'frost');
       if (x.type === 'knocker') {
@@ -196,26 +242,26 @@
     const p = g.phase === 'night' && !g.sunrise ? carrier(g, room) : null; if (!p || p.shaken > 0) return false;
     const x = ghostIn(g, p.carry), thing = p.carry; p.shakes++; p.shaken = 1.4; p.stun = 1.1;
     emit(g, 'shaken', { room, object: thing, id: p.id });
-    frighten(g, p, 8 * power(g, x), 'thing', OBJECTS[thing]);
+    frighten(g, p, 8 * hold(g, x), 'thing', OBJECTS[thing]);
     x.rode = true;
     if (p.state !== 'flee' && p.shakes > 1) { putBack(g, p); aim(g, p); }
     return true;
   }
   function possess(g, room) {
     const x = awake(g, room), thing = OBJECTS[room]; if (!x || x.trick > 0 || !g.objects[room]) return false;
-    const spec = TRICKS[thing], here = inRoom(g, room), hit = p => frighten(g, p, spec.scare * power(g, x), 'thing', thing);
+    const spec = TRICKS[thing], here = inRoom(g, room), hit = p => frighten(g, p, spec.scare * hold(g, x, here.length), 'thing', thing);
     // With nobody watching, the furniture moves. The next person in finds it.
-    if (!here.length && SETS.includes(thing)) { if (g.moved[room]) return false; g.moved[room] = 20 * power(g, x); x.trick = spec.wait * Math.pow(0.75, has(g, 'grip')); x.busy = 1.6; emit(g, 'moved', { room, type: x.type }); return true; }
+    if (!here.length && SETS.includes(thing)) { if (g.moved[room]) return false; g.moved[room] = 20 * hold(g, x); x.trick = trickWait(g, x, room); x.busy = 1.6; emit(g, 'moved', { room, type: x.type }); return true; }
     if (thing === 'trunk') {
       const p = here.filter(o => o.fear >= o.nerve * 0.5).sort((a, b) => b.nerve - a.nerve)[0];
       if (!p) return false;
       frighten(g, p, p.nerve, 'thing', thing);
     }
-    x.trick = spec.wait * Math.pow(0.75, has(g, 'grip')); x.busy = 1.6;
+    x.trick = trickWait(g, x, room); x.busy = 1.6;
     emit(g, 'possess', { room, type: x.type, thing });
     if (thing === 'piano') for (const p of g.people) if (p.state !== 'flee' && p.state !== 'leave' && p.carry < 0 && NEXT[room].includes(p.room)) Object.assign(p, { target: room, state: 'walk', lured: true, job: 0, move: STEP * 0.6 });
     if (thing === 'stove') here.forEach(p => { p.job = 0; hit(p); });
-    if (thing === 'mirror') here.forEach(p => frighten(g, p, spec.scare * power(g, x) * (here.length === 1 ? 2 : 1), 'thing', thing));
+    if (thing === 'mirror') here.forEach(p => frighten(g, p, spec.scare * hold(g, x, here.length) * (here.length === 1 ? 2 : 1), 'thing', thing));
     if (thing === 'bed') here.forEach(p => { hit(p); if (p.state !== 'flee') p.stun = 5 + 2 * has(g, 'frost'); });
     if (thing === 'clock') g.people.forEach(hit);
     if (thing === 'portrait') g.shut = 7;
@@ -223,12 +269,13 @@
     if (thing === 'bookcase') here.forEach(hit);
     return true;
   }
-  function send(g, from, to) {
+  // then: possess the object there on arrival
+  function send(g, from, to, then) {
     const x = awake(g, from); if (!x || from === to || !g.objects[to]) return false;
     const other = ghostIn(g, to); if (other && (other.quiet || other.travel > 0)) return false;
     const far = Math.max(1, route(g, from, to).length);
-    x.room = to; x.travel = 0.7 * far;
-    if (other) { other.room = from; other.travel = 0.7 * far; }
+    const quick = x.knack === 'restless' ? 0.5 : 1; x.room = to; x.travel = 0.7 * far * quick; x.todo = !!then; if (x.knack === 'restless') x.wait = 0;
+    if (other) { other.room = from; other.travel = 0.7 * far; other.todo = false; }
     emit(g, 'sent', { from, room: to, type: x.type });
     return true;
   }
@@ -311,6 +358,7 @@
     for (const x of g.ghosts) {
       if (x.room < 0) continue;
       for (const k of ['wait', 'trick', 'travel', 'busy']) x[k] = Math.max(0, x[k] - dt);
+      if (x.todo && x.travel <= 0) { x.todo = false; possess(g, x.room); }
       const hum = GHOSTS[x.type].hum;
       if (x.quiet || !hum || x.travel > 0) continue;
       x.hum += dt;
@@ -331,7 +379,7 @@
       const won = held, before = g.rank;
       if (won) { g.rank++; g.wins++; }
       const last = { won, earned: g.runEarned, rank: before, run: g.run };
-      clearRun(g); g.phase = 'home'; g.last = last;
+      clearRun(g); g.phase = 'home'; g.last = last; newCallers(g);
       g.twist = pick(g, TWISTS.slice(0, g.rank < 2 ? 1 : TWISTS.length));
       emit(g, 'runOver', last);
     } else {
@@ -345,7 +393,8 @@
     return true;
   }
 
-  const api = { GROW, KINDS: Object.keys(NERVE), PAGES: Object.keys(NERVE).flatMap(k => [...TYPES, ...OBJECTS].map(w => k + ':' + w)), LIVES, missing, ROOMS, OBJECTS, NEXT, DOOR, NIGHTS, OPEN_COST, GHOSTS, TYPES, TRICKS, BOONS, TWISTS, create, save, recruit, strengthen, deepen, openRoom, reclaim, place, startNight,
-    haunt, possess, shake, carrier, send, gather, lightsOut, tick, takeBoon, ghostIn, awake, recruitCost, levelCost, presenceCost, reclaimCost, likes, route };
+  const api = { GROW, KINDS: Object.keys(NERVE), PAGES: Object.keys(NERVE).flatMap(k => [...TYPES, ...OBJECTS].map(w => k + ':' + w)), LIVES, missing, ROOMS, OBJECTS, NEXT, DOOR, NIGHTS, OPEN_COST, GHOSTS, TYPES, STATS, KNACKS, NAMES, ROSTER, TRICKS, BOONS, TWISTS,
+    create, save, recruit, invest, letGo, deepen, openRoom, reclaim, place, startNight, haunt, possess, shake, carrier, send, gather, lightsOut, tick, takeBoon, ghostIn, awake,
+    recruitCost, investCost, presenceCost, reclaimCost, refund, points, mood, scareWait, trickWait, likes, route };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Sim = api;
 })(typeof window !== 'undefined' ? window : globalThis);

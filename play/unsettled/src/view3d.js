@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const C = { floor: [0x8a6a4a, 0x6f5a78], closed: 0x1d1a28, wall: 0x7d6f9e, top: 0xcfc2ea, wood: 0xa9744f, dark: 0x6d472f, cloth: 0x8a63c4, pale: 0xefe4d2, metal: 0x59606e, glass: 0xaee6ff, gold: 0xffcf5c, ghost: 0xc9f1ff, ink: 0x15222c, skin: 0xf0c8a0, coat: 0xe08a3c };
-  const SIZE = 4, UP = 0.75, TALL = 2.1;
+  const GARDEN = [-3.6, 0, 3.6], SIZE = 4, UP = 0.75, TALL = 2.1;
 
   window.View3D = function (canvas, S) {
     const T = window.THREE; if (!T) return null;
@@ -65,8 +65,8 @@
     let shell = null, shellKey = ''; const things = [], floors = [], lamps = [], ghosts = new Map(), people = new Map(), wisps = new Map(), shake = new Array(9).fill(0), glow = new Array(9).fill(0);
     function build(open) {
       if (shell) scene.remove(shell); shell = new T.Group(); scene.add(shell); lamps.length = 0;
-      box(shell, 60, .1, 60, 0x223028, 0, -.26, 0); box(shell, 1.7, .06, 3.4, 0x6f6a78, 0, -.18, 7.8);
-      for (const [x, z, h] of [[-3.4, 6.9, .7], [-4.7, 7.1, .55], [3.7, 7, .75], [5.1, 6.9, .5]]) { box(shell, .6, h, .18, 0x7a7f92, x, h / 2 - .2, z); const t = tube(shell, .3, .3, .18, 0x7a7f92, x, h - .2, z); t.rotation.x = Math.PI / 2; }
+      box(shell, 60, .1, 60, 0x223028, 0, -.26, 0); box(shell, 1.7, .06, 5, 0x6f6a78, 0, -.18, 8.6);
+      for (const [x, z, h] of [[-2.2, 7, .6], [-5.3, 7.1, .5], [2.2, 7, .65], [5.4, 7, .45]]) { box(shell, .6, h, .18, 0x7a7f92, x, h / 2 - .2, z); const t = tube(shell, .3, .3, .18, 0x7a7f92, x, h - .2, z); t.rotation.x = Math.PI / 2; }
       for (let i = 0; i < 9; i++) {
         const [x, z] = mid(i), f = new T.MeshLambertMaterial({ color: open[i] ? C.floor[i % 2] : C.closed }); floors[i] = f; box(shell, SIZE, .2, SIZE, f, x, -.1, z);
         if (open[i]) { const g = new T.Group(); make[S.OBJECTS[i]](g); g.position.set(x - .95, 0, z - .95); shell.add(g); things[i] = g; box(shell, 2.3, .03, 1.3, [0x9c3f55, 0x33698a, 0x4f7a4a][(i * 2 + 1) % 3], x + .3, .015, z + .75); const l = pool(2.3, 0xff9a45); l.position.set(x - .1, .05, z); shell.add(l); lamps.push(l); }
@@ -85,17 +85,23 @@
     const spot = (room, id) => { const [x, z] = mid(room); return [x - 1.15 + ((id * 7) % 4) * .78, z + .65 + ((id * 5) % 3) * .4]; };
     const v = new T.Vector3();
     function project(x, y, z) { v.set(x, y, z).project(cam); return [(v.x + 1) * 50, (1 - v.y) * 50]; }
-    let clock = 0, first = true;
+    let clock = 0, first = true, aim = { room: -1, object: false }; const waiting = [];
 
     return {
-      resize(w, h) {
-        gl.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); const ends = [[-6.2, 0, 6.2], [6.2, 0, 6.2], [0, 0, 7.4], [-6.2, TALL, -6.1], [6.2, TALL, -6.1]]; let mid = 0;
-        for (let d = 14; d < 70; d += .5) { // Step back until the whole house fits, whatever shape the screen is.
-          let p; for (let n = 0; n < 4; n++) { cam.position.set(0, d * .76, mid + d * .65); cam.lookAt(0, 0, mid); cam.updateMatrixWorld(); p = ends.map(e => project(...e)); mid += (Math.max(...p.map(q => q[1])) + Math.min(...p.map(q => q[1])) - 100) * d * .004; }
-          if (p.every(q => q[0] > 1 && q[0] < 99 && q[1] > 1.5 && q[1] < 98.5)) break;
+      // The picture fills the screen. pad is how much of each side the controls cover, so the house sits in the clear part.
+      resize(w, h, pad) {
+        gl.setSize(w, h, false); const iw = Math.max(120, w - pad.l - pad.r), ih = Math.max(120, h - pad.t - pad.b), tall = iw / ih < 1.05, up = tall ? .88 : .78, back = tall ? .48 : .63;
+        cam.clearViewOffset(); cam.aspect = iw / ih; cam.updateProjectionMatrix(); const ends = [[-6.2, 0, 6.2], [6.2, 0, 6.2], [-4.6, 0, 9.2], [4.6, 0, 9.2], [-6.2, TALL, -6.1], [6.2, TALL, -6.1]]; let mid = 0;
+        for (let d = 14; d < 90; d += .5) { // Step back until the whole house and garden fit, whatever shape the screen is.
+          let p; for (let n = 0; n < 4; n++) { cam.position.set(0, d * up, mid + d * back); cam.lookAt(0, 0, mid); cam.updateMatrixWorld(); p = ends.map(e => project(...e)); mid += (Math.max(...p.map(q => q[1])) + Math.min(...p.map(q => q[1])) - 100) * d * .004; }
+          if (p.every(q => q[0] > .5 && q[0] < 99.5 && q[1] > .5 && q[1] < 99.5)) break;
         }
+        cam.setViewOffset(iw, ih, -pad.l, -pad.t, w, h); cam.updateProjectionMatrix();
       },
       rect(i) { const [x, z] = mid(i), p = [[-1.9, -1.9], [1.9, -1.9], [-1.9, 1.9], [1.9, 1.9]].map(q => project(x + q[0], 0, z + q[1])), X = p.map(q => q[0]), Y = p.map(q => q[1]), l = Math.min(...X), t = Math.min(...Y); return { x: l, y: t, w: Math.max(...X) - l, h: Math.max(...Y) - t }; },
+      thing(i) { const [x, z] = mid(i), a = project(x - 1.85, .1, z + .05), b = project(x + .1, .9, z - 1.8); return { x: a[0], y: b[1], w: b[0] - a[0], h: a[1] - b[1] }; },
+      caller(k) { const x = GARDEN[k], a = project(x - .95, 0, 9.1), b = project(x + .95, 1.9, 8.1); return { x: a[0], y: b[1], w: b[0] - a[0], h: a[1] - b[1] }; },
+      hover(room, object) { aim = { room, object }; },
       point(room, id) { const p = people.get(id); if (p) return project(p.position.x, 2.4, p.position.z); const s = spot(room, id || 0); return project(s[0], 2.4, s[1]); },
       event(e) { if (e.name === 'haunt') glow[e.room] = 1; if (e.name === 'possess') { shake[e.room] = 1.6; glow[e.room] = 1; } if (e.name === 'taken') glow[e.room] = .5; if (e.name === 'moved') shake[e.room] = .9; if (e.name === 'found' || e.name === 'argued') glow[e.room] = .8; if (e.name === 'shaken') { const m = people.get(e.id); if (m) m.userData.rattle = 1; } },
       update(g, dt, still) {
@@ -104,9 +110,9 @@
         sky.color.lerp(tint.set(m[0]), k0); sky.intensity += (m[1] - sky.intensity) * k0; sun.color.lerp(tint.set(m[2]), k0); sun.intensity += (m[3] - sun.intensity) * k0;
         lamps.forEach((l, i) => { const want = m[4] * (still ? 1 : .92 + .08 * Math.sin(clock * 7 + i * 2)); l.material.opacity += (want - l.material.opacity) * k0; });
         for (let i = 0; i < 9; i++) {
-          glow[i] = Math.max(0, glow[i] - dt * 1.8); shake[i] = Math.max(0, shake[i] - dt); floors[i].emissive.setRGB(glow[i] * .15, glow[i] * .45, glow[i] * .7);
+          glow[i] = Math.max(0, glow[i] - dt * 1.8); shake[i] = Math.max(0, shake[i] - dt); const on = aim.room === i ? .55 : 0; floors[i].emissive.setRGB(glow[i] * .15 + on * .7, glow[i] * .45 + on * .5, glow[i] * .7 + on * .1);
           const o = things[i]; if (!o) continue; o.visible = g.objects[i];
-          const [x, z] = mid(i), k = still ? 0 : shake[i]; o.position.set(x - .95 + Math.sin(clock * 45) * .07 * k, Math.min(.5, k * .5), z - .95); o.rotation.z = Math.sin(clock * 30) * .09 * k; const turn = g.moved[i] ? Math.PI : 0; o.rotation.y += (turn - o.rotation.y) * (still ? 1 : Math.min(1, dt * 6)); o.scale.setScalar(1 + (still && shake[i] > 0 ? .12 : 0));
+          const [x, z] = mid(i), k = still ? 0 : shake[i]; o.position.set(x - .95 + Math.sin(clock * 45) * .07 * k, Math.min(.5, k * .5), z - .95); o.rotation.z = Math.sin(clock * 30) * .09 * k; const turn = g.moved[i] ? Math.PI : 0; o.rotation.y += (turn - o.rotation.y) * (still ? 1 : Math.min(1, dt * 6)); o.scale.setScalar(1 + (still && shake[i] > 0 ? .12 : 0) + (aim.room === i && aim.object ? .22 : 0));
         }
         const seen = new Set();
         for (const x of g.ghosts) {
@@ -117,6 +123,13 @@
           const big = on ? .5 : (inside ? .25 : 1 + glow[x.room] * .35) * (x.quiet ? .6 : 1); m.scale.setScalar(m.scale.x + (big - m.scale.x) * s); const rest = g.phase === 'night' && x.wait > 0; m.userData.mat.opacity = on ? .95 : x.quiet ? .25 : rest ? .5 : .92; m.userData.halo.material.opacity = x.quiet ? .1 : rest ? .35 : 1;
         }
         for (const [id, m] of ghosts) if (!seen.has(id)) { scene.remove(m); ghosts.delete(id); }
+        // Ghosts who would like to move in float in the garden between nights.
+        for (let k = 0; k < GARDEN.length; k++) {
+          const c = g.phase === 'home' || g.phase === 'day' ? g.callers[k] : null, name = c ? c.type + c.name : ''; let m = waiting[k];
+          if (m && m.userData.name !== name) { scene.remove(m); m = waiting[k] = null; }
+          if (c && !m) { m = waiting[k] = ghost(c.type); m.userData.name = name; m.scale.setScalar(.85); scene.add(m); }
+          if (m) m.position.set(GARDEN[k], .75 + (still ? 0 : Math.sin(clock * 1.6 + k * 2) * .12), 8.5);
+        }
         const live = new Set();
         for (const p of g.people) {
           live.add(p.id); let m = people.get(p.id); const s = spot(p.room, p.id);

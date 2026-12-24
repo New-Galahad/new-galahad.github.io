@@ -9,15 +9,12 @@
 </head>
 <body>
 <header id="bar"></header>
-<main>
-  <section id="stage" dir="ltr"><canvas id="view" aria-hidden="true"></canvas><div id="rooms"></div><div id="people" aria-hidden="true"></div></section>
-  <div id="side">
-    <p id="status" role="status" aria-live="polite"></p>
-    <div id="actions"></div>
-    <div id="list"></div>
-    <section id="panel"></section>
-  </div>
-</main>
+<p id="status" role="status" aria-live="polite"></p>
+<main id="stage" dir="ltr"><canvas id="view" aria-hidden="true"></canvas><div id="rooms"></div><div id="people" aria-hidden="true"></div></main>
+<nav id="roster"></nav>
+<div id="main"></div>
+<aside id="card" hidden></aside>
+<div id="held" aria-hidden="true" hidden></div>
 <dialog id="sheet"></dialog>
 <script src="lang/en.js"></script>
 <script src="lang/fr.js"></script>
