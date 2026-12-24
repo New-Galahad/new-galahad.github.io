@@ -55,9 +55,11 @@ def page(path, title, description, body, game=None):
     share, alt = "/assets/studio.jpg", "A green knight looks towards a hilltop castle."
     if game:
         base = game["base"]
-        footer = (f'<a href="{base}/support/">Game support</a>'
-                  f'<a href="{base}/privacy/">Game privacy</a>'
-                  '<a href="/studio/privacy/">Website privacy</a>')
+        # The game overview already has a dedicated support and privacy row.
+        footer = '<a href="/studio/privacy/">Website privacy</a>'
+        if path != base + "/":
+            footer = (f'<a href="{base}/support/">Game support</a>'
+                      f'<a href="{base}/privacy/">Game privacy</a>') + footer
         share, alt = game["art"] + "/cover.jpg", game["cover_alt"]
     PAGES[path] = render("page.html", body=body, footer_links=footer, canonical=URL+path,
                          title=title, description=description, share=URL+share, share_alt=alt,
