@@ -1,0 +1,39 @@
+{
+  "name": "Make the Desert Green",
+  "order": 1,
+  "status": "Coming to Android",
+  "description": "Unblock rivers, plant wildflowers and bring a desert back to life in this first-person restoration game. Play solo or with a friend.",
+  "cover_alt": "A stream flows between a red canyon and a blooming orchard.",
+  "screenshots": [
+    {
+      "file": "mill.webp",
+      "alt": "Water sprays from a brass nozzle across a stream toward a wooden mill at sunrise.",
+      "caption": "First light at the mill"
+    },
+    {
+      "file": "baths.webp",
+      "alt": "Restored rivers wind through the gardens around a tiled fountain.",
+      "caption": "Mosaic Baths"
+    },
+    {
+      "file": "lantern.webp",
+      "alt": "Lanterns light the branches of a flowering tree beside a stream at night.",
+      "caption": "Festival of Rain"
+    },
+    {
+      "file": "pier.webp",
+      "alt": "A sailboat floats in a sheltered inlet beside the covered pier.",
+      "caption": "Saltworks Harbor"
+    },
+    {
+      "file": "mural.webp",
+      "alt": "A spray of water reveals a flower in blue and gold beneath a layer of dirt.",
+      "caption": "Mosaic restoration"
+    },
+    {
+      "file": "river.webp",
+      "alt": "A shovel rests above a flooded crossing between sandstone cliffs.",
+      "caption": "The Long River"
+    }
+  ]
+}

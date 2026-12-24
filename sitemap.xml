@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://newgalahad.com/</loc></url>
+  <url><loc>https://newgalahad.com/games/</loc></url>
   <url><loc>https://newgalahad.com/support/</loc></url>
-  <url><loc>https://newgalahad.com/privacy/</loc></url>
+  <url><loc>https://newgalahad.com/studio/privacy/</loc></url>
+  <url><loc>https://newgalahad.com/games/make-the-desert-green/</loc></url>
+  <url><loc>https://newgalahad.com/games/make-the-desert-green/support/</loc></url>
+  <url><loc>https://newgalahad.com/games/make-the-desert-green/privacy/</loc></url>
 </urlset>
