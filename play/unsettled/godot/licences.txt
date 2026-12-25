@@ -2241,6 +2241,9 @@ misrepresented as being the original software.
 3. This notice may not be removed or altered from any source distribution.
 
 
+---- The face of the moon
+From the CGI Moon Kit by NASA's Scientific Visualization Studio, public domain
+
 ---- Fraunces, the lettering
 Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces) Fraunces-Italic[SOFT,WONK,opsz,wght].ttf: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
 
