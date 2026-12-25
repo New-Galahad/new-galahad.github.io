@@ -19,7 +19,7 @@ progress { width: min(320px, 70vw); height: 10px; accent-color: #ffb45e; justify
 <div id="wait" role="status"><span id="say">Lighting the lamps</span><progress id="bar" max="1" aria-label="Loading"></progress></div>
 <script src="index.js"></script>
 <script>
-const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":17366348,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, say = document.getElementById('say'), bar = document.getElementById('bar');
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18995728,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, say = document.getElementById('say'), bar = document.getElementById('bar');
 const fail = why => { say.textContent = why; bar.hidden = true; document.getElementById('wait').hidden = false; };
 const missing = Engine.getMissingFeatures({ threads: false });
 if (missing.length) fail('This browser cannot show the house. It needs: ' + missing.join(', '));
