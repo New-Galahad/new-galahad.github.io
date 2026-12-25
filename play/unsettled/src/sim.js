@@ -44,9 +44,11 @@
     glim:    { type: 'murmur',  stats: [2, 2, 5, 4, 2], likes: ['dark', 'damp'],   hates: 'dusty', start: 'lullaby', goal: 14, gives: 'veil', odd: true },
     cinder:  { type: 'knocker', stats: [4, 5, 1, 2, 4], likes: ['dark', 'dusty'],  hates: 'cold',  start: 'pipes', goal: 6, gives: 'grip', odd: true },
     biscuit: { type: 'shade',   stats: [5, 2, 1, 3, 5], likes: ['damp', 'quiet'],  hates: 'dusty', start: 'loom',  goal: 8, gives: 'will', odd: true },
-    tatter:  { type: 'chill',   stats: [4, 2, 3, 5, 3], likes: ['cold', 'dark'],   hates: 'damp',  start: 'frost', goal: 5, gives: 'fright', odd: true }
+    tatter:  { type: 'chill',   stats: [4, 2, 3, 5, 3], likes: ['cold', 'dark'],   hates: 'damp',  start: 'frost', goal: 5, gives: 'fright', odd: true },
+    tiny:    { type: 'knocker', stats: [6, 5, 1, 1, 5], likes: ['dusty', 'cold'],  hates: 'damp',  start: 'slam',  goal: 6, gives: 'will', odd: true }
   };
-  const FIRST = ['ash', 'thimble'], RITES = ['moth', 'glim', 'juniper', 'cinder', 'wick', 'fern', 'biscuit', 'velvet', 'tatter', 'gloam'], GRUDGES = ['ash:wick', 'juniper:thimble', 'fern:velvet', 'cinder:fern'];
+  const BEAST = ['biscuit', 'tiny']; // too big to hide or to possess anything
+  const FIRST = ['ash', 'thimble'], RITES = ['moth', 'glim', 'juniper', 'cinder', 'wick', 'tiny', 'fern', 'biscuit', 'velvet', 'tatter', 'gloam'], GRUDGES = ['ash:wick', 'juniper:thimble', 'fern:velvet', 'cinder:fern'];
   const TUNE = { line: .11, curve: .006, crowd: 2.5, base: 1.3, hurt: 7, harder: 2 };
   const FRIEND = 4, KINDRED = 10;
   const KINDS = { mover: { nerve: 13, from: 1 }, sceptic: { nerve: 15, from: 1 }, flipper: { nerve: 15, from: 2 }, hunter: { nerve: 16, from: 3 }, psychic: { nerve: 15, from: 4 } };
@@ -58,6 +60,8 @@
   const emit = (g, name, data) => { g.events.push(Object.assign({ name }, data)); };
   const ghost = (g, id) => g.ghosts.find(x => x.id === id), person = (g, id) => g.people.find(p => p.id === id), folk = (g, id) => g.folk.find(f => f.id === id);
   const inHouse = (g, room) => g.ghosts.filter(x => x.room === room && !x.caught);
+  // Tiny fills a room alone. Everybody else shares.
+  const size = x => x.id === 'tiny' ? ROOM_MAX : 1, fits = (g, room, x) => inHouse(g, room).filter(y => y !== x).reduce((n, y) => n + size(y), 0) + size(x) <= ROOM_MAX;
   const guests = (g, room) => g.people.filter(p => p.room === room);
 
   function create(seed, saved) {
@@ -72,7 +76,7 @@
   function moveHouse(g) {
     const was = ['nursery', 'library', 'attic', 'bedroom', 'bathroom', 'study', 'kitchen', 'hall', 'parlour'], to = i => ROOMS.indexOf(was[i]), open = g.open, fresh = create(g.seed); g.v = 5; g.stair = 0; g.shown = {}; g.events = [];
     g.open = fresh.open.map((o, i) => o || was.some((n, k) => open[k] && to(k) === i && n !== 'attic') || (i === 10 && open[2] && open[0])); g.objects = g.open.map((o, i) => o && !!OBJECTS[i]); g.back = {}; g.stripped = {};
-    for (const x of g.ghosts) { x.room = x.room >= 0 ? to(x.room) : -1; if (!g.open[x.room] || inHouse(g, x.room).filter(y => y !== x).length >= ROOM_MAX) x.room = -1; } if (g.phase !== 'dawn' || !g.grow.length) evening(g); else g.phase = 'dawn'; return g;
+    for (const x of g.ghosts) { x.room = x.room >= 0 ? to(x.room) : -1; if (!g.open[x.room] || !fits(g, x.room, x)) x.room = -1; } if (g.phase !== 'dawn' || !g.grow.length) evening(g); else g.phase = 'dawn'; return g;
   }
   const save = g => { const s = JSON.parse(JSON.stringify(Object.assign({}, g, { events: [] }))); return s; };
   function join(g, id, room) {
@@ -98,7 +102,7 @@
   // ---- Evening: choose the night, then set the house up for it
   function evening(g) {
     g.phase = 'evening'; g.chosen = -1; g.prep = {}; g.prepLeft = 2 + Math.floor(g.fame / 4); g.people = []; g.due = []; g.hour = 0; g.tally = {}; g.report = null; g.noise = ROOMS.map(() => 0); g.shut = {}; g.doorShut = false; g.line = []; g.shown = {};
-    for (const x of g.ghosts) Object.assign(x, { spirit: most(x), act: true, drift: true, into: null, hidden: false, bound: false, caught: null, slipped: false, charge: 0 });
+    for (const x of g.ghosts) Object.assign(x, { spirit: most(x), act: true, drift: true, into: null, hidden: false, bound: false, caught: null, slipped: false, tired: false, charge: 0 });
     const kinds = Object.keys(KINDS).filter(k => KINDS[k].from <= g.fame), captors = g.taken.map(t => t.by);
     g.offers = []; [0, 1].forEach(bold => {
       const n = Math.min(8, 2 + Math.floor(g.fame / TUNE.crowd) + bold), cast = captors.slice(0, 3); let guard = 0;
@@ -159,7 +163,7 @@
   }
   function place(g, id, room) {
     const x = ghost(g, id); if (g.phase !== 'evening' || !x || (room >= 0 && !g.open[room])) return false;
-    const there = room >= 0 ? inHouse(g, room).filter(y => y !== x) : []; if (there.length >= ROOM_MAX) there[0].room = x.room;
+    const from = x.room; x.room = -1; while (room >= 0 && !fits(g, room, x)) { const y = inHouse(g, room)[0]; y.room = -1; if (from >= 0 && from !== room && fits(g, from, y)) y.room = from; }
     x.room = room; return true;
   }
   function begin(g) {
@@ -171,7 +175,7 @@
   // ---- Night
   function newHour(g) {
     g.hour++; g.tally.now = 0;
-    for (const x of g.ghosts) { x.act = !x.bound; x.drift = true; x.bound = false; }
+    for (const x of g.ghosts) { x.act = !x.bound; x.drift = !x.tired; x.bound = x.tired = false; }
     for (const p of g.people) p.hits = [];
     if (!g.doorShut) for (const d of g.due.filter(q => q.hour <= g.hour)) arrive(g, d.id, d.room);
     g.doorShut = false; g.shut = {}; g.fogged = {};
@@ -259,7 +263,7 @@
     const strong = x.into ? Math.ceil(F * 1.5) : F; add('scare', { does: hit(here, strong, !!x.into), ok: true, targets: here.map(p => p.id), all: true });
     if (host) { if (R === DOOR) add('leadOut', {}); }
     else add('whisper', { targets: near.filter(p => p.kind !== 'sceptic' && !p.host).map(p => p.id), does: hit(near, Math.ceil(W / 2)) });
-    if (!x.into && x.id !== 'biscuit') {
+    if (!x.into && !BEAST.includes(x.id)) {
       if (g.objects[R] && !inHouse(g, R).some(y => y.into === 'thing')) add('enter', {});
       const weak = here.filter(p => !p.host && p.fear + G >= p.nerve * .75 && !p.holds); if (here.length) add('ride', { targets: weak.map(p => p.id), none: 'whyStrong', cost: 1 });
     }
@@ -289,7 +293,7 @@
     if (name === 'leave') x.into = null;
     if (name === 'ride') { if (one.carry >= 0) release(g, one); x.into = target; one.host = id; think(g, one); emit(g, 'ridden', { ghost: id, id: target, room: R }); }
     if (name === 'leadOut') { const p = person(g, x.into); x.into = null; if (!p.hurt.includes(id)) p.hurt.push(id); gain(g, x, 3); flee(g, p, x, true); }
-    if (name === 'rest') { x.spirit = Math.min(most(x), x.spirit + (SECRET[R] ? 4 : 2)); if (!x.into) x.hidden = true; if (x.powers.includes('patience')) x.charge = 3; }
+    if (name === 'rest') { x.spirit = Math.min(most(x), x.spirit + (SECRET[R] ? 4 : 2)); if (!x.into && !BEAST.includes(id)) x.hidden = true; if (x.powers.includes('patience')) x.charge = 3; }
     if (name === 'turn') { g.stair = 1 - g.stair; noise(1); g.people.forEach(p => { if (p.plan.do === 'go') think(g, p); }); }
     if (name === 'duet') { const y = ghost(g, m.with); y.act = false; y.spirit = Math.max(1, y.spirit - 2); noise(3); g.tally.scares++; all(here, eff(g, x, 'fright') + eff(g, y, 'fright') + 2); warm(g, x, y, 1); gain(g, y, 1); }
     if (name === 'trick') {
@@ -316,11 +320,15 @@
   function herd(g, room) { // the hound's scare: everyone with empty hands runs one room nearer the front door
     const to = route(g, room, DOOR); if (to < 0 || g.shut[room] || g.shut[to]) return; for (const p of guests(g, room)) if (p.carry < 0 && !p.holds && !p.host && !p.held) { p.room = to; p.lure = -1; think(g, p); emit(g, 'herded', { id: p.id, room: to }); }
   }
+  function thud(g, x) { // the juggernaut arrives: everyone there is shaken, and drops what they hold. Then it stands still for an hour.
+    const R = x.room, here = guests(g, R), n = Math.ceil(eff(g, x, 'fright') / 2); x.tired = true; g.noise[R] += 2; x.loud = g.hour; emit(g, 'thud', { ghost: x.id, room: R }); if (here.length) deed(g, x, 'tiny');
+    for (const p of here) { if (p.carry >= 0 || p.holds) { release(g, p); think(g, p); } frighten(g, x, p, n, true); } watch(g); if (!g.people.length && !g.due.length) dawn(g);
+  }
   // Drifting: one room an hour. A ghost riding a person walks them instead. Leaving an object is free.
-  const reach = (g, x) => g.phase !== 'night' || !x.drift || x.caught || x.aboard || x.room < 0 || g.line.length ? [] : (x.into && x.into !== 'thing' ? walks(g, x.room) : (x.id === 'glim' ? [...new Set(ways(g, x.room).flatMap(r => [r].concat(ways(g, r))))].filter(r => r !== x.room) : ways(g, x.room)).filter(r => inHouse(g, r).length < ROOM_MAX));
+  const reach = (g, x) => g.phase !== 'night' || !x.drift || x.caught || x.aboard || x.room < 0 || g.line.length ? [] : (x.into && x.into !== 'thing' ? walks(g, x.room) : (x.id === 'glim' ? [...new Set(ways(g, x.room).flatMap(r => [r].concat(ways(g, r))))].filter(r => r !== x.room) : x.id === 'tiny' ? walks(g, x.room) : ways(g, x.room)).filter(r => fits(g, r, x)));
   function drift(g, id, room) {
     const x = ghost(g, id); if (!x || !reach(g, x).includes(room)) return false; const host = x.into && x.into !== 'thing' ? person(g, x.into) : null;
-    if (host) host.room = room; else x.into = null; x.drift = false; x.room = room; x.hidden = false; emit(g, 'drift', { ghost: id, room }); deed(g, x, 'glim'); if (host) watch(g); return true;
+    if (host) host.room = room; else x.into = null; x.drift = false; x.room = room; x.hidden = false; emit(g, 'drift', { ghost: id, room }); deed(g, x, 'glim'); if (id === 'tiny') thud(g, x); if (host) watch(g); return true;
   }
 
   // ---- The visitors' turn. pass() ends the player's hour, then step() plays one visitor at a time until it returns false.
@@ -339,7 +347,7 @@
     return out;
   }
   function capture(g, p, x, how) {
-    if (x.powers.includes('slip') && !x.slipped) { x.slipped = true; x.spirit = 1; x.into = null; const to = ways(g, x.room).filter(r => inHouse(g, r).length < ROOM_MAX); if (to.length) x.room = pick(g, to); emit(g, 'slipped', { ghost: x.id, room: x.room }); return; }
+    if (x.powers.includes('slip') && !x.slipped) { x.slipped = true; x.spirit = 1; x.into = null; const to = ways(g, x.room).filter(r => fits(g, r, x)); if (to.length) x.room = pick(g, to); emit(g, 'slipped', { ghost: x.id, room: x.room }); return; }
     if (x.into && x.into !== 'thing') { const h = person(g, x.into); if (h) h.host = null; } x.into = null; x.spirit = 0; x.bound = false; x.caught = p.id; x.room = p.room; p.holds = x.id; emit(g, 'caught', { ghost: x.id, id: p.id, room: p.room, how });
   }
   function step(g) {
@@ -361,7 +369,7 @@
       }
     } else if (d.do === 'trap' || d.do === 'drive') {
       const x = ghost(g, d.ghost); if (!x || x.room !== p.room || !seenBy(g, x, p.kind)) did = 'missed'; else {
-        const might = TUNE.hurt + Math.floor(g.fame / TUNE.harder); let n = p.kind === 'hunter' ? Math.max(2, might - Math.floor(eff(g, x, 'veil') / 2)) : Math.max(2, might - Math.floor(eff(g, x, 'will') / 2));
+        const might = TUNE.hurt + Math.floor(g.fame / TUNE.harder); let n = p.kind === 'hunter' ? Math.max(2, might - Math.floor(eff(g, x, 'veil') / 2)) : Math.max(2, might - Math.floor(eff(g, x, 'will') / 2)); if (x.id === 'tiny') n = Math.ceil(n / 2);
         if (p.kind === 'psychic') { if (x.into) { n++; const h = x.into !== 'thing' && person(g, x.into); if (h) { h.host = null; h.fear = Math.floor(h.fear / 2); } x.into = null; emit(g, 'driven', { ghost: x.id, id, room: p.room }); } x.bound = true; }
         x.spirit -= n; emit(g, 'hurt', { ghost: x.id, id, room: p.room, amount: n }); if (x.spirit <= 0) capture(g, p, x, d.do);
       }
@@ -389,6 +397,7 @@
     cinder:  { test: g => [{ key: 'riteCinder1', ok: !!g.open[9] }, { key: 'riteCinder2', ok: (g.tally.tricks || 0) >= 4 }] },
     biscuit: { test: g => { const l = g.ghosts.filter(x => x.room >= 0 && !x.caught); return [{ key: 'riteBiscuit1', ok: l.length >= 3 && l.every(x => FRONT.includes(x.room)) }, { key: 'riteBiscuit2', ok: g.phase === 'night' && (g.tally.left === undefined ? !g.people.length && !g.due.length : g.tally.left === 0) }]; } },
     tatter:  { midnight: true, test: g => { const h = haunted(g); return [{ key: 'riteTatter1', ok: h.includes(10) && inHouse(g, 10).length === 1 && !ways(g, 10).some(r => h.includes(r)) }, { key: 'riteTatter2', ok: !!g.open[10] && airs(g, 10).includes('cold') }]; } },
+    tiny:    { midnight: true, test: g => [{ key: 'riteTiny1', ok: g.ghosts.filter(x => x.into === 'thing' && !x.aboard && !x.caught).length >= 3 }, { key: 'riteTiny2', ok: g.phase === 'evening' ? g.chosen > -1 && g.offers[g.chosen].cast.filter(c => c.hour <= MIDNIGHT).length >= 3 : g.people.length >= 3 }] },
     moth:    { midnight: true, test: g => [{ key: 'riteMoth1', ok: linked(g, haunted(g, 'cold')) >= 2 }] },
     juniper: { test: g => [{ key: 'riteJuniper1', ok: (g.tally.led || 0) > 0 }] },
     wick:    { test: g => [{ key: 'riteWick1', ok: g.phase !== 'evening' && g.tally.scares === 0 }, { key: 'riteWick2', ok: (g.tally.fled || []).length >= 2 }] },
