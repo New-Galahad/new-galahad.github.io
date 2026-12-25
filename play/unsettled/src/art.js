@@ -7,6 +7,8 @@
     house: svg('<path d="M4 24L24 6l20 18z" class="o2"/><rect x="9" y="24" width="30" height="19" class="o1"/><rect x="20" y="30" width="8" height="13" class="o3"/>'),
     wisp: svg('<path d="M24 5c3 9 13 13 13 24a13 13 0 0 1-26 0c0-7 5-9 6-15 3 2 4 4 4 7 3-4 4-9 3-16z" class="w"/>'),
     icon: {
+      wish: svg('<path d="M24 4l6 14 15 1-12 10 4 15-13-8-13 8 4-15L3 19l15-1z" class="i"/>'), stair: svg('<path d="M6 42h9v-8h9v-8h9v-8h9" class="line2"/><path d="M8 20A17 17 0 0 1 30 6M30 6l-8-2M30 6l-3 8" class="line2"/>'),
+      zoomIn: svg('<circle cx="20" cy="20" r="14" class="ring"/><path d="M31 31l12 12M13 20h14M20 13v14" class="line2"/>'), zoomOut: svg('<circle cx="20" cy="20" r="14" class="ring"/><path d="M31 31l12 12M13 20h14" class="line2"/>'),
       pause: svg('<path d="M14 9h7v30h-7zM27 9h7v30h-7z" class="i"/>'), play: svg('<path d="M14 7l25 17-25 17z" class="i"/>'), menu: svg('<path d="M8 11h32v5H8zM8 22h32v5H8zM8 33h32v5H8z" class="i"/>'),
       lights: svg('<path d="M24 5a13 13 0 0 1 7 24v5H17v-5a13 13 0 0 1 7-24zM18 37h12v5H18z" class="i"/>'), dread: svg('<path d="M24 5c10 0 16 7 16 16 0 6-3 9-6 11v10H14V32c-3-2-6-5-6-11C8 12 14 5 24 5z" class="i"/><circle cx="18" cy="22" r="4" class="e"/><circle cx="30" cy="22" r="4" class="e"/>'),
       love: svg('<path d="M24 41C4 27 6 9 16 9c5 0 7 4 8 6 1-2 3-6 8-6 10 0 12 18-8 32z" class="h1"/>'), hate: svg('<path d="M11 6l13 13L37 6l5 5-13 13 13 13-5 5-13-13-13 13-5-5 13-13L6 11z" class="h2"/>'),
@@ -21,6 +23,8 @@
       crate: svg('<rect x="6" y="9" width="36" height="31" rx="3" class="o1"/><path d="M6 19h36M24 9v31" class="line"/>')
     },
     object: {
+      boiler: svg('<rect x="9" y="12" width="30" height="30" rx="9" class="o1"/><path d="M20 12V4h8v8" class="o2"/><circle cx="24" cy="29" r="8" class="o3"/><path d="M19 26h10M19 31h10" class="line"/>'),
+      bell: svg('<path d="M9 37c5-5 5-10 5-17a10 10 0 0 1 20 0c0 7 0 12 5 17z" class="o1"/><path d="M20 10a4 4 0 0 1 8 0" class="o2"/><circle cx="24" cy="40" r="4" class="o3"/>'),
       dollhouse: svg('<path d="M5 22L24 5l19 17z" class="o2"/><rect x="9" y="22" width="30" height="21" class="o1"/><rect x="14" y="27" width="7" height="7" class="o3"/><rect x="27" y="27" width="7" height="7" class="o3"/>'),
       bookcase: svg('<rect x="7" y="5" width="34" height="38" rx="2" class="o1"/><path d="M11 9h26v9H11zM11 21h26v9H11zM11 33h26v7H11z" class="o3"/><path d="M15 9v9M20 9v9M27 9v9M17 21v9M24 21v9M31 21v9" class="line"/>'),
       trunk: svg('<path d="M6 24a10 12 0 0 1 10-12h16a10 12 0 0 1 10 12z" class="o2"/><rect x="6" y="24" width="36" height="17" rx="2" class="o1"/><rect x="21" y="21" width="6" height="8" class="o3"/>'),
@@ -32,6 +36,10 @@
       piano: svg('<path d="M6 40V16C6 8 14 5 22 8s6 12 20 12v20z" class="o1"/><rect x="6" y="33" width="36" height="8" class="o3"/><path d="M12 33v5M18 33v5M24 33v5M30 33v5M36 33v5" class="line"/>')
     },
     ghost: {
+      glim: svg('<path d="M26 3c1 10 13 15 11 28a13 13 0 0 1-26 0c0-9 13-14 15-28z" class="g"/><path d="M25 22c1 5 6 7 5 13a6 6 0 0 1-12 0c0-5 6-7 7-13z" class="w"/>'),
+      cinder: svg('<path d="M12 18C4 16 3 7 9 4c0 6 5 7 9 9h12c4-2 9-3 9-9 6 3 5 12-3 14l3 25H9z" class="g"/><circle cx="18" cy="20" r="3" class="e"/><circle cx="30" cy="20" r="3" class="e"/><circle cx="24" cy="34" r="7" class="pgold"/><path d="M21 28v12M27 28v12" class="el"/>'),
+      biscuit: svg('<path d="M3 22l8-8 4-8 5 7 4 8h15l6-8-2 14v17h-6V32H23v12h-6V30l-7-4z" class="g"/><circle cx="14" cy="17" r="2.5" class="e"/>'),
+      tatter: svg('<path d="M24 2c9 5 11 13 12 20l7 22-7-5-5 6-7-6-7 6-5-6-7 5 7-22C13 15 15 7 24 2z" class="g"/><path d="M24 9c5 3 6 8 6 14H18c0-6 1-11 6-14z" class="e"/><circle cx="21" cy="18" r="1.6" class="g"/><circle cx="27" cy="18" r="1.6" class="g"/>'),
       murmur: svg('<path d="M10 42V22a14 14 0 0 1 28 0v20l-5-4-4 4-5-4-5 4-4-4z" class="g"/><circle cx="19" cy="21" r="2.5" class="e"/><circle cx="29" cy="21" r="2.5" class="e"/><path d="M19 29q5 4 10 0" class="el"/>'),
       knocker: svg('<path d="M8 42V14h32v28l-6-4-5 4-5-4-5 4-5-4z" class="g"/><circle cx="18" cy="23" r="3" class="e"/><circle cx="30" cy="23" r="3" class="e"/><rect x="18" y="30" width="12" height="4" class="e"/>'),
       chill: svg('<path d="M24 4l16 38-7-4-4 5-5-5-5 5-4-5-7 4z" class="g"/><circle cx="20" cy="26" r="2.5" class="e"/><circle cx="28" cy="26" r="2.5" class="e"/><path d="M20 33h8" class="el"/>'),
