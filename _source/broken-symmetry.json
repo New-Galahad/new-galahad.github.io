@@ -1,9 +1,17 @@
 {
-  "revision": "4b6286e711ac8e6e2623a4ef578b5e165fd67d78",
+  "revision": "9a3f8193f4452f10c32e76d0da697d44c7ae8f06",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
+        {
+          "title": "A sea stack of weathered rock, and a candle in your own hand",
+          "text": "Light a candle at a fire and your own hand now takes it up, lit warm, even with the fire steel still drawn: the steel is put away and, in first person, the candle sits in your fist. The sea stack under the cliff now stands as one weathered pillar instead of a square box of blocks, narrowing as it rises, its beds showing as ledges and the waves' notch cut in at its foot. The town weaver's hands now pass the weft through her loom's warp, and a grazing foal bends its forelegs further to bring its muzzle down to the plants. Someone who didn't do the work read it and opened every picture. They found the stack's foot drawn as a flared base, its lichen heavy on one side and bare on the other, and hen sparrows switched on with a pale, patchy face; now the notch is cut in, the lichen is even all round, and the hens are drawn but kept off until they look right. We played each part once on one test world, turning hunger and thirst off, setting the clock and the weather, tanning our test player's skin, moving them, setting them beside people and placing the camera by command. The shallows round the stack still show pale flat plates, which are next; the first finger runs up the candle instead of closing round it; we haven't checked the candle in the hand from outside or indoors, or a rushlight; rooks and pigeons are drawn but kept off, and we haven't yet seen a dead hare's ears laid back. Nobody else has read the last mends, and no automatic test has been run."
+        },
+        {
+          "title": "Plants of the open country",
+          "text": "Twenty more wild plants now grow with bodies of their own, each where its ground suits it: heather in purple flower under the pines, gorse as dense spiny domes, tussock grass on the high tops and scattered over the stony ground above the trees, flax fans and plumed grasses on wet ground, yellow sedge on the dunes, and thistles, nettles and yarrow on pasture. A few days after heavy autumn rain, field mushrooms come up on pasture for about six days, and you can pick them with an empty hand. We walked into a high tussock basin and picked three mushrooms on one test world, moving our test player and setting the clock by command, and for the mushrooms running the world on, using a test console and changing a setting so their caps were already up. The high ground farther than about 160 metres away is still a flat colour, you can walk straight through shrubs, the gorse's newest shape has only been seen in a picture tour set to a spring day, picked mushrooms can't be eaten yet, and the plants may grow too thick in places. Nobody else has finished reading this yet, and no automatic test has been run."
+        },
         {
           "title": "The pedlar's pack, after a second look",
           "text": "Someone who didn't do the work read the people and goods on the roads and opened every picture. They found the walkers, the carrier, the pedlar's pack and the letters working, but an empty wooden rack stood in the road beside every open pack, and it was ours; the prompt at the pack offered to trade at the market stall; some of the letter's words never showed; and every delivered letter stayed with the merchant it went to for good. Now no rack stands there, the prompt names the pack, the letter's words show, and a letter is burned once it's handed over. We carried one more letter between the two pedlars' packs on our one test world, setting the clock, moving our test player and reading the world's records by command. We've still only seen a newcomer walk in when a test command sent the household in again, a family that leaves still simply vanishes, the small places reached only by paths send nobody to market, and needles, pins and thread aren't goods yet. Nobody else has read these mends, and no automatic test has been run."
@@ -101,6 +109,22 @@
           "alt": "A pedlar stands facing the road behind a cloth laid with his wares, his pack open beside it. The empty wooden rack in the road was a fault of ours and is gone now. We moved our test player and placed the camera by command.",
           "title": "People and goods on the roads",
           "caption": "A pedlar stands facing the road behind a cloth laid with his wares, his pack open beside it. The empty wooden rack in the road was a fault of ours and is gone now. We moved our test player and placed the camera by command."
+        },
+        {
+          "file": "e5d5761920987e1c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Pale gold tussock grass fills a high basin under grey crags, seen on a walk in from the edge of the wood. We moved our test player to the start of the walk and set the clock by command. Nobody is in the picture.",
+          "title": "Plants of the open country (still being built)",
+          "caption": "Pale gold tussock grass fills a high basin under grey crags, seen on a walk in from the edge of the wood. We moved our test player to the start of the walk and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "cea8fb2147123c81.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "By a camp fire at night, seen through our test player's eyes: their own hand holds a lit candle, its flame warm. It was lit with the fire steel still in hand. We turned hunger and thirst off, set the clock and the weather and moved our test player there by command. Only the player's own hand is in the picture.",
+          "title": "A sea stack of weathered rock and a candle in the hand",
+          "caption": "By a camp fire at night, seen through our test player's eyes: their own hand holds a lit candle, its flame warm. It was lit with the fire steel still in hand. We turned hunger and thirst off, set the clock and the weather and moved our test player there by command. Only the player's own hand is in the picture."
         }
       ]
     },
