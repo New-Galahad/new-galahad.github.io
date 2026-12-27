@@ -1,9 +1,17 @@
 {
-  "revision": "8ce51cc8794d25f0f9331bf702a9cd2d2f51f13b",
+  "revision": "fea321d4f8d1977890fd0a974626822c59299bb3",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
+        {
+          "title": "Wool to cloth, finished for now",
+          "text": "Wool to cloth is finished for now. A bed or a loom now refuses ground where a tree or a rock stands, so no tree grows up through a bed any more. When you spin, the spindle hangs from your own hands, and a sheep you shear while you watch turns shorn at once. Cloth on a loom now shows its weave, in faint bands with edges down both sides, where before it was a blank pale sheet. We saw spinners and weavers at work in town yards. We played each part once across two test worlds, handing out wool, yarn, the loom's timber and a bed, setting the clock, moving our test player and getting them back up after a fall by command. Someone who didn't do the work then read all of it and found every part working. Our test player was knocked down once while shearing; that turned out to be thirst. Nobody else has read the last changes, and we haven't watched a town weaver at a loom since the weave was drawn. A blanket on a bed still looks like a flat slab and pokes into the chest behind it, a bed once set down is too heavy to lift again, a knife stands in for shears, and you can't mend your own clothes yet. No automatic test has been run."
+        },
+        {
+          "title": "Breakers seen from the beach, and the market stall redrawn",
+          "text": "From the beach the waves now have a shape as they come in: each one rises as the water shallows, its top tips forward and turns white, and it runs up the sand as a low wall of foam. The sea moves all along the coast too: a swell rolls in and breaks where the water grows shallow, the wash runs up the sand and leaves a wet line, white water bursts at the foot of cliffs and stacks, and shingle, rippled sand, silt and weed lie where the tide leaves them. The shallows go from green-brown over sand to green and then blue farther out, and sea cliffs show their rock in layers, so bays and headlands stand apart. A sea stack now reads as one weathered pillar rather than blocks piled up. We first saw the moving sea in calm weather, and walked one beach at midday at half tide, moving our test player there and setting the time by command. The foam along the crests still hangs in even rows like the teeth of a comb, which is being mended, and we haven't seen a storm, a windy day, other worlds, or how it runs on low graphics settings. At the market, the hunter's basket is now woven willow with a hare and haunches in it, the nail seller's hurdle is woven hazel on trestles, the stall's linen canopy hangs down at the back and sides, oil and pitch stand in thrown pots, the egg shapes are now open sacks of charcoal, and the pack horse stands with its head up. A snared hare now looks like a hare too. We looked at the market on market days of one test world, moving our test player and setting the clock by command. The hurdle was seen only in a test scene, not in the square, and the horse's grazing pose still bends its neck wrongly. Nobody else has read any of this yet, and no automatic test has been run."
+        },
         {
           "title": "Selling game at market, and the merchant's pack horse",
           "text": "On market day you can now sell venison, hare or boar at the merchant's stall. One of the town's households buys it, the one with the most coin and never the hunter's own, so the meat goes to a family and the merchant still never takes in food. The merchant now also brings a pack horse, which walks a few paces behind on the road in and home again and grazes tethered behind the stall with a basket on each flank. We sold venison once and watched the horse come and go on one test world, setting the clock, running the world ahead to a market day, moving our test player and handing out the venison by command. Someone who didn't do the work then read all of market day. They found it working and its rules kept, but the stall stood on top of the masons' yard in the square, the horse could walk the road without its merchant, and the handbell was said to be a real bought thing when the game has no such thing yet. Now the stall stands clear of what is already in the square, the horse follows its merchant, the bell is called a stand-in, the horse's baskets are now woven willow rather than plain boxes, and the awning's red edge is a deep madder rather than salmon. We looked at that once; nobody else has read these mends, and the last version wasn't rebuilt to check. We still haven't seen the bell in the crier's hand, heard it ring, or seen the striker's hurdle of nails. Up close it still looks poor: the awning is only a red strip with no linen roof over the board, the grazing horse's head sinks into the ground, the jars look like giant eggs and the goods are stand-ins. Those go to the next look pass. No automatic test has been run."
@@ -13,7 +21,16 @@
           "text": "You can now shear a sheep of a town flock with a knife, stroke by stroke. The fleece comes off whole, and that sheep stays shorn for the rest of the year. You spin the wool into yarn on a drop spindle, stand an upright loom of real timber with stones for its weights, hang a warp and weave woollen cloth pass by pass, then hem the cloth into a blanket and spread it on a bed. Some households in town now have a spinner at a spindle or a weaver at a loom, though we haven't looked at them yet. We did it all once on a new test world, handing out the knife, spindle, loom timber and bed by command, setting the clock and moving our test player to the flock by command. Our picture of the blanket showed a tree growing up through the bed, so the next part keeps furniture clear of trees. Shears from the smith, mending your own clothes, fulling, dyeing and linen aren't built yet. No automatic test has been run, and nobody else has read the work yet."
         }
       ],
-      "pictures": []
+      "pictures": [
+        {
+          "file": "ea51a8a7db11eb8b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Sheep grazing round an upright loom our test player stood at the edge of a pasture, its cloth half woven. When this was taken the cloth was still drawn as a blank pale sheet; it now shows its weave. The loom stands hard against a tree, a spot the game now refuses. We handed out the loom's timber, set the clock and moved our test player there by command. Nobody is in the picture.",
+          "title": "Spinning, weaving, fulling and sewing (still being built)",
+          "caption": "Sheep grazing round an upright loom our test player stood at the edge of a pasture, its cloth half woven. When this was taken the cloth was still drawn as a blank pale sheet; it now shows its weave. The loom stands hard against a tree, a spot the game now refuses. We handed out the loom's timber, set the clock and moved our test player there by command. Nobody is in the picture."
+        }
+      ]
     },
     {
       "date": "2026-12-26",
