@@ -1,9 +1,25 @@
 {
-  "revision": "466750b8f2074c8a075e2f53361c4b4179b3764b",
+  "revision": "0e5e1ef973551f700c03264da3ea2507cf238a62",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
+        {
+          "title": "An inn at the crossing, and a charcoal burner's hut",
+          "text": "A town of some size now has an inn beside its road, by a crossing of water where there is one: a two-storey timber house under thatch, with a bush of boughs and a plain board hung over its door. At the door you can buy a bowl of hot pottage and a cup of ale, and take one of its spare beds for a halfpenny a night. From dusk to bedtime its hall is kept lit for strangers, so its windows glow warm to the road, and the town's pedlar now makes its door one stop of the round, setting the pack down open beside it. Out along a road in the woods stands a charcoal burner's hut, its low side on a dry stone wall stepped down the slope, with a turf-covered clamp behind it. We bought the meal, slept a night in a paid bed and looked at the inn after dark on two test worlds, moving our test player and setting the clock by command. The clamp is only drawn, nobody has yet been seen walking in from the village to stay, there's no bread with the meal, and nobody else has read it yet. Playing it needs a new world."
+        },
+        {
+          "title": "A short sword, an iron cap and a shield boss, by hand",
+          "text": "The smith's pattern book now has a short sword: a bar of steel cut at the hardy, its tang drawn, the blade drawn out heat by heat, pointed, hardened in the tub, tempered and ground, and its cross and pommel are forged too. A raising stake now stands in the anvil's hardy hole, and over it a round plate of iron is raised course by course, from the middle out, into an iron cap or a shield's boss. The forge's guide used to say nothing was under the plate there, though the blows were shaping it all along; now it shows each blow truly. We forged a sword, two caps and a boss by hand on one test world, handing out the steel, the bar iron and a grip by command; the cross and pommel were forged but left before their holes were punched. At the bench the grip went onto the tang under the mallet, but the cross and pommel couldn't fit with no hole through them and the grip went on bare; that's being mended. The round shield, a joined board sawn round and faced with leather, is in the game but not yet played, nor a spar with the made arms, and nobody else has read it yet."
+        },
+        {
+          "title": "Limestone country",
+          "text": "Some of the island's lower ground now lies on limestone, spread by rule over parts of the basins and valley sides where it would show and never close to a town's fields. There the rock comes through as bare pavement split by deep cracks along two sets of joints, round hollows lie where the ground has sunk, some dry and some holding a pond, and springs rise at its foot. We walked across the pavement over its cracks, saw a pond in a hollow and looked at a cave mouth on a hillside on two test worlds, moving our test player, setting the clock and clearing the weather by command. Caves through a limestone hill, with a chamber, and narrow slots in the rock are built, but we haven't walked them yet: the walk into the slot got stuck and the one into the cave never reached its mouth. The pavement still reads too sandy, closer to sandy clay than pale grey rock. Seeing it needs a new world, and nobody else has read it yet."
+        },
+        {
+          "title": "A horse's mane, and a milker at the cow's side",
+          "text": "Walk up to horses grazing by a field and their manes now fall as dark hair down the neck, where each was one flat sheet. Milk a cow and you now kneel at her flank with your hands at her udder and the pail by your knees, though your head still dips under her belly, a skirt lying on the ground round the knees instead of standing out stiff; and a smoke rack is offered only at a burning fire, not while yours stands somewhere else. We saw each once on one test world, moving our test player, setting the clock and clearing the weather by command. Someone who didn't do the work read the first try and found the milker kneeling at the cow's head with her head through its muzzle, and the rack offered when it would be refused; both are mended, though nobody has read the mends. Meat drawn on the smoke rack, with smoke rising through it, has only been seen on a test bench, other people who milk still stand, and the pale plates in the shallow sea are still there."
+        },
         {
           "title": "A sea stack of weathered rock, and a candle in your own hand",
           "text": "Light a candle at a fire and your own hand now takes it up, lit warm, even with the fire steel still drawn: the steel is put away and, in first person, the candle sits in your fist. The sea stack under the cliff now stands as one weathered pillar instead of a square box of blocks, narrowing as it rises, its beds showing as ledges and the waves' notch cut in at its foot. The town weaver's hands now pass the weft through her loom's warp, and a grazing foal bends its forelegs further to bring its muzzle down to the plants. Someone who didn't do the work read it and opened every picture. They found the stack's foot drawn as a flared base, its lichen heavy on one side and bare on the other, and hen sparrows switched on with a pale, patchy face; now the notch is cut in, the lichen is even all round, and the hens are drawn but kept off until they look right. We played each part once on one test world, turning hunger and thirst off, setting the clock and the weather, tanning our test player's skin, moving them, setting them beside people and placing the camera by command. The shallows round the stack still show pale flat plates, which are next; the first finger runs up the candle instead of closing round it; we haven't checked the candle in the hand from outside or indoors, or a rushlight; rooks and pigeons are drawn but kept off, and we haven't yet seen a dead hare's ears laid back. Nobody else has read the last mends, and no automatic test has been run."
@@ -133,6 +149,38 @@
           "alt": "Purple heather in flower among the stumps of a steep felled slope above the sea, with fern and a young tree in front. We moved the camera there, set the morning light and held the weather still by command. Nobody is in the picture.",
           "title": "Plants of the open country",
           "caption": "Purple heather in flower among the stumps of a steep felled slope above the sea, with fern and a young tree in front. We moved the camera there, set the morning light and held the weather still by command. Nobody is in the picture."
+        },
+        {
+          "file": "a8c9578daff6dd5c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The inn at night, seen from the road: its four windows glow warm under a starry sky, and the bush of boughs over its door catches the light. We set the clock and moved our test player there by command. Nobody is in the picture.",
+          "title": "An inn at the crossing and lone places by the road (still being built)",
+          "caption": "The inn at night, seen from the road: its four windows glow warm under a starry sky, and the bush of boughs over its door catches the light. We set the clock and moved our test player there by command. Nobody is in the picture."
+        },
+        {
+          "file": "95af16607cb98927.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Through our test player's eyes at the anvil: a round plate of iron at yellow heat, being flattened before it is raised over the stake into a cap. We handed out the bar iron by command. Only the player's own hand is in the picture.",
+          "title": "A short sword, an iron cap and a round shield (still being built)",
+          "caption": "Through our test player's eyes at the anvil: a round plate of iron at yellow heat, being flattened before it is raised over the stake into a cap. We handed out the bar iron by command. Only the player's own hand is in the picture."
+        },
+        {
+          "file": "088eadb5296f1d14.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Bare limestone pavement on a wooded slope, split by cracks deep enough to step into, with ferns and a shrub growing from them, seen on a walk across it. The rock still reads too sandy and should be paler and greyer. We moved our test player there, set the clock and cleared the weather by command. Nobody is in the picture.",
+          "title": "Limestone country and caves to walk (still being built)",
+          "caption": "Bare limestone pavement on a wooded slope, split by cracks deep enough to step into, with ferns and a shrub growing from them, seen on a walk across it. The rock still reads too sandy and should be paler and greyer. We moved our test player there, set the clock and cleared the weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "f51119b8499b9af9.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Two mares and a foal grazing by a field, their manes falling as dark hair down the neck, with our test player watching from behind. We cleared the weather, set the clock and moved our test player there by command. The only person in the picture is our test player, a grown woman.",
+          "title": "Clear shallows, meat on the rack, a kneeling milker and a horse's mane",
+          "caption": "Two mares and a foal grazing by a field, their manes falling as dark hair down the neck, with our test player watching from behind. We cleared the weather, set the clock and moved our test player there by command. The only person in the picture is our test player, a grown woman."
         }
       ]
     },
