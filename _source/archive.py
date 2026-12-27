@@ -8,7 +8,6 @@ import platforms
 
 BASE = "/devlog/broken-symmetry/"
 IMAGES = "/assets/broken-symmetry/"
-SOURCE = "https://mackiedrew.github.io/broken-symmetry-site/log.html"
 
 
 def read(root):
@@ -97,8 +96,7 @@ def reader(day, stamp, newer, older):
                          f'height="{item["height"]}"></a><figcaption><strong>{escape(item["title"])}</strong>'
                          f'{escape(item["caption"])}</figcaption></figure>')
         parts.append('</div></section>')
-    parts.append(f'<div class="day-end">{pager}<a href="{SOURCE}#day-{day["date"]}">Original log ↗</a>'
-                 f'<a href="#content">Back to top ↑</a></div></div>')
+    parts.append(f'<div class="day-end">{pager}<a href="#content">Back to top ↑</a></div></div>')
     return "\n".join(parts)
 
 
