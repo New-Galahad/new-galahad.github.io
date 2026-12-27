@@ -1,9 +1,15 @@
 """Build static HTML for GitHub Pages using only the Python standard library."""
+import argparse
 from html import escape
 import json
 from pathlib import Path
 import re
 from string import Template
+import sys
+
+sys.dont_write_bytecode = True
+import journal
+import platforms
 
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
@@ -46,7 +52,7 @@ def read_game(directory):
     for filename in required + [s["file"] for s in shots]:
         if Path(filename).name != filename or not (ROOT / art[1:] / filename).is_file():
             raise ValueError(f"Missing artwork in {art}: {filename}")
-    fields = {k: escape(data[k]) for k in ("name", "description", "status", "cover_alt")}
+    fields = {k: escape(data[k]) for k in ("name", "description", "cover_alt")}
     return dict(**fields, base=base, art=art, source=directory, shots=shots, order=data['order'])
 
 
@@ -81,6 +87,7 @@ def game_pages(game):
                        f'alt="{escape(shot["alt"])}" width="1520" height="855"{lazy}>'
                        f'<figcaption>{escape(shot["caption"])}</figcaption></figure>')
     links = (f'<div class="game-links"><div class="wrap"><a href="/games/">All games</a>'
+             f'<a href="/devlog/{src.name}/">Devlog {ICONS["right"]}</a>'
              f'<a href="{base}/support/">Player support {ICONS["right"]}</a>'
              f'<a href="{base}/privacy/">Privacy policy {ICONS["right"]}</a></div></div>')
     body = render("game.html", **game, overview=render(src/"overview.html", **game),
@@ -106,11 +113,19 @@ def directory_links(games, destination):
     return '<ul class="directory">' + "\n".join(rows) + '</ul>'
 
 
-def build():
+def build(check=False):
+    PAGES.clear()
     games = [read_game(d) for d in (SRC/"games").iterdir() if d.is_dir()]
     games.sort(key=lambda g: (g["order"], g["name"]))
+    titles, entries, listings = journal.pages(ROOT, games, page, STUDIO, ICONS["star"])
+    for game in games:
+        slug = game["source"].name
+        if escape(titles.get(slug, "")) != game["name"]:
+            raise ValueError("List the matching game name in devlog.json for " + slug)
+        game["status"] = platforms.status(listings[slug])
     cards = "\n".join(render("card.html", **game) for game in games)
     catalog = f'<div class="catalog">{cards}</div>'
+    catalog += platforms.directory(titles, listings)
     page("/", f"{STUDIO} · Independent game studio",
          "Explore our games, find player support and get in touch with New Galahad Studios.",
          render("home.html", catalog=catalog))
@@ -126,19 +141,35 @@ def build():
     page("/404.html", f"Page not found · {STUDIO}", "This page could not be found.",
          article("Page not found", '<p>Visit <a href="/games/">our games</a> or '
                  '<a href="/support/">player support</a>.</p>'))
+    outputs = {}
     for path, html in PAGES.items():
         target = ROOT / path[1:]
         if path.endswith("/"):
             target /= 'index.html'
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(html, encoding="utf-8")
+        outputs[target] = html
     items = [f"  <url><loc>{URL}{path}</loc></url>" for path in PAGES if path.endswith("/")]
-    (ROOT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+    outputs[ROOT/"sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "\n".join(items) + "\n</urlset>\n", encoding="utf-8")
-    (ROOT/"robots.txt").write_text(f"User-agent: *\nDisallow: /_source/\nSitemap: {URL}/sitemap.xml\n")
-    print(f"Built {len(PAGES)} pages for {len(games)} game(s)")
+        + "\n".join(items) + "\n</urlset>\n")
+    outputs[ROOT/"robots.txt"] = (f"User-agent: *\nDisallow: /_source/\nSitemap: {URL}/sitemap.xml\n")
+    outputs[ROOT/"devlog/feed.xml"] = journal.feed(titles, entries, URL, STUDIO)
+    obsolete = set((ROOT/"devlog").rglob("index.html")) - set(outputs)
+    if obsolete:
+        raise SystemExit("Review obsolete devlog pages before removing them: " +
+                         ", ".join(str(p.relative_to(ROOT)) for p in sorted(obsolete)))
+    if check:
+        stale = [str(path.relative_to(ROOT)) for path, content in outputs.items()
+                 if not path.is_file() or path.read_bytes() != content.encode("utf-8")]
+        if stale:
+            raise SystemExit("Rebuild stale files: " + ", ".join(stale))
+    else:
+        for path, content in outputs.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(content.encode("utf-8"))
+    print(f"{'Verified' if check else 'Built'} {len(PAGES)} pages and {len(entries)} notes for {len(titles)} games")
 
 
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Verify generated files without writing")
+    build(parser.parse_args().check)

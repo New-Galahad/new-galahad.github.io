@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>New Galahad Studios · Development log</title>
+    <link>https://newgalahad.com/devlog/</link>
+    <description>Gameplay pictures and notes from development.</description>
+    <item>
+      <title>Make the Desert Green · Where does the water go?</title>
+      <link>https://newgalahad.com/devlog/make-the-desert-green/#note-follow-the-water</link>
+      <guid>https://newgalahad.com/devlog/make-the-desert-green/#note-follow-the-water</guid>
+      <description>2026-12-26 · When you dig through a dam, we want you to look up from the shovel. The first trickle ought to tell you which way to walk.</description>
+    </item>
+    <item>
+      <title>Broken Symmetry · A cave you can walk into at low tide</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/#note-low-tide</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/#note-low-tide</guid>
+      <description>2026-12-26 · We set the tide low and walked about 26 metres into a sea cave. A second look at the coast turned up a stranger sight. Saplings were growing straight out of sheer cliffs.</description>
+    </item>
+    <item>
+      <title>Fill the Grand Canyon · One cup against a canyon</title>
+      <link>https://newgalahad.com/devlog/fill-the-grand-canyon/#note-one-cup</link>
+      <guid>https://newgalahad.com/devlog/fill-the-grand-canyon/#note-one-cup</guid>
+      <description>2026-12-26 · Stand on the rim of the Grand Canyon with a cup of water. Tip it out. From up here, would you even see where it landed?</description>
+    </item>
+    <item>
+      <title>Unsettled · It’s your house. They’re the intruders.</title>
+      <link>https://newgalahad.com/devlog/unsettled/#note-haunting</link>
+      <guid>https://newgalahad.com/devlog/unsettled/#note-haunting</guid>
+      <description>2026-12-26 · In Unsettled, you’re the ghost. There are humans in your house, and you’d like them to leave.</description>
+    </item>
+    <item>
+      <title>Broken Symmetry · When a creek meets a cliff</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/#note-over-the-edge</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/#note-over-the-edge</guid>
+      <description>2026-12-26 · A stream used to keep going straight out into thin air. Now it falls over the edge, gathers in a pool below and finds its way back to the creek.</description>
+    </item>
+    <item>
+      <title>Make the Desert Green · A flower under the dust</title>
+      <link>https://newgalahad.com/devlog/make-the-desert-green/#note-under-the-dust</link>
+      <guid>https://newgalahad.com/devlog/make-the-desert-green/#note-under-the-dust</guid>
+      <description>2026-12-26 · There’s a quieter way to bring flowers back to the desert. Point the nozzle at a dusty tile and follow the first line of colour that appears.</description>
+    </item>
+    <item>
+      <title>Broken Symmetry · What holds back a mill pond?</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/#note-mill-pond</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/#note-mill-pond</guid>
+      <description>2026-12-24 · We got the pond to sit between its banks, then looked up from the dry riverbed. The water ended in a ripple on bare sand. We’d left out the very thing holding it back.</description>
+    </item>
+  </channel>
+</rss>
