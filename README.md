@@ -6,9 +6,81 @@ GitHub Pages serves the checked-in HTML from the root of main. Run `python3 _sou
 
 ## Add a title
 
-1. Give the game a permanent lowercase slug such as `make-the-desert-green`. Create `_source/games/<slug>/`. Use the existing game.json as a field guide. Lower order numbers come first.
+1. Give the game a permanent lowercase slug such as `make-the-desert-green`. Create `_source/games/<slug>/`. Set up the devlog and platforms below first. Use the existing game.json as a field guide. Lower order numbers come first.
 2. Add overview.html, support.html and privacy.html in that folder. Write a policy specific to the game's actual behavior. The templates accept `$name`, `$base` (the game path without its trailing slash), `$email` and `$art`. Escape a literal dollar sign as `$$`.
 3. Put hero.webp (panorama), hero-mobile.webp, title.png (transparent), cover.jpg (1200 × 630) and at least one 16:9 screenshot under `games/<slug>/art/`. List the screenshot files, alt text and captions in game.json.
 4. Rebuild and verify the catalog, support directory, website privacy directory and sitemap. The game page, player support, and game policy are generated at `/games/<slug>/`, `/games/<slug>/support/` and `/games/<slug>/privacy/`. Link directly to the last URL in the app and store.
 
 Keep `/privacy/` reserved for the oldest Make the Desert Green clients. It permanently points at that game's policy regardless of catalog order. Website privacy lives separately under `/studio/privacy/`.
+
+## Development log and platforms
+
+Use Python 3.10 or newer. Both [the devlog](https://newgalahad.com/devlog/) and the platform directory work without JavaScript. A game may have a log long before it has the artwork and policies for a full game page. For a new title, first add its permanent slug and display name to `titles` in `_source/devlog.json`, a first public note and a matching entry in `_source/platforms.json`. Use the same slug and name if you later add a full game page.
+
+**This is a public repository.** Prepare drafts and review permissions privately. Add only reviewed text and images. Avoid private filenames, personal information, hidden test links, unreleased builds, internal notes and images with metadata. Check the rendered result before sharing a branch.
+
+### Add a note
+
+Any writing tool can supply a JSON object or array through standard input. Prepare it outside this public checkout, one stable ID per story. In a single publisher checkout, use the first command for a dry run. After reviewing the exact public text and any pictures, the second command adds the notes locally, rebuilds the site and checks the output.
+
+~~~sh
+python3 -B _source/add_notes.py < ../approved-notes.json
+python3 -B _source/add_notes.py --apply < ../approved-notes.json
+~~~
+
+This example repeats an existing note so you can test a retry without adding a post.
+
+~~~json
+{
+  "game": "fill-the-grand-canyon",
+  "id": "one-cup",
+  "date": "2026-12-26",
+  "kind": "Design",
+  "title": "One cup against a canyon",
+  "body": [
+    "Stand on the rim of the Grand Canyon with a cup of water. Tip it out. From up here, would you even see where it landed?",
+    "That’s the problem we started with in Fill the Grand Canyon. In a game about pouring a little more water each time, the first cup has to feel worth the trip. How soon should you be able to look down and pick out your own little patch of blue?"
+  ]
+}
+~~~
+
+For a picture, supply `image`, `alt` and `caption` together. The reviewed image must already exist in this checkout. Keep evidence and internal instructions outside this file. An identical note is a no-op. A reused ID with different content stops the entire batch for review. Correct an existing entry in `_source/devlog.json` directly, keeping its ID. Run the verification steps below and review the diff. These commands have no publishing credentials and never commit, push or deploy.
+
+- Use an existing entry as the field guide. Choose a permanent, globally unique ID and the date of the note or original development day. This is separate from a release date. Choose Design, In development, Playtest or Released. Keep one idea per note. Describe a concrete moment in play, what changed and any relevant limitation. Label experiments accurately.
+- Write plain text paragraphs. Use a reviewed image in `assets/devlog/` or the game's public art directory. Include alt text and a caption with useful context. For text only, leave image, alt and caption as empty strings.
+- The studio log is a selection. For Broken Symmetry, use the dated [original log](https://mackiedrew.github.io/broken-symmetry-site/log.html), preserve test conditions, verify the corresponding day anchor and keep the original publishing process intact. The initial pond, falls and shore images are copies of the [public images](https://github.com/mackiedrew/broken-symmetry-site/tree/7d1620c33c597330109587128ef779b4a665c8b7/pictures) 63267c872f8c8013, b97d8831cdafbb66 and 0b83b5996399a9da respectively.
+- Preserve the slug and ID when correcting a note. Permanent links, dated sections, the sitemap and the [RSS feed](https://newgalahad.com/devlog/feed.xml) are generated together. The feed covers all titles.
+
+### Refresh the Broken Symmetry archive
+
+The [studio archive](https://newgalahad.com/devlog/broken-symmetry/) has a local page per day, a [daily feed](https://newgalahad.com/devlog/broken-symmetry/feed.xml) and all approved photos. The all-games feed keeps the editorial highlights. The archive is a reviewed snapshot. The game’s existing publishing process remains authoritative.
+
+After a public log update, use a clean checkout of [the public site](https://github.com/mackiedrew/broken-symmetry-site) at the reviewed commit. Compare new entries and pictures with the prior revision in `_source/broken-symmetry.json`. Confirm publication rights, captions and privacy for the studio site before copying files. Keep children, personal data, private links and internal records out. Preserve exclusions in `_source/import_log.py`. Never copy a whole source directory or run an upstream generator in this checkout.
+
+~~~sh
+LOG=../broken-symmetry-site
+REV=$(git -C "$LOG" rev-parse HEAD)
+python3 -B _source/import_log.py "$LOG/log.html" --revision "$REV" --copy-reviewed
+python3 -B _source/import_log.py "$LOG/log.html" --revision "$REV" --check
+~~~
+
+Run the verification steps below. Inspect a day with notes, a gallery-only day, the newest pictures and the feed. The importer refuses unexpected markup, a smaller history or a changed image under the same name. If a public correction removes content, review the affected entries and retire obsolete files explicitly before regenerating. Keep day URLs stable. A new date in this archive does not require a new highlight.
+
+### Change a platform
+
+Use only `_source/platforms.json` for availability. It supplies the homepage, directory, game pages and per-game log. Each title has a map of stores. An empty map means no platform announced. The current store keys are `steam`, `google-play` and `app-store`. Add a checked product URL format and tests when supporting a new store.
+
+- For an announced target use `{"state": "planned"}`. Omit release dates and estimates. Keep private testing, submissions and review status outside the public file.
+- For a release use `{"state": "live", "url": "…"}` with the permanent HTTPS product link. Verify the product, intended market and ordinary customer access first. A wishlist, demo or invitation does not establish a live full game. The build checks URL format only.
+- Remove withdrawn stores promptly. Use planned again only for a confirmed return. Review the listing on the actual site after deployment.
+
+### Verify an edit
+
+~~~sh
+python3 _source/build.py
+python3 _source/build.py --check
+python3 -B -m unittest discover -s _source
+git diff --check
+~~~
+
+Preview the homepage, `/games/#platforms`, `/devlog/`, the game's log, links, RSS and affected game page on small and large screens. Check the game gallery, support and legacy privacy links. Review obsolete pages explicitly. Commit source, approved assets and generated outputs together.
