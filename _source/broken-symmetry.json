@@ -1,5 +1,5 @@
 {
-  "revision": "a81f0701c5045abba116c61210e9b868b709ce39",
+  "revision": "948bd30f66a1aeaf49b4964044835e71ee2c728b",
   "days": [
     {
       "date": "2026-12-27",
@@ -10,7 +10,7 @@
         },
         {
           "title": "Milk, butter and ale by hand, and a pedlar on the road",
-          "text": "You can now milk a farm's cow into a bucket, churn butter, press a small soft cheese and eat bread and butter. Barley steeped and left to sprout becomes malt, and a tub by the fire, held warm with hot stones, ferments into small ale over two days. Venison and crab apples hang on a rack over a slow fire to smoke and dry, and in each town one house hangs a bundle of cut boughs over its door and sells ale by the cup. We did each once on one test world, handing out the stock, the malt, the wood and the bucket, raising our test player's strength and moving the clock ahead by command. Someone who didn't do the work then read it; since then a laid fire lights when struck instead of the key doing something else nearby, the rack shows each piece as it's hung, the pail stands under the udder rather than by her front legs, and the bundle of boughs is drooping leafy sprigs. The townsfolk don't milk or brew yet, the ale sold by the cup comes from no stock, and we haven't eaten smoked meat days later. Our first picture of the milking showed little but a wall of cow hide and the first bundle of boughs read as smooth green balloons; we haven't yet looked at new pictures of either, or of the smoke rack. On days with no market, one of the town's people now walks out in the morning with a pack to a spot on a road, a different one each day, sets it down open beside a cloth laid with wares and stays five hours; you can buy from the pack, but it buys nothing back. When a family comes to live in a town, its grown folk now walk in along the road with a sack of their goods, though we were too far away to see the sack well. You can also take a sealed letter from one town's merchant to the other town's merchant, who pays you a small fee for it. We bought twice from the pack, watched one newcomer walk in and carried one letter on one test world, moving our test player, skipping the walk between the towns and setting the clock by command and sending the newcomer in again by a test command. A family that leaves still simply vanishes, and needles, pins and thread aren't goods yet. Nobody else has read the pedlar, the newcomers, the letter or the dairy's last mends, and no automatic test has been run."
+          "text": "You can now milk a farm's cow into a bucket, churn butter, press a small soft cheese and eat bread and butter. Barley steeped and left to sprout becomes malt, and a tub by the fire, held warm with hot stones, ferments into small ale over two days. Venison and crab apples hang on a rack over a slow fire to smoke and dry, and in each town one house hangs a bundle of cut boughs over its door and sells ale by the cup. We did each once on one test world, handing out the stock, the malt, the wood and the bucket, raising our test player's strength and moving the clock ahead by command. Someone who didn't do the work then read it; since then a laid fire lights when struck instead of the key doing something else nearby, the rack shows each piece as it's hung, the pail stands under the udder rather than by her front legs, and the bundle of boughs is drooping leafy sprigs. The townsfolk don't milk or brew yet, the ale sold by the cup comes from no stock, and we haven't eaten smoked meat days later. We've since looked at the new pictures: the milker stands beside the cow rather than kneeling to it, the haunches on the smoke rack still read as smooth red teardrops and no smoke rises from the rack yet; milk carried in the hands is also drawn as a plain grey box. On days with no market, one of the town's people now walks out in the morning with a pack to a spot on a road, a different one each day, sets it down open beside a cloth laid with wares and stays five hours; you can buy from the pack, but it buys nothing back. When a family comes to live in a town, its grown folk now walk in along the road with a sack of their goods, though we were too far away to see the sack well. You can also take a sealed letter from one town's merchant to the other town's merchant, who pays you a small fee for it. We bought twice from the pack, watched one newcomer walk in and carried one letter on one test world, moving our test player, skipping the walk between the towns and setting the clock by command and sending the newcomer in again by a test command. A family that leaves still simply vanishes, and needles, pins and thread aren't goods yet. Nobody else has read the pedlar, the newcomers, the letter or the dairy's last mends, and no automatic test has been run."
         },
         {
           "title": "The sea and the shore, finished for now",
@@ -73,6 +73,22 @@
           "alt": "A bay mare grazing at the edge of a wood, her neck brought down in one curve and her head low to the ground. We moved our test player there, cleared the weather and placed the camera by command. It was taken before a second look stopped the neck being drawn longer than it really is; her mane is still a flat sheet, and since then the muzzle stops a short way above the grass. Nobody is in the picture.",
           "title": "Horses grazing",
           "caption": "A bay mare grazing at the edge of a wood, her neck brought down in one curve and her head low to the ground. We moved our test player there, cleared the weather and placed the camera by command. It was taken before a second look stopped the neck being drawn longer than it really is; her mane is still a flat sheet, and since then the muzzle stops a short way above the grass. Nobody is in the picture."
+        },
+        {
+          "file": "75687c67c63603af.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A smoke rack our test player stood over a fire's coals, three haunches of venison and a string of crab apples hung from it. The haunches still read as smooth red teardrops and no smoke rises yet; two poles of an unfinished hurdle stand at the left, and the work keys show at the top left. We handed out the venison, the apples and the wood, moved our test player and placed the camera by command. Nobody is in the picture.",
+          "title": "Ale, butter and the smoke rack",
+          "caption": "A smoke rack our test player stood over a fire's coals, three haunches of venison and a string of crab apples hung from it. The haunches still read as smooth red teardrops and no smoke rises yet; two poles of an unfinished hurdle stand at the left, and the work keys show at the top left. We handed out the venison, the apples and the wood, moved our test player and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "fd87bcf25b8ca6d1.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A bundle of drooping leafy boughs hung before a house door, the sign that ale is sold there by the cup. We moved our test player there by command. Nobody is in the picture.",
+          "title": "Ale, butter and the smoke rack",
+          "caption": "A bundle of drooping leafy boughs hung before a house door, the sign that ale is sold there by the cup. We moved our test player there by command. Nobody is in the picture."
         }
       ]
     },
