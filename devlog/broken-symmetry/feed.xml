@@ -5,6 +5,12 @@
     <link>https://newgalahad.com/devlog/broken-symmetry/</link>
     <description>Development notes and pictures from New Galahad Studios.</description>
     <item>
+      <title>2026-12-27 · Selling game at market, and the merchant's pack horse</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-27/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-27/</guid>
+      <description>2 notes. On market day you can now sell venison, hare or boar at the merchant's stall. One of the town's households buys it, the one with the most coin and never the hunter's own, so the meat goes to a family and the merchant still never takes in food. The merchant now also brings a pack horse, which walks a few paces behind on the road in and home again and grazes tethered behind the stall with a basket on each flank. We sold venison once and watched the horse come and go on one test world, setting the clock, running the world ahead to a market day, moving our test player and handing out the venison by command. Someone who didn't do the work then read all of market day. They found it working and its rules kept, but the stall stood on top of the masons' yard in the square, the horse could walk the road without its merchant, and the handbell was said to be a real bought thing when the game has no such thing yet. Now the stall stands clear of what is already in the square, the horse follows its merchant, the bell is called a stand-in, the horse's baskets are now woven willow rather than plain boxes, and the awning's red edge is a deep madder rather than salmon. We looked at that once; nobody else has read these mends, and the last version wasn't rebuilt to check. We still haven't seen the bell in the crier's hand, heard it ring, or seen the striker's hurdle of nails. Up close it still looks poor: the awning is only a red strip with no linen roof over the board, the grazing horse's head sinks into the ground, the jars look like giant eggs and the goods are stand-ins. Those go to the next look pass. No automatic test has been run.</description>
+    </item>
+    <item>
       <title>2026-12-26 · The rocky shore, a second pass</title>
       <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-26/</link>
       <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-26/</guid>

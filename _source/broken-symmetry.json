@@ -1,6 +1,20 @@
 {
-  "revision": "7d1620c33c597330109587128ef779b4a665c8b7",
+  "revision": "8ce51cc8794d25f0f9331bf702a9cd2d2f51f13b",
   "days": [
+    {
+      "date": "2026-12-27",
+      "notes": [
+        {
+          "title": "Selling game at market, and the merchant's pack horse",
+          "text": "On market day you can now sell venison, hare or boar at the merchant's stall. One of the town's households buys it, the one with the most coin and never the hunter's own, so the meat goes to a family and the merchant still never takes in food. The merchant now also brings a pack horse, which walks a few paces behind on the road in and home again and grazes tethered behind the stall with a basket on each flank. We sold venison once and watched the horse come and go on one test world, setting the clock, running the world ahead to a market day, moving our test player and handing out the venison by command. Someone who didn't do the work then read all of market day. They found it working and its rules kept, but the stall stood on top of the masons' yard in the square, the horse could walk the road without its merchant, and the handbell was said to be a real bought thing when the game has no such thing yet. Now the stall stands clear of what is already in the square, the horse follows its merchant, the bell is called a stand-in, the horse's baskets are now woven willow rather than plain boxes, and the awning's red edge is a deep madder rather than salmon. We looked at that once; nobody else has read these mends, and the last version wasn't rebuilt to check. We still haven't seen the bell in the crier's hand, heard it ring, or seen the striker's hurdle of nails. Up close it still looks poor: the awning is only a red strip with no linen roof over the board, the grazing horse's head sinks into the ground, the jars look like giant eggs and the goods are stand-ins. Those go to the next look pass. No automatic test has been run."
+        },
+        {
+          "title": "Wool to cloth by hand",
+          "text": "You can now shear a sheep of a town flock with a knife, stroke by stroke. The fleece comes off whole, and that sheep stays shorn for the rest of the year. You spin the wool into yarn on a drop spindle, stand an upright loom of real timber with stones for its weights, hang a warp and weave woollen cloth pass by pass, then hem the cloth into a blanket and spread it on a bed. Some households in town now have a spinner at a spindle or a weaver at a loom, though we haven't looked at them yet. We did it all once on a new test world, handing out the knife, spindle, loom timber and bed by command, setting the clock and moving our test player to the flock by command. Our picture of the blanket showed a tree growing up through the bed, so the next part keeps furniture clear of trees. Shears from the smith, mending your own clothes, fulling, dyeing and linen aren't built yet. No automatic test has been run, and nobody else has read the work yet."
+        }
+      ],
+      "pictures": []
+    },
     {
       "date": "2026-12-26",
       "notes": [
