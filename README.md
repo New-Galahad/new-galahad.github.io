@@ -4,6 +4,12 @@
 
 GitHub Pages serves the checked-in HTML from the root of main. Run `python3 _source/build.py` from this folder after editing the templates or game content. Preview with `python3 -m http.server 8717 --bind 127.0.0.1`, then open [the local site](http://127.0.0.1:8717/). Commit the sources, assets and rebuilt pages together. No JavaScript is required to read the pages.
 
+## Game cards
+
+The homepage and games page share one catalog. A game without a full page uses its public devlog as the destination. Add its description and alt text to `_source/covers.json` and its illustrated WebP to `assets/covers/<slug>.webp` at roughly 1.91:1. Remove the preview entry when adding a full page. Keep test builds unlinked. The three initial preview covers are original AI-generated title illustrations, separate from gameplay captures.
+
+Planned Steam targets link to a title search until a public listing is verified. Never infer availability from a search. A verified live listing replaces the search link automatically.
+
 ## Add a title
 
 1. Give the game a permanent lowercase slug such as `make-the-desert-green`. Create `_source/games/<slug>/`. Set up the devlog and platforms below first. Use the existing game.json as a field guide. Lower order numbers come first.

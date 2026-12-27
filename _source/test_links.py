@@ -44,3 +44,21 @@ class SiteLinks(unittest.TestCase):
                     self.assertTrue(url.path in pages or (root / url.path[1:]).is_file())
                     if url.fragment:
                         self.assertIn(url.fragment, pages[url.path].ids)
+
+    def test_covers_and_platforms(self):
+        import journal
+        import platforms
+        from urllib.parse import quote_plus
+        root = build.ROOT
+        titles, _ = journal.load(root)
+        stores = platforms.load(root, titles)
+        for path in ("index.html", "games/index.html"):
+            html = (root / path).read_text(encoding="utf-8")
+            self.assertEqual(html.count('class="cover"'), len(titles))
+            self.assertNotIn("/play/unsettled", html)
+            for slug, title in titles.items():
+                devlog = (root / "devlog" / slug / "index.html").read_text(encoding="utf-8")
+                for page in (html, devlog):
+                    self.assertIn(platforms.status(stores[slug], title), page)
+                    if stores[slug].get("steam") == {"state": "planned"}:
+                        self.assertIn("store.steampowered.com/search/?term=" + quote_plus(title), page)

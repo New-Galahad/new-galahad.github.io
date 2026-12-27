@@ -118,7 +118,7 @@ def pages(root, games, page, studio, star, history=None):
             links = (f'<a href="{archive.route(history[0])}">Latest day →</a>'
                      '<a href="#highlights">Highlights</a>'
                      f'<a href="{archive.BASE}feed.xml">Game RSS</a>')
-        status = (f'<p class="platform-line">{platforms.status(listings[game])}</p>' if game else "")
+        status = (f'<p class="platform-line">{platforms.status(listings[game], titles[game])}</p>' if game else "")
         if not game:
             links = '<a href="/games/#platforms">Platforms</a>' + links
         subject = "Development log" if game else "New Galahad Studios"
