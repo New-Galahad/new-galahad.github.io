@@ -7,6 +7,50 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/unsettled-hands.jpg",
+      "alt": "A moonlit kitchen seen through the eyes of a ghost, whose own pale blue hands hold a pair of long shears.",
+      "caption": "Thimble, a tailor, waiting in the kitchen. Captured in the current development version.",
+      "game": "unsettled",
+      "id": "behind-your-own-eyes",
+      "date": "2026-12-27",
+      "kind": "In development",
+      "title": "You’re not looking down at the ghost any more",
+      "body": [
+        "Until now you watched Unsettled from above, like a dollhouse. In the version we’re building, you’re inside it. You drift down the hall at eye height, and when you want to be in the next room, you go through the wall.",
+        "The dollhouse hasn’t gone away. Once a second ghost wakes up, you can step back, see the whole house, and choose who goes where. Then you can look out through either of them.",
+        "It’s early. So far this works in one small house with two ghosts, and nobody outside the studio has played it yet."
+      ]
+    },
+    {
+      "image": "/assets/devlog/unsettled-startled.jpg",
+      "alt": "A person in a yellow cap and overalls stops in a dark parlour, mouth open, hands raised, staring toward the viewer.",
+      "caption": "Dev has just noticed you. The character models are still being rebuilt.",
+      "game": "unsettled",
+      "id": "nobody-scripts-the-scare",
+      "date": "2026-12-27",
+      "kind": "In development",
+      "title": "Nobody scripts the scare",
+      "body": [
+        "We made a list of the moments we love in haunted house films. Then we decided not to build any of them. Instead, your ghost can take hold of things, make a sound, hide, appear and disappear. The scene is up to you.",
+        "In one try, we slipped through a wall, sank to the floor and took hold of someone’s ankle. They panicked, their friend ran, and the fright woke the other ghost. None of that was written down anywhere.",
+        "What we still don’t know is whether it frightens people who didn’t make it. That’s the next thing to find out."
+      ]
+    },
+    {
+      "image": "/assets/devlog/unsettled-parlour.jpg",
+      "alt": "A dark parlour lit by moonlight through tall windows, with a sofa, a low table set for tea and a stone fireplace.",
+      "caption": "The parlour late in the evening, in the current development version.",
+      "game": "unsettled",
+      "id": "one-lamp-left-on",
+      "date": "2026-12-27",
+      "kind": "In development",
+      "title": "One lamp left on",
+      "body": [
+        "It’s the early 1980s, and it’s dark. Moonlight comes in through the windows and lies across the floor. Everything else is a lamp, a fire, or the television.",
+        "People in the house carry on in the light and get nervous without it, so the dark is something you can use. The hard part is keeping a room gloomy while still letting you read a face from across it. We’re not there in every room yet."
+      ]
+    },
+    {
       "game": "make-the-desert-green",
       "date": "2026-12-26",
       "id": "follow-the-water",
