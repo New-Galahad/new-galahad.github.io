@@ -60,9 +60,21 @@ class Showcase(unittest.TestCase):
     def test_photos(self):
         self.assertEqual(len(self.page.find('figcaption')), 11)
         shots = [img for img in self.page.find('img') if img.get('alt') and img['src'].endswith('.webp')]
-        self.assertEqual(len({img['src'] for img in shots}), 12)
+        self.assertEqual(len({img['src'] for img in shots}), 16)
         for shot in shots:
             self.assertTrue((ROOT / shot['src'].lstrip('/')).is_file())
+
+    def test_restoration(self):
+        scenes = [a for a in self.page.find('div') if 'data-scene' in a]
+        self.assertEqual([s['data-scene'] for s in scenes], ['Solstice Mill', 'Mosaic Baths', 'Festival of Rain'])
+        self.assertEqual(['hidden' in s for s in scenes], [False, True, True])
+        photos = {Path(i['src']).name: i for i in self.page.find('img') if i.get('alt')}
+        for scene in ('mill', 'baths', 'lantern'):
+            before, after = [photos[f'{scene}-{phase}.webp'] for phase in ('before', 'after')]
+            self.assertNotEqual(before['alt'], after['alt'])
+            for img in (before, after):
+                self.assertEqual((img['width'], img['height']), ('1920', '1080'))
+                self.assertEqual(img['loading'], 'lazy')
         slider, = self.page.find('input')
         self.assertEqual(slider['type'], 'range')
         self.assertTrue(slider['aria-label'])

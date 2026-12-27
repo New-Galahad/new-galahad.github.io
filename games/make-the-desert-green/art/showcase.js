@@ -22,12 +22,29 @@
   const split = frame.querySelector('input')
   const setSplit = () => {
     frame.style.setProperty('--split', split.value + '%')
-    split.setAttribute('aria-valuetext', split.value + '% dry, ' + (100 - split.value) + '% flowing')
+    split.setAttribute('aria-valuetext', split.value + '% before, ' + (100 - split.value) + '% after')
     frame.querySelector('.left-bank').hidden = split.value < 28
     frame.querySelector('.right-bank').hidden = split.value > 74
   }
+  const scenes = document.querySelector('.scenes')
+  const pairs = [...frame.querySelectorAll('[data-scene]')]
+  pairs.forEach(pair => {
+    const button = document.createElement('button')
+    const preview = pair.querySelector('img').cloneNode()
+    preview.alt = ''
+    button.append(preview, pair.dataset.scene)
+    button.setAttribute('aria-pressed', String(!pair.hidden))
+    button.addEventListener('click', () => {
+      for (const other of pairs) other.hidden = other !== pair
+      for (const pick of scenes.children) pick.setAttribute('aria-pressed', String(pick === button))
+      split.setAttribute('aria-label', 'Compare ' + pair.dataset.scene + ' before and after restoration')
+      split.value = split.defaultValue
+      setSplit()
+    })
+    scenes.append(button)
+  })
   split.hidden = false
-  document.querySelector('#compare-tip').textContent = 'Drag the divider or use the arrow keys to compare.'
+  document.querySelector('#compare-tip').textContent = 'Drag or use the arrow keys to compare.'
   split.addEventListener('input', setSplit)
   setSplit()
 })()

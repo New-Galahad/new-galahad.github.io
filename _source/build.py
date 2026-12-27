@@ -71,8 +71,8 @@ def page(path, title, description, body, game=None):
     extra = '<meta name="robots" content="noindex">' if path == "/404.html" else ""
     media = ""
     if game and path == game["base"] + "/" and (game["source"] / "showcase.html").is_file():
-        media = (f'<link rel="stylesheet" href="{game["art"]}/showcase.css">\n'
-                 f'<script defer src="{game["art"]}/showcase.js"></script>\n')
+        media = (f'<link rel="stylesheet" href="{game["art"]}/showcase.css?v=2">\n'
+                 f'<script defer src="{game["art"]}/showcase.js?v=2"></script>\n')
     if path.startswith(archive.BASE):
         extra = ('<link rel="alternate" type="application/rss+xml" title="Broken Symmetry · Devlog" '
                  f'href="{archive.BASE}feed.xml">')

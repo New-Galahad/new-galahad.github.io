@@ -25,12 +25,20 @@
 .field-page details p{color:var(--muted);margin-top:.8rem}
 .flood{color:var(--cream);background:#103c33}
 .water-grid,.lookbook,.setup,.help-row{display:grid;align-items:center;grid-template-columns:1.13fr .87fr;gap:0 7%;padding-block:var(--gap)}
+.water-grid{grid-template-columns:1.32fr .68fr;column-gap:5%}
 .water-story{grid-column:2;grid-row:1}
 .water-story .eyebrow{color:var(--honey)}
 .water-story p:not(.eyebrow),.photo-index>p:not(.eyebrow),.setup section>p:not(.eyebrow),.help-row p:not(.eyebrow){margin-top:1rem}
 .water-story p:not(.eyebrow),.field-features p{color:#e0efe3}
 .banks{grid-column:1;grid-row:1;align-self:center;min-width:0}
-.comparison{--split:46%;position:relative;border-radius:var(--round);overflow:hidden;background:#214a42;isolation:isolate}
+.scenes:not(:empty){margin-top:1.7rem;display:grid;gap:.85rem}
+.scenes button{display:flex;align-items:center;gap:1rem;font-weight:730;font-size:1rem;line-height:1.2;text-align:left;border-radius:8px;outline-offset:5px}
+.scenes img{width:86px;height:auto;border-radius:7px}
+.scenes button[aria-pressed=true]{color:var(--honey)}
+.scenes button[aria-pressed=true] img{outline:3px solid var(--honey);outline-offset:2px}
+.scenes button:focus-visible{outline:2px solid var(--cream);outline-offset:8px}
+@media(hover:hover){.scenes button:hover{text-decoration:underline;text-underline-offset:4px}}
+.comparison{--split:42%;position:relative;border-radius:var(--round);overflow:hidden;background:#214a42;isolation:isolate}
 .banks .comparison img{display:block;border-radius:0;box-shadow:none}
 .bare,.comparison input,.divider{position:absolute;inset:0}
 .bare{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
@@ -72,6 +80,8 @@
 .help-actions a:first-child:hover{background:#236252;text-decoration:none}
 @media(max-width:1000px){
   .field-page .feature,.water-grid,.lookbook,.setup{column-gap:5%}
+  .water-grid{grid-template-columns:1.2fr .8fr}
+  .scenes:not(:empty){margin-top:1.2rem}
   .field-jump{gap:0 1.5rem}
   .field-page .feature{align-items:center;grid-template-columns:.9fr 1.1fr}
   .field-page h2{font-size:clamp(2.2rem,4vw,3rem)}
@@ -84,6 +94,10 @@
   .field-jump a{font-size:clamp(.78rem,3.45vw,.95rem);min-height:44px}
   .field-page .feature,.water-grid,.field-features,.lookbook,.setup,.help-row{grid-template-columns:1fr;row-gap:1.8rem}
   .water-story,.banks{grid-row:auto;grid-column:1}
+  .scenes:not(:empty){grid-template-columns:repeat(3,1fr);margin-top:1.6rem;gap:1rem}
+  .scenes button{flex-direction:column;gap:.72rem;text-align:center;font-size:.9rem;text-wrap:balance}
+  .scenes img{width:100%}
+  .banks figcaption{font-size:.84rem}
   .field-features{gap:1.75rem;margin-top:.35rem}
   .field-features>div{position:relative;padding-left:3.1rem}
   .field-features svg{position:absolute;left:0;top:0;width:30px;height:30px}
