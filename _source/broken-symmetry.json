@@ -1,5 +1,5 @@
 {
-  "revision": "9a3f8193f4452f10c32e76d0da697d44c7ae8f06",
+  "revision": "466750b8f2074c8a075e2f53361c4b4179b3764b",
   "days": [
     {
       "date": "2026-12-27",
@@ -10,7 +10,7 @@
         },
         {
           "title": "Plants of the open country",
-          "text": "Twenty more wild plants now grow with bodies of their own, each where its ground suits it: heather in purple flower under the pines, gorse as dense spiny domes, tussock grass on the high tops and scattered over the stony ground above the trees, flax fans and plumed grasses on wet ground, yellow sedge on the dunes, and thistles, nettles and yarrow on pasture. A few days after heavy autumn rain, field mushrooms come up on pasture for about six days, and you can pick them with an empty hand. We walked into a high tussock basin and picked three mushrooms on one test world, moving our test player and setting the clock by command, and for the mushrooms running the world on, using a test console and changing a setting so their caps were already up. The high ground farther than about 160 metres away is still a flat colour, you can walk straight through shrubs, the gorse's newest shape has only been seen in a picture tour set to a spring day, picked mushrooms can't be eaten yet, and the plants may grow too thick in places. Nobody else has finished reading this yet, and no automatic test has been run."
+          "text": "Twenty more wild plants now grow with bodies of their own, each where its ground suits it: heather in purple flower under the pines, gorse as dense domes of narrow spines starred yellow in spring, tussock grass on the high tops and scattered over the stony ground above the trees, flax fans and plumed grasses on wet ground, yellow sedge on the dunes, and thistles, nettles and yarrow on open pasture. After heavy rain, or a wet month in late summer, field mushrooms come up on open pasture for about ten days, and you can pick them with an empty hand; the woodland fungi too show only after rain. We walked into a high tussock basin and picked three mushrooms on one test world, moving our test player and setting the clock by command, and for the mushrooms running the world on, using a test console and changing a setting so their caps were already up. Someone who didn't do the work then read it and opened every picture. They found the gorse drawn with broad leaves like a laurel, the woodland fungi standing all through their season whatever the weather, field mushrooms growing on the woodland floor under trees, and on our test world enough rain for the mushrooms in only about half the years, so a player could easily never see them. Now the gorse has narrow spines, every fungus waits for rain, the open country's plants give way under trees, and a less wet month is enough: on our test world this year's mushrooms came up on their own for ten days, which we saw in the world's records rather than in play, as we did the woodland fungi waiting for rain. The high ground farther than about 160 metres away is still a flat colour, you can walk straight through shrubs, the new gorse has only been seen in a picture tour set to a spring day, we haven't picked a mushroom that came up on its own, picked mushrooms can't be eaten yet, the caps are small and easy to miss, and the plants may grow too thick in places. Nobody else has read the mends, and no automatic test has been run."
         },
         {
           "title": "The pedlar's pack, after a second look",
@@ -115,7 +115,7 @@
           "width": 1600,
           "height": 900,
           "alt": "Pale gold tussock grass fills a high basin under grey crags, seen on a walk in from the edge of the wood. We moved our test player to the start of the walk and set the clock by command. Nobody is in the picture.",
-          "title": "Plants of the open country (still being built)",
+          "title": "Plants of the open country",
           "caption": "Pale gold tussock grass fills a high basin under grey crags, seen on a walk in from the edge of the wood. We moved our test player to the start of the walk and set the clock by command. Nobody is in the picture."
         },
         {
@@ -125,6 +125,14 @@
           "alt": "By a camp fire at night, seen through our test player's eyes: their own hand holds a lit candle, its flame warm. It was lit with the fire steel still in hand. We turned hunger and thirst off, set the clock and the weather and moved our test player there by command. Only the player's own hand is in the picture.",
           "title": "A sea stack of weathered rock and a candle in the hand",
           "caption": "By a camp fire at night, seen through our test player's eyes: their own hand holds a lit candle, its flame warm. It was lit with the fire steel still in hand. We turned hunger and thirst off, set the clock and the weather and moved our test player there by command. Only the player's own hand is in the picture."
+        },
+        {
+          "file": "4cf089934a73cb6f.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Purple heather in flower among the stumps of a steep felled slope above the sea, with fern and a young tree in front. We moved the camera there, set the morning light and held the weather still by command. Nobody is in the picture.",
+          "title": "Plants of the open country",
+          "caption": "Purple heather in flower among the stumps of a steep felled slope above the sea, with fern and a young tree in front. We moved the camera there, set the morning light and held the weather still by command. Nobody is in the picture."
         }
       ]
     },
