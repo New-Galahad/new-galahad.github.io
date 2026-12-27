@@ -5,9 +5,24 @@
   "cover_alt": "A stream flows between a red canyon and a blooming orchard.",
   "screenshots": [
     {
+      "file": "lantern.webp",
+      "alt": "Lanterns light the branches of a flowering tree beside a stream at night.",
+      "caption": "Festival of Rain"
+    },
+    {
       "file": "mill.webp",
       "alt": "Water sprays from a brass nozzle across a stream toward a wooden mill at sunrise.",
       "caption": "First light at the mill"
+    },
+    {
+      "file": "opal.webp",
+      "caption": "Opal Canyon",
+      "alt": "A jet washes away clay to reveal pink and orange bands of rock in the shape of a flower."
+    },
+    {
+      "file": "visitor.webp",
+      "caption": "A returning visitor",
+      "alt": "A blue butterfly hovers above lily pads in a turquoise pool."
     },
     {
       "file": "baths.webp",
@@ -15,19 +30,24 @@
       "caption": "Mosaic Baths"
     },
     {
-      "file": "lantern.webp",
-      "alt": "Lanterns light the branches of a flowering tree beside a stream at night.",
-      "caption": "Festival of Rain"
-    },
-    {
-      "file": "pier.webp",
-      "alt": "A sailboat floats in a sheltered inlet beside the covered pier.",
-      "caption": "Saltworks Harbor"
+      "file": "beacon.webp",
+      "caption": "Beacon Quay",
+      "alt": "A striped red lighthouse stands above the water beside a moored boat."
     },
     {
       "file": "mural.webp",
       "alt": "A spray of water reveals a flower in blue and gold beneath a layer of dirt.",
       "caption": "Mosaic restoration"
+    },
+    {
+      "file": "orchard.webp",
+      "caption": "Sunwheel Orchard",
+      "alt": "The player sprays an orchard from above as small trees grow on a rounded green hill."
+    },
+    {
+      "file": "pier.webp",
+      "alt": "A sailboat floats in a sheltered inlet beside the covered pier.",
+      "caption": "Saltworks Harbor"
     },
     {
       "file": "river.webp",

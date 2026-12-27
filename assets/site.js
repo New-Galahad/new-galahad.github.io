@@ -23,10 +23,25 @@ if (gallery) {
   const counters = document.querySelectorAll('.counter')
   const captions = document.querySelectorAll('.caption')
   const buttons = document.querySelectorAll('button[data-step]')
+  const strip = document.querySelector('.game-thumbs')
+  const thumbs = strip ? slides.map((slide, i) => {
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.setAttribute('aria-label', 'Show ' + slide.querySelector('figcaption').textContent)
+    button.setAttribute('aria-controls', gallery.id)
+    const image = slide.querySelector('img').cloneNode()
+    image.loading = 'lazy'
+    image.alt = ''
+    button.append(image)
+    button.addEventListener('click', () => show(i))
+    strip.append(button)
+    return button
+  }) : []
   let current = 0
   function show(n) {
     current = (n + slides.length) % slides.length
     slides.forEach((slide, i) => slide.hidden = i !== current)
+    thumbs.forEach((button, i) => button.setAttribute('aria-pressed', String(i === current)))
     const img = slides[current].querySelector('img')
     const caption = slides[current].querySelector('figcaption').textContent
     counters.forEach(el => el.textContent = (current+1) + ' / ' + slides.length)

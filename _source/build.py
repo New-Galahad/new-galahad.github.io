@@ -69,13 +69,17 @@ def page(path, title, description, body, game=None):
                       f'<a href="{base}/privacy/">Game privacy</a>') + footer
         share, alt = game["art"] + "/cover.jpg", game["cover_alt"]
     extra = '<meta name="robots" content="noindex">' if path == "/404.html" else ""
+    media = ""
+    if game and path == game["base"] + "/" and (game["source"] / "showcase.html").is_file():
+        media = (f'<link rel="stylesheet" href="{game["art"]}/showcase.css">\n'
+                 f'<script defer src="{game["art"]}/showcase.js"></script>\n')
     if path.startswith(archive.BASE):
         extra = ('<link rel="alternate" type="application/rss+xml" title="Broken Symmetry · Devlog" '
                  f'href="{archive.BASE}feed.xml">')
         share, alt = "/assets/devlog/falls.jpg", "A waterfall across a rocky valley in Broken Symmetry."
     PAGES[path] = render("page.html", body=body, footer_links=footer, canonical=URL+path,
                          title=title, description=description, share=URL+share, share_alt=alt,
-                         extra=extra)
+                         extra=extra, media=media, version=3 if media else 2)
 
 
 def article(title, body, game=None):
@@ -96,8 +100,15 @@ def game_pages(game):
              f'<a href="/devlog/{src.name}/">Devlog {ICONS["right"]}</a>'
              f'<a href="{base}/support/">Player support {ICONS["right"]}</a>'
              f'<a href="{base}/privacy/">Privacy policy {ICONS["right"]}</a></div></div>')
-    body = render("game.html", **game, overview=render(src/"overview.html", **game),
-                  figures="\n".join(figures), game_links=links)
+    gallery = render("gallery.html", figures="\n".join(figures))
+    feature = src / "showcase.html"
+    if feature.is_file():
+        action = render(src / "action.html")
+    else:
+        feature = "feature.html"
+        action = f'<a class="primary" href="#game">Explore the game {ICONS["down"]}</a>'
+    content = render(feature, **game, overview=render(src/"overview.html", **game), gallery=gallery)
+    body = render("game.html", **game, hero_action=action, content=content, game_links=links)
     page(base+"/", f"{name} · {STUDIO}", game["description"], body, game)
     for slug, heading, description in [
         ("support", "Player support", f"Get help with {name} and contact {STUDIO}."),
