@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Broken Symmetry · Development log</title>
+    <link>https://newgalahad.com/devlog/broken-symmetry/</link>
+    <description>Development notes and pictures from New Galahad Studios.</description>
+    <item>
+      <title>2026-12-26 · The rocky shore, a second pass</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-26/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-26/</guid>
+      <description>10 notes · 14 pictures. The rocky shore has had a second pass. The cliff line now runs in bays, points and clefts with a ragged top, a sea stack is a pillar of jointed blocks between ten and twenty-six metres tall, and fallen blocks lie at the foot of the higher faces. The dunes behind beaches that face the wind are bare sand, and the wrong prompt to gather leaf litter inside a sea cave is gone. We walked our test player across the bared shelf at low water and about twenty-six metres into a sea cave, moving them by command and running the clock on to low water. Someone who didn't do the work then read it all. They found the cliffs, the shelf and the tide, the caves, the fallen blocks and the sand flats working, but saplings and bare poles grew straight out of sheer faces and the dunes carried beach pebbles. They also found a stack still looks like four rounded boxes piled up, and a bay seen from the sea like one pale, even wall. Now no tree stands on ground too steep for it and the dune sand is clean. We looked at those two once from placed cameras at noon with the weather held clear, on one test world, and one automatic test checks the steep ground. On new worlds the cliffs also keep clear of a village's fields, which we counted on a test world but never looked at. Nobody else has read these last mends. Still open: the stacks' boxy look and the even bays, which come up again when the shore gets its waves; rock pools that keep their water at low tide; mud on the sheltered flats; small islands offshore; and a picture that shows a dune's ridge. Worlds made before this are refused, and a new one starts.</description>
+    </item>
+    <item>
+      <title>2026-12-24 · The weir has a body, and a second look at the potter's yard</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-24/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-24/</guid>
+      <description>31 notes · 43 pictures. Earlier today we wrote that the town's weir still wasn't drawn, so its pond just ended in broken water. Now the weir is drawn with a body: a row of timber stakes across the river and into both banks, boards behind them, a beam along the top and a spread of stone below, with white water running over the stone. It's drawn only. Nothing is taken from the town's stores for it yet, and it doesn't stop your feet. We've seen it only through placed cameras, with the clock set to midday and the weather cleared, on one test world. Nobody has walked to it. From the bank it reads as a weir, in plain flat colours. From low in the river below, a dark band shows under the stones across the whole width. We don't know what it is yet, and it's next to be mended. Someone who didn't do the work has also read the evening's work on the potter's yard, people at rest and the village, and opened every picture, without running anything. Their word was: not all done. The seated potter holds, and so does the new lichen on the roadside stone. Lit windows in the village had worked all along. Our earlier dark picture had looked at workshops, which have no lamp. Folded arms were still not right. From across a street they read as crossed arms, but close up the hands hung in the air and nothing was tucked in. The gale's dust rose in the hedge and not on the road. The village's open place looked nearly the same before and after, and we had claimed more for it than the pictures showed. And nothing had been looked at on the newest build of the game. The fold of the arms has now taken three mends. In the third, one hand is tucked in at the ribs under the other arm, and the other hand closes round the upper arm. We've seen it on six grown bodies on a test stage, and not yet from the front in a street. The dust is now set to drift seven metres at most. In our one look the puffs still stood in the trees seven to ten metres downwind of the road, and none showed plainly over the road itself. The edge of the village's place is scuffed a little. The place is still mostly bare brown earth. It needs grass, and the game grows almost none there yet. Earlier today we also wrote that our test firing failed for want of fuel. That was wrong. Our own test had set seven pieces, and a stack needs eight to light. With eleven set it fired, and the cold stack's prompt named a pot, with three pots drawn. We still haven't seen a fired pot lying about in the world. We looked once at the windows, the stone and the village on the newest build. We didn't find the town's potter at work there, and don't know why yet. For these looks we moved our test player by command, set the clock, turned hunger and thirst off, called calm weather, a gale and a dry day, switched the dust between its old and new settings, opened a clay yard by command and skipped a day twice. Nobody else has read these last mends.</description>
+    </item>
+    <item>
+      <title>2026-12-23 · Frost at dawn, and corn that parts round you</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-23/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-23/</guid>
+      <description>27 notes · 53 pictures. Frost lies on the fields now. On a cold, clear dawn the fields, the grass and the stubble go grey white, and by midday it's gone. It was made earlier today and never showed, because it crept in too slowly to arrive. That's mended. We first saw it by holding the weather cold. Then we ran a winter world on until its own weather made a clear dawn well below freezing. We held no weather. We placed the camera and set the clock, and the frost was there at sunrise and gone at half past twelve. Standing corn now parts round you as you walk through it. Our scripted test player walked 118 metres through ripe barley with the normal keys, looking down at the stalks. We moved them to the field by command first and set the clock and the weather. Each field's crop now stops at its own line. Before, thin slivers past a line took the neighbour's crop. Weeds in the stubble are thinner. Ripe barley is a deeper straw colour, so on the test world where we looked it reads apart from the beach. We've now looked at spring, summer, autumn and winter from the hill, and at three more test worlds from above, one of them larger. Crops, ploughed ground and field lines looked alike there. On one, ploughed soil runs out onto the beach, and on the larger one a flat sheet of water lies over a ploughed field. Someone else read the work through. They let the standing corn, the ripening patches, the sheaves in rows and the parting stand. They found that nobody had seen frost on a dawn the world made itself, that the resting field had no picture, that we'd looked at too few worlds, and that some checks hadn't been run. Those four are mended, and nobody else has read the mends. Not done: where three fields meet, the corner still jogs in a ten metre step. That needs the fields laid out anew. Weeds are drawn by how weedy the ground is, but they aren't yet real plants of named kinds. The frost is worked out from the air and sky of the moment, and the world keeps no record of it. A hard frost reads close to snow. A ripe field far off still reads a bit like sand, and the stalks stop in a plain arc about fifty metres out. From far off in spring every field is one bright green. We haven't measured what this costs in speed, or watched it with two players at once.</description>
+    </item>
+    <item>
+      <title>2026-12-22 · Counting every bad stream</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-22/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-22/</guid>
+      <description>22 notes · 25 pictures. We now have a check that walks every water in a world and compares it with the ground. On our first test island about seven in ten had some fault. Most of those were creeks and streams, many of them up in the mountains. Some are too thin to show, some hang over lower ground, and some don't quite meet the river they join. The check also explained a dark bar we kept seeing in the sky. It was the overflow of a lake, drawn far above the ground. Nothing is mended yet. That starts next, with the running water.</description>
+    </item>
+    <item>
+      <title>2026-12-21 · A square block</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-21/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-21/</guid>
+      <description>5 notes · 3 pictures. The masons' yard sold our builder a rough block of sandstone weighing 176 kilos. It took 170 strokes with four tools, one after another, to square it. Six of them slipped. The builder left the game partway through and came back to the same half-finished face. The tools were lent for that test. The smith has since begun to sell them.</description>
+    </item>
+    <item>
+      <title>2026-12-20 · One order, one wedge</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-20/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-20/</guid>
+      <description>82 notes. Our test builder asked for the wedge before the smith had made it and went away empty-handed. Once it was ready, we sent the same request twice. The second reply confirmed the first handover. It didn't put another wedge in the pack. A fresh request found the order closed. We've since changed the counter to show when there's something to collect. That part still needs a try in town.</description>
+    </item>
+    <item>
+      <title>2026-12-19 · When a wounded boar turns</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-19/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-19/</guid>
+      <description>7 notes. Once a wounded boar stops running, it can turn towards a hunter who comes too close. In a test with two hunters it turned to follow the nearer one, then turned back when both withdrew. Look closely to see whether it faces you. The charge is still to come.</description>
+    </item>
+    <item>
+      <title>2026-12-14 · Making bricks and tiles</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-14/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-14/</guid>
+      <description>2 pictures. The first bricks made by hand, from dug clay to the fire, each its own shade.</description>
+    </item>
+    <item>
+      <title>2026-12-09 · Trestles for large work</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-09/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-09/</guid>
+      <description>8 pictures. A pair of trestles made by hand from a riven oak pole and riven ash, set by a doorway as a stand for a door.</description>
+    </item>
+    <item>
+      <title>2026-12-08 · Measure an opening</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-08/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-08/</guid>
+      <description>21 pictures. A story stick laid in a cottage window takes its real width, height and how far it is out of square.</description>
+    </item>
+    <item>
+      <title>2026-12-07 · Polishing at the bench</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-07/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-07/</guid>
+      <description>28 pictures. A wedge rubbed bright with the polishing stick in the bench vise, sixteen strokes from the forge's black.</description>
+    </item>
+    <item>
+      <title>2026-12-06 · Set a work stop (Smithing perk)</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-06/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-06/</guid>
+      <description>23 pictures. A stop locked across the anvil against a finished wedge, ready for the next blank.</description>
+    </item>
+    <item>
+      <title>2026-12-05 · Woven cloth</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-05/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-05/</guid>
+      <description>43 pictures. A man and a woman of the town in woven wool with linen at the neck, their hair in strands with a sheen of its own colour.</description>
+    </item>
+    <item>
+      <title>2026-12-04 · People stand upright with arms at their sides and open hands</title>
+      <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-04/</link>
+      <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-04/</guid>
+      <description>12 pictures. How people stand, before (left) and after (right): upright, with their weight settled on their feet.</description>
+    </item>
+  </channel>
+</rss>

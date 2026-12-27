@@ -8,6 +8,7 @@ from string import Template
 import sys
 
 sys.dont_write_bytecode = True
+import archive
 import journal
 import platforms
 
@@ -67,9 +68,14 @@ def page(path, title, description, body, game=None):
             footer = (f'<a href="{base}/support/">Game support</a>'
                       f'<a href="{base}/privacy/">Game privacy</a>') + footer
         share, alt = game["art"] + "/cover.jpg", game["cover_alt"]
+    extra = '<meta name="robots" content="noindex">' if path == "/404.html" else ""
+    if path.startswith(archive.BASE):
+        extra = ('<link rel="alternate" type="application/rss+xml" title="Broken Symmetry · Devlog" '
+                 f'href="{archive.BASE}feed.xml">')
+        share, alt = "/assets/devlog/falls.jpg", "A waterfall across a rocky valley in Broken Symmetry."
     PAGES[path] = render("page.html", body=body, footer_links=footer, canonical=URL+path,
                          title=title, description=description, share=URL+share, share_alt=alt,
-                         extra='<meta name="robots" content="noindex">' if path=="/404.html" else "")
+                         extra=extra)
 
 
 def article(title, body, game=None):
@@ -117,7 +123,8 @@ def build(check=False):
     PAGES.clear()
     games = [read_game(d) for d in (SRC/"games").iterdir() if d.is_dir()]
     games.sort(key=lambda g: (g["order"], g["name"]))
-    titles, entries, listings = journal.pages(ROOT, games, page, STUDIO, ICONS["star"])
+    history = archive.read(ROOT)
+    titles, entries, listings = journal.pages(ROOT, games, page, STUDIO, ICONS["star"], history)
     for game in games:
         slug = game["source"].name
         if escape(titles.get(slug, "")) != game["name"]:
@@ -153,6 +160,7 @@ def build(check=False):
         + "\n".join(items) + "\n</urlset>\n")
     outputs[ROOT/"robots.txt"] = (f"User-agent: *\nDisallow: /_source/\nSitemap: {URL}/sitemap.xml\n")
     outputs[ROOT/"devlog/feed.xml"] = journal.feed(titles, entries, URL, STUDIO)
+    outputs[ROOT / archive.BASE[1:] / "feed.xml"] = archive.feed(history, URL)
     obsolete = set((ROOT/"devlog").rglob("index.html")) - set(outputs)
     if obsolete:
         raise SystemExit("Review obsolete devlog pages before removing them: " +

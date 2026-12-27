@@ -6,11 +6,11 @@ import json
 import re
 from xml.etree import ElementTree as ET
 
+import archive
 import platforms
 
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 FIELDS = set("game date id kind title body image alt caption".split())
-ORIGINAL = "https://mackiedrew.github.io/broken-symmetry-site/log.html"
 
 
 def prose(value):
@@ -21,6 +21,10 @@ def prose(value):
 
 def load(root):
     data = json.loads((root / "_source/devlog.json").read_text(encoding="utf-8"), object_pairs_hook=platforms.unique)
+    return validate(root, data)
+
+
+def validate(root, data):
     if set(data) != {"titles", "entries"} or not data["entries"]:
         raise ValueError("Expected titles and published entries only")
     titles, entries = data["titles"], data["entries"]
@@ -76,7 +80,7 @@ def card(entry, titles, first):
     game, anchor = entry["game"], "note-" + entry["id"]
     picture = more = ""
     if game == "broken-symmetry":
-        more = f'<a href="{ORIGINAL}#day-{entry["date"]}">Full day’s log ↗</a>'
+        more = f'<a href="{archive.BASE}{entry["date"]}/">Full day’s log →</a>'
     if entry["image"]:
         lazy = "" if first else ' loading="lazy"'
         picture = (f'<figure><a href="{entry["image"]}" aria-label="Enlarge: {prose(entry["alt"])}">'
@@ -91,9 +95,15 @@ def card(entry, titles, first):
             f'</div>{picture}</article>')
 
 
-def pages(root, games, page, studio, star):
+def pages(root, games, page, studio, star, history=None):
     titles, entries = load(root)
     listings = platforms.load(root, titles)
+    if history is None:
+        history = archive.read(root)
+    dates = {day["date"] for day in history}
+    if any(e["date"] not in dates for e in entries if e["game"] == "broken-symmetry"):
+        raise ValueError("Import the public log day before featuring it")
+    archive.publish(history, page, stamp)
     for game in ["", *titles]:
         title = prose(titles[game]) if game else "Development log"
         subset = [e for e in entries if not game or e["game"] == game]
@@ -105,7 +115,9 @@ def pages(root, games, page, studio, star):
         if any(g["base"] == "/games/" + game for g in games):
             links = f'<a href="/games/{game}/">About the game →</a>' + links
         if game == "broken-symmetry":
-            links = f'<a href="{ORIGINAL}">Complete development log ↗</a>' + links
+            links = (f'<a href="{archive.route(history[0])}">Latest day →</a>'
+                     '<a href="#highlights">Highlights</a>'
+                     f'<a href="{archive.BASE}feed.xml">Game RSS</a>')
         status = (f'<p class="platform-line">{platforms.status(listings[game])}</p>' if game else "")
         if not game:
             links = '<a href="/games/#platforms">Platforms</a>' + links
@@ -114,9 +126,15 @@ def pages(root, games, page, studio, star):
                  f'<h1>{title}</h1>{status}<div class="journal-tools"><div class="journal-tabs">'
                  f'{"".join(tabs)}</div><div class="journal-links">{links}</div></div></div>')
         days = []
+        if game == "broken-symmetry":
+            days.append(archive.index(history, stamp))
+            days.append('<h2 class="heading-rule" id="highlights">Highlights</h2>')
         for day, group in groupby(subset, key=lambda e: e["date"]):
             notes = "".join(card(e, titles, e is subset[0]) for e in group)
-            days.append(f'<section><h2 class="heading-rule" id="day-{day}">{stamp(day)}</h2>{notes}</section>')
+            if game == "broken-symmetry":
+                days.append(f'<section><p class="highlight-date">{stamp(day)}</p>{notes}</section>')
+            else:
+                days.append(f'<section><h2 class="heading-rule" id="day-{day}">{stamp(day)}</h2>{notes}</section>')
         page(target(game), f"{title} · {subject}", "Gameplay pictures and development notes from " + studio + ".",
              '<div class="wrap journal">' + intro + "\n".join(days) + '</div>')
     return titles, entries, listings
