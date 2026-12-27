@@ -1,9 +1,13 @@
 {
-  "revision": "948bd30f66a1aeaf49b4964044835e71ee2c728b",
+  "revision": "4b6286e711ac8e6e2623a4ef578b5e165fd67d78",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
+        {
+          "title": "The pedlar's pack, after a second look",
+          "text": "Someone who didn't do the work read the people and goods on the roads and opened every picture. They found the walkers, the carrier, the pedlar's pack and the letters working, but an empty wooden rack stood in the road beside every open pack, and it was ours; the prompt at the pack offered to trade at the market stall; some of the letter's words never showed; and every delivered letter stayed with the merchant it went to for good. Now no rack stands there, the prompt names the pack, the letter's words show, and a letter is burned once it's handed over. We carried one more letter between the two pedlars' packs on our one test world, setting the clock, moving our test player and reading the world's records by command. We've still only seen a newcomer walk in when a test command sent the household in again, a family that leaves still simply vanishes, the small places reached only by paths send nobody to market, and needles, pins and thread aren't goods yet. Nobody else has read these mends, and no automatic test has been run."
+        },
         {
           "title": "Beds made with cloth, horses that graze, and a candle's warm light",
           "text": "Spread a blanket on a bed you've made and it now lies over it as cloth, covering it from head to foot, turned back at the head and hanging down both sides; the townsfolk's own coverlets are cloth now too, thrown back over the foot of their beds. A grazing horse brings its neck down in one curve with its face near upright, where before its head snapped back toward its front legs. A candle held by night now lights the hand and sleeve under it warmly instead of burning them white. Someone who didn't do the work read all of it and opened every picture. They found the beds working, but every grazing animal's neck drawn out longer than it really is and its front legs bent too far; now no neck is stretched and the legs bend no more than before. We played it on one test world, handing out a blanket and a bed, setting the clock, clearing the weather, turning hunger and thirst off, moving our test player and placing the camera by command; after the mend we saw a horse graze in play only once, half hidden by trees, the other farm animals only in a test scene, and we didn't check the merchant's pack horse. A grazing horse's muzzle still stops about 20 cm above the grass and a foal's well above it, the blanket is drawn bigger than the one width of cloth it's made from, the horse's mane is a flat sheet, in first person no hand is drawn holding the candle, and seen from outside the candle isn't yet held in the closed hand. Nobody else has read the last mends, and no automatic test has been run."
@@ -89,6 +93,14 @@
           "alt": "A bundle of drooping leafy boughs hung before a house door, the sign that ale is sold there by the cup. We moved our test player there by command. Nobody is in the picture.",
           "title": "Ale, butter and the smoke rack",
           "caption": "A bundle of drooping leafy boughs hung before a house door, the sign that ale is sold there by the cup. We moved our test player there by command. Nobody is in the picture."
+        },
+        {
+          "file": "409d833e10b1ca54.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A pedlar stands facing the road behind a cloth laid with his wares, his pack open beside it. The empty wooden rack in the road was a fault of ours and is gone now. We moved our test player and placed the camera by command.",
+          "title": "People and goods on the roads",
+          "caption": "A pedlar stands facing the road behind a cloth laid with his wares, his pack open beside it. The empty wooden rack in the road was a fault of ours and is gone now. We moved our test player and placed the camera by command."
         }
       ]
     },
