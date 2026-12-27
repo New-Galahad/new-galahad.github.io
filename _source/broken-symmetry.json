@@ -1,5 +1,5 @@
 {
-  "revision": "0e5e1ef973551f700c03264da3ea2507cf238a62",
+  "revision": "4a6f24d6129346f356455e2ca12d5f12a4eb4173",
   "days": [
     {
       "date": "2026-12-27",
@@ -10,7 +10,7 @@
         },
         {
           "title": "A short sword, an iron cap and a shield boss, by hand",
-          "text": "The smith's pattern book now has a short sword: a bar of steel cut at the hardy, its tang drawn, the blade drawn out heat by heat, pointed, hardened in the tub, tempered and ground, and its cross and pommel are forged too. A raising stake now stands in the anvil's hardy hole, and over it a round plate of iron is raised course by course, from the middle out, into an iron cap or a shield's boss. The forge's guide used to say nothing was under the plate there, though the blows were shaping it all along; now it shows each blow truly. We forged a sword, two caps and a boss by hand on one test world, handing out the steel, the bar iron and a grip by command; the cross and pommel were forged but left before their holes were punched. At the bench the grip went onto the tang under the mallet, but the cross and pommel couldn't fit with no hole through them and the grip went on bare; that's being mended. The round shield, a joined board sawn round and faced with leather, is in the game but not yet played, nor a spar with the made arms, and nobody else has read it yet."
+          "text": "The smith's pattern book now has a short sword: a bar of steel cut at the hardy, its tang drawn, the blade drawn out heat by heat, pointed, hardened in the tub, tempered and ground, and its cross and pommel are forged too, with their slot and hole punched. A raising stake stands in the anvil's hardy hole, and a smith can buy one for their own hearth; over it a round plate of iron is raised course by course, from the middle out, into an iron cap or a shield's boss, and the forge's guide now shows each blow over the stake truly. At the bench a sword's grip now goes on only when its cross and pommel fit, a blade on a bare grip is no sword in a fight, and a hilted sword can hang at the belt. We forged a sword, a cross and a pommel, two caps and a boss by hand on one test world, handing out the steel, the bar iron and a grip, setting the clock and moving our test player by command. At the bench the mallet drove a tang home, but that first cross and pommel had no hole through them and the grip went on bare; a cross and pommel forged since with their holes have not yet met a blade. Still not played through: a fully hilted sword, the round shield sawn round and faced, a spar with the made arms, and the cap or the sword worn. No picture yet shows the cap's dome, and the mends made after a second look have been read by nobody else."
         },
         {
           "title": "Limestone country",
@@ -163,7 +163,7 @@
           "width": 1600,
           "height": 900,
           "alt": "Through our test player's eyes at the anvil: a round plate of iron at yellow heat, being flattened before it is raised over the stake into a cap. We handed out the bar iron by command. Only the player's own hand is in the picture.",
-          "title": "A short sword, an iron cap and a round shield (still being built)",
+          "title": "A short sword, an iron cap and a round shield",
           "caption": "Through our test player's eyes at the anvil: a round plate of iron at yellow heat, being flattened before it is raised over the stake into a cap. We handed out the bar iron by command. Only the player's own hand is in the picture."
         },
         {
@@ -181,6 +181,14 @@
           "alt": "Two mares and a foal grazing by a field, their manes falling as dark hair down the neck, with our test player watching from behind. We cleared the weather, set the clock and moved our test player there by command. The only person in the picture is our test player, a grown woman.",
           "title": "Clear shallows, meat on the rack, a kneeling milker and a horse's mane",
           "caption": "Two mares and a foal grazing by a field, their manes falling as dark hair down the neck, with our test player watching from behind. We cleared the weather, set the clock and moved our test player there by command. The only person in the picture is our test player, a grown woman."
+        },
+        {
+          "file": "ffdb1caece92c8fa.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A short sword's steel blade at a bright cherry heat on the anvil, its tang being drawn out under the raised hammer, seen from the smith's own place with the work keys at the left. We handed out the steel and bar iron, set the clock and moved our test player by command. Only the player's hand is in the picture.",
+          "title": "A short sword, an iron cap and a round shield",
+          "caption": "A short sword's steel blade at a bright cherry heat on the anvil, its tang being drawn out under the raised hammer, seen from the smith's own place with the work keys at the left. We handed out the steel and bar iron, set the clock and moved our test player by command. Only the player's hand is in the picture."
         }
       ]
     },
