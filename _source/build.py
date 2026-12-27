@@ -129,10 +129,25 @@ def build(check=False):
         slug = game["source"].name
         if escape(titles.get(slug, "")) != game["name"]:
             raise ValueError("List the matching game name in devlog.json for " + slug)
-        game["status"] = platforms.status(listings[slug])
-    cards = "\n".join(render("card.html", **game) for game in games)
-    catalog = f'<div class="catalog">{cards}</div>'
-    catalog += platforms.directory(titles, listings)
+        game["status"] = platforms.status(listings[slug], titles[slug])
+    previews = json.loads((SRC / "covers.json").read_text(encoding="utf-8"),
+                          object_pairs_hook=platforms.unique)
+    cards = []
+    for game in games:
+        slug = game["source"].name
+        cards.append(render("card.html", **game, cover=game["art"] + "/cover.jpg",
+                            destination=game["base"] + "/", cta="View game",
+                            extra_link=f'<a href="/devlog/{slug}/">Devlog {ICONS["right"]}</a>'))
+    if set(previews) != set(titles) - {g["source"].name for g in games}:
+        raise ValueError("Every game needs exactly one full page or preview cover")
+    for slug, info in previews.items():
+        cover = f"/assets/covers/{slug}.webp"
+        if not (ROOT / cover[1:]).is_file():
+            raise ValueError("Missing cover for " + slug)
+        cards.append(render("card.html", name=escape(titles[slug]), description=escape(info["description"]),
+                            cover=cover, cover_alt=escape(info["alt"]), destination=journal.target(slug),
+                            status=platforms.status(listings[slug], titles[slug]), cta="Read devlog", extra_link=""))
+    catalog = '<div class="catalog" id="platforms">' + "\n".join(cards) + '</div>'
     page("/", f"{STUDIO} · Independent game studio",
          "Explore our games, find player support and get in touch with New Galahad Studios.",
          render("home.html", catalog=catalog))
