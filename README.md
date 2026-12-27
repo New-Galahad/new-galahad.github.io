@@ -54,22 +54,21 @@ For a picture, supply `image`, `alt` and `caption` together. The reviewed image 
 
 - Use an existing entry as the field guide. Choose a permanent, globally unique ID and the date of the note or original development day. This is separate from a release date. Choose Design, In development, Playtest or Released. Keep one idea per note. Describe a concrete moment in play, what changed and any relevant limitation. Label experiments accurately.
 - Write plain text paragraphs. Use a reviewed image in `assets/devlog/` or the game's public art directory. Include alt text and a caption with useful context. For text only, leave image, alt and caption as empty strings.
-- The studio log is a selection. For Broken Symmetry, use the dated [original log](https://mackiedrew.github.io/broken-symmetry-site/log.html), preserve test conditions, verify the corresponding day anchor and keep the original publishing process intact. The initial pond, falls and shore images are copies of the [public images](https://github.com/mackiedrew/broken-symmetry-site/tree/7d1620c33c597330109587128ef779b4a665c8b7/pictures) 63267c872f8c8013, b97d8831cdafbb66 and 0b83b5996399a9da respectively.
+- The studio log is a selection. For Broken Symmetry, use the game's log (its `design/roadmap/progress.json`, built by its `tools/site/build.py`), preserve test conditions and verify the corresponding day. The initial pond, falls and shore images are copies of the game's public pictures 63267c872f8c8013, b97d8831cdafbb66 and 0b83b5996399a9da respectively.
 - Preserve the slug and ID when correcting a note. Permanent links, dated sections, the sitemap and the [RSS feed](https://newgalahad.com/devlog/feed.xml) are generated together. The feed covers all titles.
 
 ### Refresh the Broken Symmetry archive
 
-The [studio archive](https://newgalahad.com/devlog/broken-symmetry/) has a local page per day, a [daily feed](https://newgalahad.com/devlog/broken-symmetry/feed.xml) and all approved photos. The all-games feed keeps the editorial highlights. The archive is a reviewed snapshot. The game’s existing publishing process remains authoritative.
+The [studio archive](https://newgalahad.com/devlog/broken-symmetry/) has a local page per day, a [daily feed](https://newgalahad.com/devlog/broken-symmetry/feed.xml) and all approved photos. The all-games feed keeps the editorial highlights. The archive is a reviewed snapshot, and since the game's ADR 0665 it is Broken Symmetry's only public log: the old dedicated site is taken down.
 
-After a public log update, use a clean checkout of [the public site](https://github.com/mackiedrew/broken-symmetry-site) at the reviewed commit. Compare new entries and pictures with the prior revision in `_source/broken-symmetry.json`. Confirm publication rights, captions and privacy for the studio site before copying files. Keep children, personal data, private links and internal records out. Preserve exclusions in `_source/import_log.py`. Never copy a whole source directory or run an upstream generator in this checkout.
+After the game files new log entries, build its log locally with the game's privacy gate, from a clean checkout of the game at its `origin/main`, into a scratch folder outside both repositories (the game's `tools/site/README.md`, "Publish", gives every step). Compare new entries and pictures with the prior revision in `_source/broken-symmetry.json`. Confirm publication rights, captions and privacy for the studio site before copying files. Keep children, personal data, private links and internal records out. Preserve exclusions in `_source/import_log.py`. Never copy a whole source directory or run an upstream generator in this checkout.
 
 ~~~sh
-LOG=../broken-symmetry-site
-REV=$(git -C "$LOG" rev-parse HEAD)
+LOG=<the scratch folder the game's build.py wrote>
+REV=<the game's origin/main commit the log was built from>
 python3 -B _source/import_log.py "$LOG/log.html" --revision "$REV" --copy-reviewed
 python3 -B _source/import_log.py "$LOG/log.html" --revision "$REV" --check
 ~~~
-
 Run the verification steps below. Inspect a day with notes, a gallery-only day, the newest pictures and the feed. The importer refuses unexpected markup, a smaller history or a changed image under the same name. If a public correction removes content, review the affected entries and retire obsolete files explicitly before regenerating. Keep day URLs stable. A new date in this archive does not require a new highlight.
 
 ### Change a platform
