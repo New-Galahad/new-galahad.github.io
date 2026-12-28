@@ -1,9 +1,17 @@
 {
-  "revision": "1ba6923f2e9ebb9af640653ba9d2208a6bd56eed",
+  "revision": "3805f4cce1ed9bff11a12a7c29f7e77cd377b3be",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Stone slate roofs where the rock splits",
+          "text": "Walk up to a hill farmstead and its barn and house may now wear grey stone slate, mossy along the courses, instead of thatch. A village roofs some of its farmsteads in slate when rock that splits into slates lies bare within a short cart haul, so on the larger test island the hill village and the river village each have about ten slate roofs among their thatch and tile, while the shore village, with no such rock near, stays thatched. The street houses keep their thatch. We looked on one test world, moving our test player by command, and someone who didn't do the work read it and opened every picture. The slates are still cut from the village's own building stone rather than the rock they would be split from, one barn's slate roof draws in dark and pale stripes, and no slater splits them in the world yet; each is a task."
+        },
+        {
+          "title": "A correction on slate roofs and hill walls",
+          "text": "An earlier note, \"Villages shaped by their land\", said a village on rock that splits into slates roofs most of its houses in stone slate, and that hill terraces are held by dry stone walls. In play no village roofed that way at first; slate roofs came later and cover about ten farmsteads a village where slate rock lies bare within a short cart haul, while the street houses keep their thatch. The terrace walls are laid but have not been seen close in play yet, and at the deepest terrace the ground still runs over a house wall, a fault to mend."
+        },
         {
           "title": "Harder limestone and a sea stack without spots",
           "text": "Walk onto a limestone pavement and the clints now read as cool grey rock, their tops paler over shaded grikes. From 40 m out at low tide the sea stack no longer shows dark blotches under its ledges, and close up its shadow falls from the ledges you see. Wood pigeons are blue-grey now rather than lilac, though more periwinkle than grey. We looked on one test world, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture. The clints still keep a rounded shape with no weathering pits, and the wave over the tidal flats is not fixed yet: it was built but never seen in play."
@@ -97,6 +105,30 @@
           "alt": "A sea stack seen from about 40 m across the flat at low water, its ledges clean of the dark blotches they showed before. The pale patch with a white rim on the flat in front is a fault still to mend. We moved our test player here and set the clock by command. No person is in the picture.",
           "title": "A sea stack clean from afar",
           "caption": "A sea stack seen from about 40 m across the flat at low water, its ledges clean of the dark blotches they showed before. The pale patch with a white rim on the flat in front is a fault still to mend. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "392309cb5c12d825.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A hill village's farmstead by day: a barn and a house roofed in grey stone slate, mossy along the courses, behind a board fence under the mountain. We moved our test player here by command. No person is in the picture.",
+          "title": "Villages shaped by their ground",
+          "caption": "A hill village's farmstead by day: a barn and a house roofed in grey stone slate, mossy along the courses, behind a board fence under the mountain. We moved our test player here by command. No person is in the picture."
+        },
+        {
+          "file": "087de3e06e658db7.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A river village's farmhouse under a grey stone slate roof, a path through the grass and a snowy range behind. We moved our test player here by command. No person is in the picture.",
+          "title": "Villages shaped by their ground",
+          "caption": "A river village's farmhouse under a grey stone slate roof, a path through the grass and a snowy range behind. We moved our test player here by command. No person is in the picture."
+        },
+        {
+          "file": "145c44f2050b3beb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A shore village seen from its beach: timber-framed houses with thatched and tiled roofs stand on the sand, their footings in the dark local stone. The houses still stand on bare sand with no grass or path. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "Villages shaped by their ground",
+          "caption": "A shore village seen from its beach: timber-framed houses with thatched and tiled roofs stand on the sand, their footings in the dark local stone. The houses still stand on bare sand with no grass or path. We moved our test player here and set the clock by command. No person is in the picture."
         }
       ]
     },
