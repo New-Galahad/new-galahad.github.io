@@ -5,10 +5,10 @@
     <link>https://newgalahad.com/devlog/broken-symmetry/</link>
     <description>Development notes and pictures from New Galahad Studios.</description>
     <item>
-      <title>2026-12-28 · A market stall that shows what it sells</title>
+      <title>2026-12-28 · Swallow holes, dry valleys and fallen-in caves</title>
       <link>https://newgalahad.com/devlog/broken-symmetry/2026-12-28/</link>
       <guid>https://newgalahad.com/devlog/broken-symmetry/2026-12-28/</guid>
-      <description>16 notes · 30 pictures. On market day the merchant's board now lays out what the stall really has in stock: bars of iron and tin on a raised plank, bolts of linen and jars, bowls of ochre and red earth, willow trugs of greens, hanks of hemp hung from a cord and sacks of charcoal at its ends. Before the stall opens the goods wait packed in covered crates under the board, and the linen awning now stirs in the wind. A good that sells out should leave a gap on the board, but so far we have seen that only in a test scene, not in play. Heaps do not yet shrink as they sell, and for now the merchant stands in front of the board rather than behind it. We tested on one test world, moving the day and the clock, setting the weather and moving our test player by command.</description>
+      <description>17 notes · 34 pictures. Follow a small stream onto the limestone and it now drops into a swallow hole: a steep rock pit where the water goes underground, with a gully to climb back out. Elsewhere on the level limestone a cave's roof has fallen in, leaving a sheer-sided pit with a way down and often a short dark passage at the foot of its far wall. Below the swallow holes, dry valleys run on with no water in them, but they are hard to see under woodland, and so far only limestone has them: chalk ground is not in the world yet. Only some swallow holes open into a pit, the passages are short and end, and a new world is needed to see any of it. We played on two test worlds made from the same seed, moving our test player and setting the clock and weather by command.</description>
     </item>
     <item>
       <title>2026-12-27 · Charcoal burned by hand</title>

@@ -1,9 +1,13 @@
 {
-  "revision": "ee0fc85625ca1309702b5c556968392d2968593c",
+  "revision": "bcb1ad125c2628b0d125cd6720bafefbfb2d93a2",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Swallow holes, dry valleys and fallen-in caves",
+          "text": "Follow a small stream onto the limestone and it now drops into a swallow hole: a steep rock pit where the water goes underground, with a gully to climb back out. Elsewhere on the level limestone a cave's roof has fallen in, leaving a sheer-sided pit with a way down and often a short dark passage at the foot of its far wall. Below the swallow holes, dry valleys run on with no water in them, but they are hard to see under woodland, and so far only limestone has them: chalk ground is not in the world yet. Only some swallow holes open into a pit, the passages are short and end, and a new world is needed to see any of it. We played on two test worlds made from the same seed, moving our test player and setting the clock and weather by command."
+        },
         {
           "title": "A market stall that shows what it sells",
           "text": "On market day the merchant's board now lays out what the stall really has in stock: bars of iron and tin on a raised plank, bolts of linen and jars, bowls of ochre and red earth, willow trugs of greens, hanks of hemp hung from a cord and sacks of charcoal at its ends. Before the stall opens the goods wait packed in covered crates under the board, and the linen awning now stirs in the wind. A good that sells out should leave a gap on the board, but so far we have seen that only in a test scene, not in play. Heaps do not yet shrink as they sell, and for now the merchant stands in front of the board rather than behind it. We tested on one test world, moving the day and the clock, setting the weather and moving our test player by command."
@@ -309,6 +313,38 @@
           "alt": "A market stall at dawn before it opens: its board stands bare, with the goods packed in covered crates beneath it and a tied sack at its end. We moved the day and the clock and our test player by command. Nobody is in the picture.",
           "title": "Real wares on the stall",
           "caption": "A market stall at dawn before it opens: its board stands bare, with the goods packed in covered crates beneath it and a tied sack at its end. We moved the day and the clock and our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "18bbbbc7ef72c4b2.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A cave whose roof has fallen in, seen from above in woodland: a sheer-sided rock pit with a gully leading down into it and bare limestone beside. We placed the camera and set the clock by command. Nobody is in the picture.",
+          "title": "Collapsed caverns",
+          "caption": "A cave whose roof has fallen in, seen from above in woodland: a sheer-sided rock pit with a gully leading down into it and bare limestone beside. We placed the camera and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "381b4359e4802732.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The way down into a fallen-in cave: a gully between rock walls leads to the pit floor, with a dark passage mouth in its far wall. We moved our test player and set the clock and weather by command. Nobody is in the picture.",
+          "title": "Collapsed caverns",
+          "caption": "The way down into a fallen-in cave: a gully between rock walls leads to the pit floor, with a dark passage mouth in its far wall. We moved our test player and set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "1fe2244002593e4b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "On the floor of a fallen-in cave, before the short dark passage at the foot of its far wall. We moved our test player and set the clock and weather by command. Nobody is in the picture.",
+          "title": "Collapsed caverns",
+          "caption": "On the floor of a fallen-in cave, before the short dark passage at the foot of its far wall. We moved our test player and set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "f35f6dcb5553ba2c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The floor of a swallow hole where a small stream sinks into the limestone, between steep rock walls with ferns and reedmace, a gully running back up. We moved our test player and set the clock by command. Nobody is in the picture.",
+          "title": "Streams that sink into the limestone",
+          "caption": "The floor of a swallow hole where a small stream sinks into the limestone, between steep rock walls with ferns and reedmace, a gully running back up. We moved our test player and set the clock by command. Nobody is in the picture."
         }
       ]
     },
