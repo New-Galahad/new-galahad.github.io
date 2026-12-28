@@ -1,9 +1,13 @@
 {
-  "revision": "2f6ebff08ee36cb729bc119a3290d0adb1ba63a9",
+  "revision": "8482df17cfccbf6251fb8492b3c0966dee07a497",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Splitting firewood by hand",
+          "text": "Stand a short round of a felled log on end and it becomes your chopping block, with the other rounds heaped beside it. Set a round on the block and swing the axe: a knotty round takes three blows a split, a clean one parts at the first, and the billets fall to the stack at your side. Armfuls of brash go into a bundle, tied with a withy of rods. For now a bundle of brash has no use beyond the pile, and the block's bark draws very dark. We tested on one world, with the rounds laid by command; cutting a felled tree into rounds and splitting them in one go has not been tried yet."
+        },
         {
           "title": "Rooms by day: the sun comes in",
           "text": "Walk into a house on a sunny afternoon and the sun now comes in with you: light falls across the floor from the window and the open door, and the stair throws its shadows over it. From the street an open doorway is no longer a black hole; you can see the room behind it. Inside, the eye adjusts over about a second, and a faint haze hangs over a lit hearth. Nights stay dark. The patch of sun is still a soft round rather than the window's own shape, and under a heavy cloud deck the patches go faint, gone only when the sky is fully overcast. We looked on one test world, on clear afternoons and one cloudy hour, moving our test player and setting the clock and weather by command, and someone who didn't do the work read it and opened every picture."
@@ -221,6 +225,22 @@
           "alt": "A smithy's open door from the street on a sunny afternoon: the floor and the ladder inside can be seen where the doorway was a black hole before. The key hint is the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
           "title": "Rooms by day: the sun comes in",
           "caption": "A smithy's open door from the street on a sunny afternoon: the floor and the ladder inside can be seen where the doorway was a black hole before. The key hint is the game's own. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "15e77145591e7eb6.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A round set on the chopping block splits in halves under the axe, with the other rounds heaped behind and two more lying in front. The key hints are the game's own. The rounds were laid by command for the test, and the one person is our adult test player.",
+          "title": "Splitting firewood and tying bundles of brash",
+          "caption": "A round set on the chopping block splits in halves under the axe, with the other rounds heaped behind and two more lying in front. The key hints are the game's own. The rounds were laid by command for the test, and the one person is our adult test player."
+        },
+        {
+          "file": "ada11b79916fd2f9.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A bundle of brash lies tied by the woodpile, with the chopping block, the heaped rounds and the split billets behind it. The key hints are the game's own. The one person is our adult test player.",
+          "title": "Splitting firewood and tying bundles of brash",
+          "caption": "A bundle of brash lies tied by the woodpile, with the chopping block, the heaped rounds and the split billets behind it. The key hints are the game's own. The one person is our adult test player."
         }
       ]
     },
