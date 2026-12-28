@@ -1,9 +1,13 @@
 {
-  "revision": "8482df17cfccbf6251fb8492b3c0966dee07a497",
+  "revision": "d09da0a3fbf46644595a1ce0fe3264ac44db2964",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Tide pools, islets and a rougher rock coast",
+          "text": "Walk the rock shore at low tide and the hollows in the platform under the cliffs still hold clear, still water, the rock floor showing through; when the tide comes in, the sea closes over them. Off the cliffs, islets of bare rock now stand out of the sea, and low skerries show at low water and go under at high. The islets come only in a newly made world. Along the foot of soft cliffs the waves now cut a low notch, but so far it reads weakly and is hard to make out. We tested on one world by camera, moving it and setting the clock by command; nobody has walked into a notch or out onto an islet yet."
+        },
         {
           "title": "Splitting firewood by hand",
           "text": "Stand a short round of a felled log on end and it becomes your chopping block, with the other rounds heaped beside it. Set a round on the block and swing the axe: a knotty round takes three blows a split, a clean one parts at the first, and the billets fall to the stack at your side. Armfuls of brash go into a bundle, tied with a withy of rods. For now a bundle of brash has no use beyond the pile, and the block's bark draws very dark. We tested on one world, with the rounds laid by command; cutting a felled tree into rounds and splitting them in one go has not been tried yet."
@@ -241,6 +245,38 @@
           "alt": "A bundle of brash lies tied by the woodpile, with the chopping block, the heaped rounds and the split billets behind it. The key hints are the game's own. The one person is our adult test player.",
           "title": "Splitting firewood and tying bundles of brash",
           "caption": "A bundle of brash lies tied by the woodpile, with the chopping block, the heaped rounds and the split billets behind it. The key hints are the game's own. The one person is our adult test player."
+        },
+        {
+          "file": "2d71ea77eb815fdc.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Close to a tide pool on the rock platform at low water: still, clear water over the rock floor, the cliff behind. We moved our test camera here and set the clock by command. No person is in the picture.",
+          "title": "Rock pools",
+          "caption": "Close to a tide pool on the rock platform at low water: still, clear water over the rock floor, the cliff behind. We moved our test camera here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "b36718a506aa7037.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A pool kept in a hollow of the bare rock platform under a sea cliff after the tide has gone out. We moved our test camera here and set the clock by command. No person is in the picture.",
+          "title": "Rock pools",
+          "caption": "A pool kept in a hollow of the bare rock platform under a sea cliff after the tide has gone out. We moved our test camera here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "2877c9146497b9dd.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "An islet of bare rock off a line of sea cliffs at low water, a sea stack to the right and a sand flat bared in front. We moved our test camera here and set the clock by command. No person is in the picture.",
+          "title": "Small islands offshore",
+          "caption": "An islet of bare rock off a line of sea cliffs at low water, a sea stack to the right and a sand flat bared in front. We moved our test camera here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "a47225e263540922.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same islet at high water, the sea up round it in a ring of surf and over the sand flat. We moved our test camera here and set the clock by command. No person is in the picture.",
+          "title": "Small islands offshore",
+          "caption": "The same islet at high water, the sea up round it in a ring of surf and over the sand flat. We moved our test camera here and set the clock by command. No person is in the picture."
         }
       ]
     },
