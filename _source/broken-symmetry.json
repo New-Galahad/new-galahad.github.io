@@ -1,9 +1,13 @@
 {
-  "revision": "74b1692dcaf38432d5797e341b66a533a460f289",
+  "revision": "03c006977edc93ace88ff6cb38656fe9099c599d",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
+        {
+          "title": "Charcoal burned by hand",
+          "text": "You can now burn your own charcoal. Stack billets on end round a stake, spade earth over them, light the top and tend the vents round its foot as the smoke turns from thick white to yellow and at last to a thin blue; then shut every vent, let it cool, rake the charcoal out and pick it up. Carry it to the forge and the fire burns yours first. Out in the woods, the charcoal burner's clamp beside their hut now smokes on its own round, and the smoke shows from the road. We burned three clamps through on one test world, laying out the scene with a test console, setting the clock ahead and moving our test player by command; in another the vents were left open overnight and the charcoal burned away to nothing, as it should. The billets are drawn as plain rods, the burner isn't yet seen at their own clamp, splitting firewood and smelting iron are still to come, and nobody else has read it yet."
+        },
         {
           "title": "The year in the woods and hedges",
           "text": "A wood edge now changes through the year. Blackthorn whitens the bare slopes early in spring and hawthorn follows at the wood's edge, a little later in a late year; each tree comes into leaf and turns by the year at its own height, so one hillside goes before another, and in autumn the far woods redden. From the first frosts of the year the bracken stands rust brown and goes down through the winter into a low tangle, the bluebells and anemones die back after their weeks, and where snow lies it lines every twig and fern, with hoar frost greying the plants in the cold. We looked on one test world with a photo tour that sets the day of the year, the light and the weather, and held the snow line low and the cold hard to see the snow and frost. The higher woods' later spring shows only faintly where pines top the slope, snow does not yet weigh the boughs down or melt off in view, and nobody else has read the last mend."
@@ -22,7 +26,7 @@
         },
         {
           "title": "Limestone country",
-          "text": "Some of the island's lower ground now lies on limestone, spread by rule over parts of the basins and valley sides where it would show and never close to a town's fields. There the rock comes through as bare pavement split by deep cracks along two sets of joints, round hollows lie where the ground has sunk, some dry and some holding a pond, and springs rise at its foot. We walked across the pavement over its cracks, saw a pond in a hollow and looked at a cave mouth on a hillside on two test worlds, moving our test player, setting the clock and clearing the weather by command. Caves through a limestone hill, with a chamber, and narrow slots in the rock are built, but we haven't walked them yet: the walk into the slot got stuck and the one into the cave never reached its mouth. The pavement still reads too sandy, closer to sandy clay than pale grey rock. Seeing it needs a new world, and nobody else has read it yet."
+          "text": "Some of the island's lower ground now lies on limestone, spread by rule over parts of the basins and valley sides where it would show and never close to a town's fields. There the rock comes through as bare grey pavement split by deep cracks along two sets of joints, with ferns and foxgloves growing in them; round hollows lie where the ground has sunk, some dry and some holding a pond, none of them now dipping below the sea; and springs rise at its foot, for now a wet seep with rushes rather than open water. Trees no longer stand in ground cut away for a cave's way in or a narrow slot's floor, and their roots stop at the edge instead of hanging into the cut. We walked across the pavement, saw a pond in a hollow, climbed to a cave's mouth and walked a slot from end to end on test worlds, moving our test player, setting the clock and clearing the weather by command. The blocks between the cracks still read as soft, rounded mounds rather than flat-topped slabs, the cracks are wider than real ones because the ground is built in one metre steps, a cave whose roof has fallen in is built but none formed on our test world, and streams that sink to leave a dry valley aren't built yet. Someone who didn't do the work read it and found the plants in the cuts, the sandy colour and a dry hollow below the sea; nobody has read those mends. Seeing it needs a new world."
         },
         {
           "title": "A horse's mane, and a milker at the cow's side",
@@ -179,7 +183,7 @@
           "width": 1600,
           "height": 900,
           "alt": "Bare limestone pavement on a wooded slope, split by cracks deep enough to step into, with ferns and a shrub growing from them, seen on a walk across it. The rock still reads too sandy and should be paler and greyer. We moved our test player there, set the clock and cleared the weather by command. Nobody is in the picture.",
-          "title": "Limestone country and caves to walk (still being built)",
+          "title": "Limestone country and caves to walk",
           "caption": "Bare limestone pavement on a wooded slope, split by cracks deep enough to step into, with ferns and a shrub growing from them, seen on a walk across it. The rock still reads too sandy and should be paler and greyer. We moved our test player there, set the clock and cleared the weather by command. Nobody is in the picture."
         },
         {
@@ -203,7 +207,7 @@
           "width": 1600,
           "height": 900,
           "alt": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture.",
-          "title": "Limestone country and caves to walk (still being built)",
+          "title": "Limestone country and caves to walk",
           "caption": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture."
         },
         {
@@ -221,6 +225,30 @@
           "alt": "Bracken standing rust brown among bare hazels on a wooded slope, with green ferns beside it, at the start of winter. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture.",
           "title": "The year in the woods and hedges",
           "caption": "Bracken standing rust brown among bare hazels on a wooded slope, with green ferns beside it, at the start of winter. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture."
+        },
+        {
+          "file": "c1c87ba5cb591bbb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A cave's way in up a wooded limestone slope: a gully cut into the hillside leads to the pale rock mouth, and no tree stands in the cut. We set the clock, cleared the weather and moved our test player there by command. Nobody is in the picture.",
+          "title": "Limestone country and caves to walk",
+          "caption": "A cave's way in up a wooded limestone slope: a gully cut into the hillside leads to the pale rock mouth, and no tree stands in the cut. We set the clock, cleared the weather and moved our test player there by command. Nobody is in the picture."
+        },
+        {
+          "file": "bee8b78a394b330e.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Looking along a slot in the limestone, a cleft under two metres wide between grey walls, with the woods overhead. We set the clock, cleared the weather and moved our test player there by command. Nobody is in the picture.",
+          "title": "Limestone country and caves to walk",
+          "caption": "Looking along a slot in the limestone, a cleft under two metres wide between grey walls, with the woods overhead. We set the clock, cleared the weather and moved our test player there by command. Nobody is in the picture."
+        },
+        {
+          "file": "81efd31790f35e64.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A charcoal clamp of earth over stacked billets at dusk, its smoke gone thin and blue and two vents glowing at its foot; our adult test player stands beside it. We laid out the scene with a test console, set the clock ahead and moved our test player there by command.",
+          "title": "Charcoal burning in a clamp",
+          "caption": "A charcoal clamp of earth over stacked billets at dusk, its smoke gone thin and blue and two vents glowing at its foot; our adult test player stands beside it. We laid out the scene with a test console, set the clock ahead and moved our test player there by command."
         }
       ]
     },
