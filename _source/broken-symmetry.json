@@ -1,9 +1,13 @@
 {
-  "revision": "220e651e14ee7960720f3531a0166b307f6a5c10",
+  "revision": "2f6ebff08ee36cb729bc119a3290d0adb1ba63a9",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Rooms by day: the sun comes in",
+          "text": "Walk into a house on a sunny afternoon and the sun now comes in with you: light falls across the floor from the window and the open door, and the stair throws its shadows over it. From the street an open doorway is no longer a black hole; you can see the room behind it. Inside, the eye adjusts over about a second, and a faint haze hangs over a lit hearth. Nights stay dark. The patch of sun is still a soft round rather than the window's own shape, and under a heavy cloud deck the patches go faint, gone only when the sky is fully overcast. We looked on one test world, on clear afternoons and one cloudy hour, moving our test player and setting the clock and weather by command, and someone who didn't do the work read it and opened every picture."
+        },
         {
           "title": "Soft red tops on the aurora, and a smithy's windows in the forge's glow",
           "text": "Where an aurora's curtain folds so that you look along it, its red top used to stop at one straight edge like a wall. Now the red grows wider the higher it reaches and thins softly into the sky, though it reads a little dimmer for it. And the evening after the smith has worked, the windows by the forge glow its orange instead of lamp yellow. We looked on one test world on two nights, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture."
@@ -201,6 +205,22 @@
           "alt": "A smithy at night on the evening after the smith has worked: the window panes glow the forge's orange instead of lamp yellow, and an aurora shows behind the roofs. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
           "title": "Soft red tops on the aurora and forge-lit windows",
           "caption": "A smithy at night on the evening after the smith has worked: the window panes glow the forge's orange instead of lamp yellow, and an aurora shows behind the roofs. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "1d7ff6c5bb063b66.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "Inside a house on a sunny afternoon: sunlight falls across the floor and up the walls, and the stair throws its shadows over it. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "Rooms by day: the sun comes in",
+          "caption": "Inside a house on a sunny afternoon: sunlight falls across the floor and up the walls, and the stair throws its shadows over it. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "a4eb389b1fc03400.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "A smithy's open door from the street on a sunny afternoon: the floor and the ladder inside can be seen where the doorway was a black hole before. The key hint is the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "Rooms by day: the sun comes in",
+          "caption": "A smithy's open door from the street on a sunny afternoon: the floor and the ladder inside can be seen where the doorway was a black hole before. The key hint is the game's own. We moved our test player here and set the clock by command. No person is in the picture."
         }
       ]
     },
