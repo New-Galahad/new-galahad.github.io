@@ -1,9 +1,13 @@
 {
-  "revision": "3805f4cce1ed9bff11a12a7c29f7e77cd377b3be",
+  "revision": "7e2df9f7e0d7fe8efedf295dd6836d20bde5190a",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Waves that cross the flats, and grey wood pigeons",
+          "text": "Stand on a tidal flat as the tide comes in and each breaking wave now runs across the sand toward you as a line of white water, where before the whole flat turned white at once. Wood pigeons are now a plain grey with a white patch at the nape. The wave's front still stands tall with a rough dark face, and a wood pigeon's white patches belong at the sides of its neck; both are tasks still to do. The picture of the wave was taken at an earlier setting of the wave's height, which changed its look little. We looked on one test world, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture."
+        },
         {
           "title": "Stone slate roofs where the rock splits",
           "text": "Walk up to a hill farmstead and its barn and house may now wear grey stone slate, mossy along the courses, instead of thatch. A village roofs some of its farmsteads in slate when rock that splits into slates lies bare within a short cart haul, so on the larger test island the hill village and the river village each have about ten slate roofs among their thatch and tile, while the shore village, with no such rock near, stays thatched. The street houses keep their thatch. We looked on one test world, moving our test player by command, and someone who didn't do the work read it and opened every picture. The slates are still cut from the village's own building stone rather than the rock they would be split from, one barn's slate roof draws in dark and pale stripes, and no slater splits them in the world yet; each is a task."
@@ -129,6 +133,14 @@
           "alt": "A shore village seen from its beach: timber-framed houses with thatched and tiled roofs stand on the sand, their footings in the dark local stone. The houses still stand on bare sand with no grass or path. We moved our test player here and set the clock by command. No person is in the picture.",
           "title": "Villages shaped by their ground",
           "caption": "A shore village seen from its beach: timber-framed houses with thatched and tiled roofs stand on the sand, their footings in the dark local stone. The houses still stand on bare sand with no grass or path. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "b5c469d81dd48811.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "A tidal flat at a walker's eye height as the tide comes in: a line of white water runs across the sand toward the viewer, wet sand in front. The key hints at the left are the game's own. Taken at an earlier setting of the wave's height, which changed its look little. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "A wave across the flats and grey wood pigeons",
+          "caption": "A tidal flat at a walker's eye height as the tide comes in: a line of white water runs across the sand toward the viewer, wet sand in front. The key hints at the left are the game's own. Taken at an earlier setting of the wave's height, which changed its look little. We moved our test player here and set the clock by command. No person is in the picture."
         }
       ]
     },
