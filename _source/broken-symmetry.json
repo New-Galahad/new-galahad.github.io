@@ -1,12 +1,16 @@
 {
-  "revision": "6c0a4edd9e782a4f34b9665d4202250b26a09456",
+  "revision": "74b1692dcaf38432d5797e341b66a533a460f289",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
         {
+          "title": "The year in the woods and hedges",
+          "text": "A wood edge now changes through the year. Blackthorn whitens the bare slopes early in spring and hawthorn follows at the wood's edge, a little later in a late year; each tree comes into leaf and turns by the year at its own height, so one hillside goes before another, and in autumn the far woods redden. From the first frosts of the year the bracken stands rust brown and goes down through the winter into a low tangle, the bluebells and anemones die back after their weeks, and where snow lies it lines every twig and fern, with hoar frost greying the plants in the cold. We looked on one test world with a photo tour that sets the day of the year, the light and the weather, and held the snow line low and the cold hard to see the snow and frost. The higher woods' later spring shows only faintly where pines top the slope, snow does not yet weigh the boughs down or melt off in view, and nobody else has read the last mend."
+        },
+        {
           "title": "A cave through a limestone hill, walked with a lamp",
-          "text": "A cave through a limestone hill can now be walked from end to end. Its way in is a gully you can climb from the slope below, and inside a passage opens into a chamber before the far mouth lets the daylight back in. We bought a lamp at the whitesmith's counter, took it in hand and walked the whole cave, about a hundred metres; under the roof the lamp lit itself. We cleared the weather, set the clock, handed out coin, put the lamp in hand and moved our test player by command. The lamp's light barely shows on the chamber's walls and floor yet, the narrow slots in the rock still stop you a few metres in, and nobody else has read it. Seeing it needs a new world."
+          "text": "A cave through a limestone hill can now be walked from end to end. Its way in is a gully you can climb from the slope below, and inside a passage opens into a chamber before the far mouth lets the daylight back in. We bought a lamp at the whitesmith's counter, took it in hand and walked the whole cave, about a hundred metres; under the roof the lamp lit itself. We cleared the weather, set the clock, handed out coin, put the lamp in hand and moved our test player by command. Since then the narrow slots behind some cliff tops have been widened, and we walked one from end to end, about thirty-five metres between its grey walls with the sky a strip overhead. The lamp's light barely shows on the chamber's walls and floor yet, a tree can stand in a slot's floor, and nobody else has read it. Seeing either needs a new world."
         },
         {
           "title": "An inn at the crossing, and a charcoal burner's hut",
@@ -201,6 +205,22 @@
           "alt": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture.",
           "title": "Limestone country and caves to walk (still being built)",
           "caption": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture."
+        },
+        {
+          "file": "3b37df447b02482c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Hawthorns in white blossom at a leafy wood edge and up the slope behind it, in late spring. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture.",
+          "title": "The year in the woods and hedges",
+          "caption": "Hawthorns in white blossom at a leafy wood edge and up the slope behind it, in late spring. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture."
+        },
+        {
+          "file": "59e4b218c49c8214.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Bracken standing rust brown among bare hazels on a wooded slope, with green ferns beside it, at the start of winter. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture.",
+          "title": "The year in the woods and hedges",
+          "caption": "Bracken standing rust brown among bare hazels on a wooded slope, with green ferns beside it, at the start of winter. We set the day of the year and the morning light, held the weather and placed the camera by command for the picture. Nobody is in the picture."
         }
       ]
     },
