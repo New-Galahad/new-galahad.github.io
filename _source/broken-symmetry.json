@@ -1,12 +1,16 @@
 {
-  "revision": "4a6f24d6129346f356455e2ca12d5f12a4eb4173",
+  "revision": "6c0a4edd9e782a4f34b9665d4202250b26a09456",
   "days": [
     {
       "date": "2026-12-27",
       "notes": [
         {
+          "title": "A cave through a limestone hill, walked with a lamp",
+          "text": "A cave through a limestone hill can now be walked from end to end. Its way in is a gully you can climb from the slope below, and inside a passage opens into a chamber before the far mouth lets the daylight back in. We bought a lamp at the whitesmith's counter, took it in hand and walked the whole cave, about a hundred metres; under the roof the lamp lit itself. We cleared the weather, set the clock, handed out coin, put the lamp in hand and moved our test player by command. The lamp's light barely shows on the chamber's walls and floor yet, the narrow slots in the rock still stop you a few metres in, and nobody else has read it. Seeing it needs a new world."
+        },
+        {
           "title": "An inn at the crossing, and a charcoal burner's hut",
-          "text": "A town of some size now has an inn beside its road, by a crossing of water where there is one: a two-storey timber house under thatch, with a bush of boughs and a plain board hung over its door. At the door you can buy a bowl of hot pottage and a cup of ale, and take one of its spare beds for a halfpenny a night. From dusk to bedtime its hall is kept lit for strangers, so its windows glow warm to the road, and the town's pedlar now makes its door one stop of the round, setting the pack down open beside it. Out along a road in the woods stands a charcoal burner's hut, its low side on a dry stone wall stepped down the slope, with a turf-covered clamp behind it. We bought the meal, slept a night in a paid bed and looked at the inn after dark on two test worlds, moving our test player and setting the clock by command. The clamp is only drawn, nobody has yet been seen walking in from the village to stay, there's no bread with the meal, and nobody else has read it yet. Playing it needs a new world."
+          "text": "A town of some size now has an inn on its road out, by a crossing of water where there is one: on our test world it stands by the river's ford, on a terrace cut into the bank where the ground is steep. It is a two-storey timber house under thatch, with a bush of boughs and a plain board hung over its door. At the door you can buy a bowl of hot pottage and a cup of ale, and take one of its spare beds for a halfpenny a night. From dusk to bedtime its hall is kept lit for strangers, so its windows glow warm to the road, and the town's pedlar now makes its door one stop of the round, setting the pack down open beside it. Out along a road in the woods stands a charcoal burner's hut, its low side on a dry stone wall stepped down the slope, with a turf-covered clamp behind it. We bought the meal, slept a night in a paid bed, looked at the inn after dark and from the ford road on three test worlds, moving our test player and setting the clock by command. A second look found the inn had been placed far from any crossing, and that is mended. There's no lone mill yet, no stable drawn in the inn's yard and no bread with the meal, the clamp is only drawn, nobody has yet been seen walking in from the village to stay, and nobody else has read the last mend. Playing it needs a new world."
         },
         {
           "title": "A short sword, an iron cap and a shield boss, by hand",
@@ -155,7 +159,7 @@
           "width": 1600,
           "height": 900,
           "alt": "The inn at night, seen from the road: its four windows glow warm under a starry sky, and the bush of boughs over its door catches the light. We set the clock and moved our test player there by command. Nobody is in the picture.",
-          "title": "An inn at the crossing and lone places by the road (still being built)",
+          "title": "An inn at the crossing and lone places by the road",
           "caption": "The inn at night, seen from the road: its four windows glow warm under a starry sky, and the bush of boughs over its door catches the light. We set the clock and moved our test player there by command. Nobody is in the picture."
         },
         {
@@ -189,6 +193,14 @@
           "alt": "A short sword's steel blade at a bright cherry heat on the anvil, its tang being drawn out under the raised hammer, seen from the smith's own place with the work keys at the left. We handed out the steel and bar iron, set the clock and moved our test player by command. Only the player's hand is in the picture.",
           "title": "A short sword, an iron cap and a round shield",
           "caption": "A short sword's steel blade at a bright cherry heat on the anvil, its tang being drawn out under the raised hammer, seen from the smith's own place with the work keys at the left. We handed out the steel and bar iron, set the clock and moved our test player by command. Only the player's hand is in the picture."
+        },
+        {
+          "file": "0617bad7590ea63f.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture.",
+          "title": "Limestone country and caves to walk (still being built)",
+          "caption": "The chamber of a cave through a limestone hill, with the far mouth's daylight a small bright notch ahead and our test player's hand on the lamp's ring. The lamp's light barely shows on the rock yet. We cleared the weather, set the clock, handed out coin for the lamp, put the lamp in hand and moved our test player by command. Only the player's hand is in the picture."
         }
       ]
     },
