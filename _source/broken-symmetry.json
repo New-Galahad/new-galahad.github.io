@@ -1,9 +1,13 @@
 {
-  "revision": "f506e71be6ac8e2607c081ea04c5e32c0eb75a15",
+  "revision": "ed2e40145edd0d3a23f98463ba1cbfd794fe95e5",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "A forge glowing in the dark, and moonlight on the sea",
+          "text": "Walk past a smithy on the evening after the smith has worked and its open door throws a red-orange glow across the street, while the smoke leaving its stack takes a faint warm tint from the banked fire. Climb a hill on a moonlit night and a broad soft sheen of moonlight lies on the sea under the Moon. From the shore the change is small, and the glow still reads a little too red; both wait for a later tuning pass. We looked on one test world on the night of a full moon, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture."
+        },
         {
           "title": "Softer limestone cracks, and a gentler wave over the flats",
           "text": "Walk across a limestone pavement and the shade in each crack now comes on softly down the rock, where before it lay in hard dark wedges along the ground's triangles. Out on a tidal flat as the tide comes in, each wave runs over the sand as low broken white water, without the dark saw-toothed face it had. While the tide rises, pale straight-edged patches still show in the thin water over the flat, and the cracks' shade is fainter than it should be; both are tasks still to do. We looked on one test world, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture."
@@ -161,6 +165,22 @@
           "alt": "A tidal flat at a walker's eye height as the tide comes in: the wave runs over the sand as low, soft white water, with wet sand in front. The key hints and the prompt are the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
           "title": "Softer limestone cracks and a gentler wave over the flats",
           "caption": "A tidal flat at a walker's eye height as the tide comes in: the wave runs over the sand as low, soft white water, with wet sand in front. The key hints and the prompt are the game's own. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "2952bcb04fdc424d.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "A smithy at night on the evening after the smith has worked: its open door throws a red-orange glow across the street and the smoke over the roof takes a faint warm tint from the banked fire. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "A forge glowing at night and moonlight on the sea",
+          "caption": "A smithy at night on the evening after the smith has worked: its open door throws a red-orange glow across the street and the smoke over the roof takes a faint warm tint from the banked fire. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture."
+        },
+        {
+          "file": "8e298061692b6e58.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "From a hillside on a night of full moon, a soft wide sheen of moonlight lies on the sea under the Moon. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "A forge glowing at night and moonlight on the sea",
+          "caption": "From a hillside on a night of full moon, a soft wide sheen of moonlight lies on the sea under the Moon. The key hints at the left are the game's own. We moved our test player here and set the clock by command. No person is in the picture."
         }
       ]
     },
