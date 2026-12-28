@@ -1,9 +1,13 @@
 {
-  "revision": "5770d2b4bc18bcf394e3445236139ae580c147f7",
+  "revision": "ee0fc85625ca1309702b5c556968392d2968593c",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "A market stall that shows what it sells",
+          "text": "On market day the merchant's board now lays out what the stall really has in stock: bars of iron and tin on a raised plank, bolts of linen and jars, bowls of ochre and red earth, willow trugs of greens, hanks of hemp hung from a cord and sacks of charcoal at its ends. Before the stall opens the goods wait packed in covered crates under the board, and the linen awning now stirs in the wind. A good that sells out should leave a gap on the board, but so far we have seen that only in a test scene, not in play. Heaps do not yet shrink as they sell, and for now the merchant stands in front of the board rather than behind it. We tested on one test world, moving the day and the clock, setting the weather and moving our test player by command."
+        },
         {
           "title": "Rain that drips from the eaves",
           "text": "Stand under a house in the rain and a thin line of drops now falls from its eaves, more in a downpour, and it keeps dripping for a while after the shower passes; the sloping gable ends stay dry. In a storm the roofs go dark and the wheel ruts fill, and hours after it the ruts stay damp and hold their puddles while the rest of the road dries in patches. The drips are thin and read best close to a house, and puddles do not yet gather in the yards off the road. We tested on two test worlds, setting the weather and the clock and moving our test player by command."
@@ -297,6 +301,14 @@
           "alt": "Rain on a timber-framed house: drops fall in a thin line from the long eave along its front, while the sloping edge of its gable end stays dry. We set the weather and moved our test player by command. Nobody is in the picture.",
           "title": "Rain that wets the world",
           "caption": "Rain on a timber-framed house: drops fall in a thin line from the long eave along its front, while the sloping edge of its gable end stays dry. We set the weather and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "b3316da3e11f8204.jpg",
+          "width": 540,
+          "height": 252,
+          "alt": "A market stall at dawn before it opens: its board stands bare, with the goods packed in covered crates beneath it and a tied sack at its end. We moved the day and the clock and our test player by command. Nobody is in the picture.",
+          "title": "Real wares on the stall",
+          "caption": "A market stall at dawn before it opens: its board stands bare, with the goods packed in covered crates beneath it and a tied sack at its end. We moved the day and the clock and our test player by command. Nobody is in the picture."
         }
       ]
     },
