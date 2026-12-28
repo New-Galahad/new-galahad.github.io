@@ -1,9 +1,13 @@
 {
-  "revision": "edabe4e0d56b6eac87d7213e31a197d8e47981ff",
+  "revision": "1ba6923f2e9ebb9af640653ba9d2208a6bd56eed",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Harder limestone and a sea stack without spots",
+          "text": "Walk onto a limestone pavement and the clints now read as cool grey rock, their tops paler over shaded grikes. From 40 m out at low tide the sea stack no longer shows dark blotches under its ledges, and close up its shadow falls from the ledges you see. Wood pigeons are blue-grey now rather than lilac, though more periwinkle than grey. We looked on one test world, moving our test player and setting the clock by command, and someone who didn't do the work read it and opened every picture. The clints still keep a rounded shape with no weathering pits, and the wave over the tidal flats is not fixed yet: it was built but never seen in play."
+        },
         {
           "title": "Lit windows at night, and the sky in the lakes",
           "text": "Walk out of town after dark and look back: every house whose lamp is lit now shows its windows as small warm lights, with a soft glow round each and a faint haze over the roof from the hearth, so from half a kilometre off a lit street reads as a warm cluster and from further the town and its farms are a scatter of lights. They go out at the households' bedtime, and a house with no lamp lit stays dark. Open a lit home's door and its light spills out across the street in a warm pool. Lamplight flickers gently, far roofs keep their colour by day, and on a still night the lakes and the sea mirror the stars, the Moon and the aurora, broken up by the ripples. We looked on one test world, setting the clock and moving our test player by command, and someone who didn't do the work read it and opened every picture; they found one line overclaiming how far the lights show, now mended. The far ground is still nearly black at night, so the lights float in the dark; the farther village's lights, a smithy's redder glow from outside and the sea at night have not yet been seen, and stars are hard to make out in the water."
@@ -77,6 +81,22 @@
           "alt": "A charcoal clamp just lit on a frosty morning, a thin white column of smoke rising from its crown under a low sun, cattle and a horse beyond. Our adult test player stands beside it. We laid out the scene with a test console and set the clock by command.",
           "title": "Charcoal burning in a clamp",
           "caption": "A charcoal clamp just lit on a frosty morning, a thin white column of smoke rising from its crown under a low sun, cattle and a horse beyond. Our adult test player stands beside it. We laid out the scene with a test console and set the clock by command."
+        },
+        {
+          "file": "54efba80f851748c.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "A limestone pavement seen in first person by day: the clints are cool grey with paler tops over shaded grikes, though they still keep a rounded shape. We moved our test player here by command. No person is in the picture.",
+          "title": "Harder limestone, pigeons and a hare",
+          "caption": "A limestone pavement seen in first person by day: the clints are cool grey with paler tops over shaded grikes, though they still keep a rounded shape. We moved our test player here by command. No person is in the picture."
+        },
+        {
+          "file": "7aa2831d5412ec63.jpg",
+          "width": 1152,
+          "height": 648,
+          "alt": "A sea stack seen from about 40 m across the flat at low water, its ledges clean of the dark blotches they showed before. The pale patch with a white rim on the flat in front is a fault still to mend. We moved our test player here and set the clock by command. No person is in the picture.",
+          "title": "A sea stack clean from afar",
+          "caption": "A sea stack seen from about 40 m across the flat at low water, its ledges clean of the dark blotches they showed before. The pale patch with a white rim on the flat in front is a fault still to mend. We moved our test player here and set the clock by command. No person is in the picture."
         }
       ]
     },
