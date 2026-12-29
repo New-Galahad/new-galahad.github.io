@@ -1,9 +1,13 @@
 {
-  "revision": "ec7306c8ff5c6cab43bd15d8b859bfc2ba94ba5d",
+  "revision": "a6f9631995eefd0c248e4eeba2707e680a8f9d4b",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Market day at work, and the boats by the weather",
+          "text": "Stand by a stall on market day and you see packing straw and scraps of what was sold trodden about it. It gets thicker as the day goes on, and the emptied crates are stacked behind the board. After the close the litter stays where the stall stood until it is swept in the evening. At a coast village's landing one boat rides at her mooring off the beach on a fair day, and when a storm comes the boats are hauled higher and turned keel up while the nets drip in the rain. There is no fishing yet, so no catch, crew or gulls, and the moored boat has no stone or rope. We tested by day on one test world for the market and another for the shore, setting the hour and the weather by command. The litter grew with the hour; growing with what was sold has not been seen yet. A later fix that lays the turned boats on the slope and clear of the trees has not been seen in play."
+        },
         {
           "title": "The cooper: a bucket that holds, a cask of ale and butter in a tub",
           "text": "Rive oak into staves, shave them, joint their edges and raise them one by one inside a hoop, then drive the withy hoops down and fit the head. Pour water into the new bucket and it weeps where an edge is still open, darkening the ground at its foot, until you drive the hoops down tight and take it up. A cask is made the same way with its staves bent over a burning fire: once swelled tight it takes the ale racked off your own mash tub, and with a cup you draw a drink at its tap. A tub holds butter packed into it, and on market day the town's cooper stands a cask and a bucket at its pitch. For now there is no brine, since there is no salt yet, and a carried cask looks like a large bucket. We played the bucket from first stave to last on screen; the tub and the cask were made by a scripted player with nothing on screen, and the racking, the cup, the butter and the market pitch were then seen on screen. Taking the butter back out has not been seen working. We tested by day on one test world, with the oak, hoop rods, water, malt, butter and the days the ale took given by command."
@@ -249,6 +253,30 @@
           "alt": "Butter packed into an open tub the player raised, swelled tight so it holds. The butter came from a test command. Nobody is in the picture.",
           "title": "Coopering (barrels and tubs)",
           "caption": "Butter packed into an open tub the player raised, swelled tight so it holds. The butter came from a test command. Nobody is in the picture."
+        },
+        {
+          "file": "ebcf4e7fcac7dc3a.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "On market day packing straw and scraps of what was sold lie trodden under a stall, with the emptied crates stacked at its end. We set the hour by command. Nobody is in the picture.",
+          "title": "Market day and the harbour at work",
+          "caption": "On market day packing straw and scraps of what was sold lie trodden under a stall, with the emptied crates stacked at its end. We set the hour by command. Nobody is in the picture."
+        },
+        {
+          "file": "f2d07c4744e791f0.jpg",
+          "width": 1600,
+          "height": 315,
+          "alt": "In a storm the boats are hauled up from the water and turned keel up, and the rain drips from the nets on their rack. We set the storm by command. Nobody is in the picture.",
+          "title": "Market day and the harbour at work",
+          "caption": "In a storm the boats are hauled up from the water and turned keel up, and the rain drips from the nets on their rack. We set the storm by command. Nobody is in the picture."
+        },
+        {
+          "file": "9cc485ad45b83bb7.jpg",
+          "width": 1600,
+          "height": 271,
+          "alt": "On a fair day one boat rides at her mooring off the beach with the tide in, past the breakers. The surf is still drawn as an older spiky band. Nobody is in the picture.",
+          "title": "Market day and the harbour at work",
+          "caption": "On a fair day one boat rides at her mooring off the beach with the tide in, past the breakers. The surf is still drawn as an older spiky band. Nobody is in the picture."
         }
       ]
     },
