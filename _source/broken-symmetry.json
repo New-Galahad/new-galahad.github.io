@@ -1,6 +1,33 @@
 {
-  "revision": "2d7dbe3f0b3b4f36c278415bad3103c13467c472",
+  "revision": "66d0e8db29f369d5b1e393a216ed641926b0798f",
   "days": [
+    {
+      "date": "2026-12-29",
+      "notes": [
+        {
+          "title": "Lanterns at the doors, and a wet street shining",
+          "text": "Walk the town after dark and the inn and each craft home with a sign at its door now hang a lit horn lantern on an iron bracket beside the door while the lamp burns inside, lighting the wall and the street a little; by day it is taken in. After rain the wet street shines under the lanterns, the lit windows and the open doors. By every yard and field gate the ground is trodden bare on both sides, darker and muddy after rain. For now every gate is worn alike, not yet by how often it is used, and the worn patch hardly shows where a yard is already bare earth. We tested on one test world, setting the clock and the weather, placing the camera and moving our test player by command."
+        }
+      ],
+      "pictures": [
+        {
+          "file": "765fe59b797a528a.jpg",
+          "width": 1200,
+          "height": 820,
+          "alt": "A horn lantern lit on an iron bracket beside a workshop's open door at night, the plaster warm around it and the sign on the other side of the door. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "Lanterns at the doors, and a wet street shining",
+          "caption": "A horn lantern lit on an iron bracket beside a workshop's open door at night, the plaster warm around it and the sign on the other side of the door. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "9acb01a7c8875849.jpg",
+          "width": 1600,
+          "height": 633,
+          "alt": "The same doorstep after rain: puddles in the bare earth catch the light from the open door and the lantern above it. We set the clock and the weather and placed the camera by command. Nobody is in the picture.",
+          "title": "Lanterns at the doors, and a wet street shining",
+          "caption": "The same doorstep after rain: puddles in the bare earth catch the light from the open door and the lantern above it. We set the clock and the weather and placed the camera by command. Nobody is in the picture."
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "notes": [
