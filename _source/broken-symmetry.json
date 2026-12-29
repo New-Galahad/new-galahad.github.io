@@ -1,9 +1,13 @@
 {
-  "revision": "a6f9631995eefd0c248e4eeba2707e680a8f9d4b",
+  "revision": "d768da603e2dd7f47de81ec4af3d620608d51ebb",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Smoke in the forge room, sparks in the yard",
+          "text": "Step into the smithy while its forge is kept in and look up: the smoke that spills from under the hood hangs as a grey haze under the floor beams. Out in the forge yard, every blow the town's smith lands on the anvil throws a spray of sparks and a quick flash. On cold mornings and evenings the townsfolk's breath now shows as faint pale wisps. We tested on one test world, setting the hour and the weather by command. The sparks are faint by day and fly off an empty anvil, and the town's smith works at the yard anvils rather than in the forge room. In this town's mild winter the breath is faint, and it was pictured only with the cold set by a test switch. Icicles along the eaves are built for a hard freeze with snow lying, but the test town's winter is too mild for that, so they were seen only under a test switch and are not something a player meets yet."
+        },
         {
           "title": "Market day at work, and the boats by the weather",
           "text": "Stand by a stall on market day and you see packing straw and scraps of what was sold trodden about it. It gets thicker as the day goes on, and the emptied crates are stacked behind the board. After the close the litter stays where the stall stood until it is swept in the evening. At a coast village's landing one boat rides at her mooring off the beach on a fair day, and when a storm comes the boats are hauled higher and turned keel up while the nets drip in the rain. There is no fishing yet, so no catch, crew or gulls, and the moored boat has no stone or rope. We tested by day on one test world for the market and another for the shore, setting the hour and the weather by command. The litter grew with the hour; growing with what was sold has not been seen yet. A later fix that lays the turned boats on the slope and clear of the trees has not been seen in play."
@@ -277,6 +281,14 @@
           "alt": "On a fair day one boat rides at her mooring off the beach with the tide in, past the breakers. The surf is still drawn as an older spiky band. Nobody is in the picture.",
           "title": "Market day and the harbour at work",
           "caption": "On a fair day one boat rides at her mooring off the beach with the tide in, past the breakers. The surf is still drawn as an older spiky band. Nobody is in the picture."
+        },
+        {
+          "file": "c555651f0db978ab.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Inside the smithy, the smoke from its forge hangs as a soft grey haze under the floor beams. Nobody is in the picture.",
+          "title": "The forge room and the town on a winter night",
+          "caption": "Inside the smithy, the smoke from its forge hangs as a soft grey haze under the floor beams. Nobody is in the picture."
         }
       ]
     },
