@@ -1,9 +1,13 @@
 {
-  "revision": "021e7abb87bba80f2527c5cf2cc916919836d742",
+  "revision": "ec7306c8ff5c6cab43bd15d8b859bfc2ba94ba5d",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "The cooper: a bucket that holds, a cask of ale and butter in a tub",
+          "text": "Rive oak into staves, shave them, joint their edges and raise them one by one inside a hoop, then drive the withy hoops down and fit the head. Pour water into the new bucket and it weeps where an edge is still open, darkening the ground at its foot, until you drive the hoops down tight and take it up. A cask is made the same way with its staves bent over a burning fire: once swelled tight it takes the ale racked off your own mash tub, and with a cup you draw a drink at its tap. A tub holds butter packed into it, and on market day the town's cooper stands a cask and a bucket at its pitch. For now there is no brine, since there is no salt yet, and a carried cask looks like a large bucket. We played the bucket from first stave to last on screen; the tub and the cask were made by a scripted player with nothing on screen, and the racking, the cup, the butter and the market pitch were then seen on screen. Taking the butter back out has not been seen working. We tested by day on one test world, with the oak, hoop rods, water, malt, butter and the days the ale took given by command."
+        },
         {
           "title": "The town through the seasons: smoke under the roof, frost and thaw, fallen leaves, spring mud",
           "text": "Step into a home while its fire burns and a slow haze of wood smoke hangs under the roof, thicker and paler with steam while a meal cooks in the pot. In a thaw the roof slopes facing the sun go bare first while the others stay white, and cold mornings put a pale frost on the roofs. In autumn fallen leaves lie in the grass and along the foot of the walls near trees, and in spring the bare earth streets turn to dark mud with water standing in the wheel ruts. For now the frost reads faintly, the mud does not slow you, and streets far from trees get no leaves. The smoke was seen in ordinary play; the frost, thaw, leaves and mud were seen only with the season and weather set by a test switch, not in a played winter, autumn or spring. We tested by day on one test world, setting the clock and the weather and placing the camera by command."
@@ -213,6 +217,38 @@
           "alt": "In a thaw the thatch facing the sun is bare already while the roof beyond still holds its snow. We set the weather with a test switch and placed the camera by command. Nobody is in the picture.",
           "title": "Smoke under the roof, and the town through the seasons",
           "caption": "In a thaw the thatch facing the sun is bare already while the roof beyond still holds its snow. We set the weather with a test switch and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "8bc5597425fd9791.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Staves riven from oak and shaved, raised one by one inside a hoop, the rest still lying by. We gave our test player the oak and the hoop rods by command. Nobody is in the picture.",
+          "title": "Coopering (barrels and tubs)",
+          "caption": "Staves riven from oak and shaved, raised one by one inside a hoop, the rest still lying by. We gave our test player the oak and the hoop rods by command. Nobody is in the picture."
+        },
+        {
+          "file": "2e49bb02c297731e.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Water poured into a new bucket weeps where an edge is still open, darkening the ground at its foot until the hoops are driven tight. Only the player's own hand is in the picture.",
+          "title": "Coopering (barrels and tubs)",
+          "caption": "Water poured into a new bucket weeps where an edge is still open, darkening the ground at its foot until the hoops are driven tight. Only the player's own hand is in the picture."
+        },
+        {
+          "file": "d2f03beff37f4b6a.jpg",
+          "width": 1200,
+          "height": 740,
+          "alt": "A cask fired over a fire and hooped by hand, holding ale racked off the player's own mash tub, with a small tap at its foot. We skipped the days the ale took to work by command. Cropped so nobody is in the picture.",
+          "title": "Coopering (barrels and tubs)",
+          "caption": "A cask fired over a fire and hooped by hand, holding ale racked off the player's own mash tub, with a small tap at its foot. We skipped the days the ale took to work by command. Cropped so nobody is in the picture."
+        },
+        {
+          "file": "56a722abb5a253cb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Butter packed into an open tub the player raised, swelled tight so it holds. The butter came from a test command. Nobody is in the picture.",
+          "title": "Coopering (barrels and tubs)",
+          "caption": "Butter packed into an open tub the player raised, swelled tight so it holds. The butter came from a test command. Nobody is in the picture."
         }
       ]
     },
