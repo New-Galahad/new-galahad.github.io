@@ -1,0 +1,26 @@
+.collection-head,.collection-head>a,.lab-actions{display:flex;align-items:center;gap:1.5rem}
+.collection-head{margin-bottom:clamp(1.6rem,3vw,3rem);flex-wrap:wrap;row-gap:.85rem}
+.collection-head .heading-rule{flex:1 0 auto;margin:0}
+.collection-head>a{gap:.6rem;text-decoration:none;font-weight:800;font-size:1rem}
+.collection-head svg{color:var(--orange)}
+.collection-head>a:hover,.lab-game h2 a:hover{color:var(--orange);text-decoration:underline}
+.lab{min-height:70vh}
+.lab-game{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:6%}
+.lab-game+.lab-game{border-top:1px solid var(--line);margin-top:3rem;padding-top:3rem}
+.lab-game .cover img{aspect-ratio:16/9}
+.lab-game h2{font-size:clamp(2.2rem,3.8vw,4rem)}
+.lab-game h2 a{text-decoration:none}
+.lab-pitch{color:var(--muted);max-width:39ch;margin:1.2rem 0 1.6rem;text-wrap:pretty}
+.lab-actions{flex-wrap:wrap;font-weight:750}
+.lab-news{margin-top:clamp(3.5rem,7vw,7rem)}
+.lab-news .heading-rule{font-size:clamp(1.85rem,2.7vw,3rem);margin:0}
+.lab-news .note{padding-bottom:0}
+.lab-news .note h3{font-size:clamp(1.65rem,2.4vw,2.5rem)}
+@media(max-width:900px){
+  .lab-game{grid-template-columns:1fr;gap:1.6rem}
+  .lab-pitch{max-width:52ch;margin:.85rem 0 1.2rem}
+}
+@media(max-width:540px){
+  .collection-head .heading-rule{flex-basis:100%;font-size:clamp(2rem,9vw,2.55rem)}
+  .collection-head>a{font-size:.95rem}
+}

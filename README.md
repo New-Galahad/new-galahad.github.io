@@ -6,9 +6,13 @@ GitHub Pages serves the checked-in HTML from the root of main. Run `python3 _sou
 
 ## Game cards
 
-The homepage and games page share one catalog. A game without a full page uses its public devlog as the destination. Add its description and alt text to `_source/covers.json` and its illustrated WebP to `assets/covers/<slug>.webp` at roughly 1.91:1. Remove the preview entry when adding a full page. Keep test builds unlinked. The three initial preview covers are original AI-generated title illustrations, separate from gameplay captures.
+The homepage and games page share one catalog. Roblox games have [their own section](https://newgalahad.com/roblox/). A game without a full page uses its public devlog as the destination. Add its description and alt text to `_source/covers.json` and one image to `assets/covers/<slug>.webp` or `.png` at roughly 1.91:1 (16:9 for Roblox). Remove the preview entry when adding a full page. Keep test builds unlinked. The three initial preview covers are original AI-generated title illustrations, separate from gameplay captures.
 
 Planned Steam targets link to a title search until a public listing is verified. Never infer availability from a search. A verified live listing replaces the search link automatically.
+
+### Roblox games
+
+Use the same titles, devlog and cover process. The `roblox` store key puts the game on `/roblox/` only, with one shared Roblox link in the navigation and log filters. The all-games journal and RSS still include the notes. Set the store to planned for an approved preview. Only a verified live listing gets a play button. Use `https://www.roblox.com/games/<numeric-start-place-id>` without a title, query or invite code. Verify public access on an eligible ordinary account. Live games appear first and the newest Roblox note follows the collection. When retiring a title, check both catalogs before deployment because removing the key also removes the section assignment.
 
 ## Add a title
 
@@ -73,7 +77,7 @@ Run the verification steps below. Inspect a day with notes, a gallery-only day, 
 
 ### Change a platform
 
-Use only `_source/platforms.json` for availability. It supplies the homepage, directory, game pages and per-game log. Each title has a map of stores. An empty map means no platform announced. The current store keys are `steam`, `google-play` and `app-store`. Add a checked product URL format and tests when supporting a new store.
+Use only `_source/platforms.json` for availability. It supplies the homepage, directory, game pages and per-game log. Each title has a map of stores. An empty map means no platform announced. The current store keys are `steam`, `google-play`, `app-store` and `roblox`. Add a checked product URL format and tests when supporting a new store.
 
 - For an announced target use `{"state": "planned"}`. Omit release dates and estimates. Keep private testing, submissions and review status outside the public file.
 - For a release use `{"state": "live", "url": "…"}` with the permanent HTTPS product link. Verify the product, intended market and ordinary customer access first. A wishlist, demo or invitation does not establish a live full game. The build checks URL format only.

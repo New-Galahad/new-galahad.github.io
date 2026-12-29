@@ -52,13 +52,27 @@ class SiteLinks(unittest.TestCase):
         root = build.ROOT
         titles, _ = journal.load(root)
         stores = platforms.load(root, titles)
+        lab = (root / "roblox/index.html").read_text(encoding="utf-8")
+        selected = {slug for slug in titles if "roblox" in stores[slug]}
+        self.assertEqual(lab.count('class="lab-game"'), len(selected))
+        self.assertEqual(lab.count("Play on Roblox"), sum(
+            stores[slug]["roblox"]["state"] == "live" for slug in selected))
         for path in ("index.html", "games/index.html"):
             html = (root / path).read_text(encoding="utf-8")
-            self.assertEqual(html.count('class="cover"'), len(titles))
+            self.assertEqual(html.count('class="cover"'), len(titles) - len(selected))
+            self.assertIn('href="/roblox/"', html)
             self.assertNotIn("/play/unsettled", html)
             for slug, title in titles.items():
                 devlog = (root / "devlog" / slug / "index.html").read_text(encoding="utf-8")
-                for page in (html, devlog):
+                if slug in selected:
+                    self.assertNotIn(f'/devlog/{slug}/', html)
+                    self.assertNotIn(f'/assets/covers/{slug}.', html)
+                    self.assertIn(f'/devlog/{slug}/', lab)
+                    if "url" in stores[slug]["roblox"]:
+                        self.assertIn(stores[slug]["roblox"]["url"], lab)
+                else:
+                    self.assertNotIn(f'/devlog/{slug}/', lab)
+                for page in ([devlog] if slug in selected else [html, devlog]):
                     self.assertIn(platforms.status(stores[slug], title), page)
                     if stores[slug].get("steam") == {"state": "planned"}:
                         self.assertIn("store.steampowered.com/search/?term=" + quote_plus(title), page)
