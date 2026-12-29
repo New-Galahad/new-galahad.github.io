@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 
 # Never re-import images withheld during editorial review.
-WITHHELD = {"fd0693c655486e9b.jpg", "e90bce6c18c5da84.jpg"}
+WITHHELD = {"fd0693c655486e9b.jpg", "e90bce6c18c5da84.jpg", "77392e5e1bf0a988.jpg"}
 OUTPUT = Path(__file__).with_name("broken-symmetry.json")
 # The upstream generator emits one complete record per line. Stop on format changes.
 DAY = re.compile(r'<h2 id="day-([0-9-]+)">([^<]+)</h2><div class="log">')
