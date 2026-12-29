@@ -1,9 +1,13 @@
 {
-  "revision": "859ff69c8ca09990c3d8f6a141d6c9edd3f57e99",
+  "revision": "1a591f32d80278f186b1eecc3f8633bba8621f15",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Meal dust in the mill, and a stain round the tan pit",
+          "text": "Step into the mill while the miller grinds and pale meal dust drifts off the spout as the sacks fill, a faint haze hangs low over the floor, and flour dusts the floor round the stones and the doorway. When the stones stop at sunset the dust settles. Out by the tan pit, the bark liquor now stains the dug bowl and the lip round it near black, darker while hides lie soaking. Both are subtle for now: the dust and the flour are faint, and the stain shows plainest on bare earth and only faintly under grass. We tested one mill and one pit on one test world, setting the hour by command. Cloth drying on tenter frames waits until the town has a fuller and a dyer, and a town tanner and a windmill are still to come."
+        },
         {
           "title": "Salt marshes, moorland bogs and sea arches",
           "text": "On sheltered sandy shores a salt marsh now grows behind the beach: a green turf of saltmarsh grass, sea rush and samphire cut by muddy creeks. At low tide you can walk off it down a creek and out onto the bare flats, and the highest spring tides cover it again. High on the hills, just under the treeline, heath gives way to moorland bog where the ground lies wet, with dark pools, rushes and cotton grass. Where a thin buttress of rock or a small island meets the sea, the waves have cut an arch through it, and at low water you can walk through. These need a new world. For now the heath reads as grass because its heather does not show, cotton grass heads look like white sticks rather than tufts, the marsh is only a thin fringe along the shore, and the bog is not soft underfoot. We walked across a marsh and a bog and through an arch on one test island, moving our test player, setting the clock and clearing the weather by command. Nobody has swum through the arch on the small island yet."
@@ -381,6 +385,22 @@
           "alt": "A sea cave opening at the foot of a low rock cliff over the wet shore at low tide, with woods and a mountain behind. We placed the camera and set the clock by command. Nobody is in the picture.",
           "title": "Salt marshes, moorland bogs and sea arches",
           "caption": "A sea cave opening at the foot of a low rock cliff over the wet shore at low tide, with woods and a mountain behind. We placed the camera and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "f0c91b6b02bb1df8.jpg",
+          "width": 1090,
+          "height": 1080,
+          "alt": "Inside the mill on a grinding day: the millstones and the day's sacks along the wall, a faint haze of meal dust in the air and a pale cast of flour on the floor. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "Meal dust in the mill, and a stain round the tan pit",
+          "caption": "Inside the mill on a grinding day: the millstones and the day's sacks along the wall, a faint haze of meal dust in the air and a pale cast of flour on the floor. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "8befcb28fbdc71ef.jpg",
+          "width": 1400,
+          "height": 850,
+          "alt": "A tan pit while hides soak in it: the bark liquor has stained its dug bowl and the lip round it near black, fainter where grass and ferns grow over it. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "Meal dust in the mill, and a stain round the tan pit",
+          "caption": "A tan pit while hides soak in it: the bark liquor has stained its dug bowl and the lip round it near black, fainter where grass and ferns grow over it. We set the clock and placed the camera by command. Nobody is in the picture."
         }
       ]
     },
