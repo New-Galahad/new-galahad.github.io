@@ -1,9 +1,13 @@
 {
-  "revision": "ea8038bc0bd20730abf02ad807bd16cf0dd76f45",
+  "revision": "021e7abb87bba80f2527c5cf2cc916919836d742",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "The town through the seasons: smoke under the roof, frost and thaw, fallen leaves, spring mud",
+          "text": "Step into a home while its fire burns and a slow haze of wood smoke hangs under the roof, thicker and paler with steam while a meal cooks in the pot. In a thaw the roof slopes facing the sun go bare first while the others stay white, and cold mornings put a pale frost on the roofs. In autumn fallen leaves lie in the grass and along the foot of the walls near trees, and in spring the bare earth streets turn to dark mud with water standing in the wheel ruts. For now the frost reads faintly, the mud does not slow you, and streets far from trees get no leaves. The smoke was seen in ordinary play; the frost, thaw, leaves and mud were seen only with the season and weather set by a test switch, not in a played winter, autumn or spring. We tested by day on one test world, setting the clock and the weather and placing the camera by command."
+        },
         {
           "title": "Dunes with marram, and springs under the downs",
           "text": "Walk inland from a sand beach and the dunes now rise in ridges: bare sand at the front, then ridges held by stiff grey-green marram grass, with damp hollows of rushes between them and short turf further in. Where a stream starts on the chalk downs it now rises at their foot instead, with a spring at its head where you can stop to drink. Along a few shores an old beach of cobbles stands a few metres above today's sea, though for now trees grow over it. These need a new world, and springs at the chalk's foot are still rare. We walked one test island, moving our test player, setting the clock and clearing the weather by command."
@@ -177,6 +181,38 @@
           "alt": "A creek runs out of the trees in a pine wood, and the game offers a drink at its head. We moved our test player by command. Nobody is in the picture.",
           "title": "Dunes with marram, and springs under the downs",
           "caption": "A creek runs out of the trees in a pine wood, and the game offers a drink at its head. We moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "b5513e9836ddb186.jpg",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Inside a home while a meal cooks: steam rises from the pot hung over the fire, and a grey haze of wood smoke gathers under the roof. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "Smoke under the roof, and the town through the seasons",
+          "caption": "Inside a home while a meal cooks: steam rises from the pot hung over the fire, and a grey haze of wood smoke gathers under the roof. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "79b616d28aa04f9b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A street of bare earth between the houses, dry in summer with the wheel ruts showing darker. We set the season with a test switch and placed the camera by command. Nobody is in the picture.",
+          "title": "Smoke under the roof, and the town through the seasons",
+          "caption": "A street of bare earth between the houses, dry in summer with the wheel ruts showing darker. We set the season with a test switch and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "88762d3cf090bd51.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same street in spring: the earth turned dark and soft, with water standing in the wheel ruts. We set the season with a test switch and placed the camera by command. Nobody is in the picture.",
+          "title": "Smoke under the roof, and the town through the seasons",
+          "caption": "The same street in spring: the earth turned dark and soft, with water standing in the wheel ruts. We set the season with a test switch and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "fbeac4d5573dfbc3.jpg",
+          "width": 880,
+          "height": 250,
+          "alt": "In a thaw the thatch facing the sun is bare already while the roof beyond still holds its snow. We set the weather with a test switch and placed the camera by command. Nobody is in the picture.",
+          "title": "Smoke under the roof, and the town through the seasons",
+          "caption": "In a thaw the thatch facing the sun is bare already while the roof beyond still holds its snow. We set the weather with a test switch and placed the camera by command. Nobody is in the picture."
         }
       ]
     },
