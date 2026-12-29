@@ -1,9 +1,13 @@
 {
-  "revision": "18f10d1ba0ab74afe6c97db69f3732fe25d06daa",
+  "revision": "0f7445236158be764761eb426bf4cfd9a0a6f0f1",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Chalk country: open downs, white cliffs and flints",
+          "text": "Walk down off the hills near the sea and the woods give way to open, rolling turf, with dry valleys running down to the shore and dark flints lying in the grass. Where that chalk meets the sea it stands in a white cliff, bright beside the grey limestone ones, with a pebble beach at its foot. For now the pebbles are the shore's ordinary gravel, and the flints in the grass cannot yet be picked up. A new world is needed to see it. We tested on one test world, setting the clock and the weather and moving our test player by command."
+        },
         {
           "title": "Cutting a stone by hand",
           "text": "Set down a lapidary's bench, hold a rough agate to its sandstone wheel and grind a dome on it stroke by stroke, rolling it a notch at a time with the mouse wheel until every side is true. Smooth it on the lap with sand, then polish it on a cloth until its bands shine deep in their colour all over, and sell it at the merchant's stall on a market day. Rough stones are bought, not found, for now, and the sand and cloth are never used up. We tested on one test world, giving our test player the stone and setting the clock by command."
@@ -401,6 +405,38 @@
           "alt": "The merchant's counter after the sale on a market day: the cut stone sold for 3 pennies, the purse shown below. Nobody is in the picture.",
           "title": "Polishing a stone to a shine",
           "caption": "The merchant's counter after the sale on a market day: the cut stone sold for 3 pennies, the purse shown below. Nobody is in the picture."
+        },
+        {
+          "file": "67c3bd3a12518346.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A white chalk cliff stands between grey limestone cliffs above the sea, with woods along its top and a few animals on the far beach. We set the clock and the weather and moved our test player by command. Nobody is in the picture.",
+          "title": "Chalk country",
+          "caption": "A white chalk cliff stands between grey limestone cliffs above the sea, with woods along its top and a few animals on the far beach. We set the clock and the weather and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "fa5be509615ea23f.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A dry valley runs down open chalk turf towards the sea, with bare white chalk showing on its sides. We set the clock and the weather and moved our test player by command. Nobody is in the picture.",
+          "title": "Chalk country",
+          "caption": "A dry valley runs down open chalk turf towards the sea, with bare white chalk showing on its sides. We set the clock and the weather and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "1c90087248379b45.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A pebble beach at the foot of a white chalk cliff, with a mountain behind. For now the pebbles are the shore's ordinary gravel. We set the clock and the weather and moved our test player by command. Nobody is in the picture.",
+          "title": "Chalk country",
+          "caption": "A pebble beach at the foot of a white chalk cliff, with a mountain behind. For now the pebbles are the shore's ordinary gravel. We set the clock and the weather and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "36192cb12259918c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Dark flints lying in the turf on top of a chalk cliff, among the grass and yellow flowers; they cannot be picked up yet. We set the clock and the weather and moved our test player by command. Nobody is in the picture.",
+          "title": "Chalk country",
+          "caption": "Dark flints lying in the turf on top of a chalk cliff, among the grass and yellow flowers; they cannot be picked up yet. We set the clock and the weather and moved our test player by command. Nobody is in the picture."
         }
       ]
     },
