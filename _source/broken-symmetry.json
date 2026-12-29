@@ -1,9 +1,13 @@
 {
-  "revision": "612fae12d6781c5f9fa4b17598bc755e83e48089",
+  "revision": "2d7dbe3f0b3b4f36c278415bad3103c13467c472",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "A town that looks lived in",
+          "text": "Watch the town at first light and each hearth puffs a thick plume of kindling smoke as it is lit, then settles to a thin thread; a town you walk up to does not puff all at once. On a dry afternoon the wash hangs out in the yards to dry, and comes in when rain is on its way or at dusk. Where someone split wood or forked hay, the block, the split wood and the heap stay out until evening. For now only what you saw done is shown: a wash hung before you arrived, or far from you, is not drawn yet. We tested on one test world, setting the clock and the weather, placing the camera and moving our test player by command."
+        },
         {
           "title": "Chalk country: open downs, white cliffs and flints",
           "text": "Walk down off the hills near the sea and the woods give way to open, rolling turf, with dry valleys running down to the shore and dark flints lying in the grass. Where that chalk meets the sea it stands in a white cliff, bright beside the grey limestone ones, with a pebble beach at its foot. For now the pebbles are the shore's ordinary gravel, and the flints in the grass cannot yet be picked up. A new world is needed to see it. We tested on one test world, setting the clock and the weather and moving our test player by command."
@@ -437,6 +441,22 @@
           "alt": "Dark flints lying in the turf on top of a chalk cliff, among the grass and yellow flowers; they cannot be picked up yet. We set the clock and the weather and moved our test player by command. Nobody is in the picture.",
           "title": "Chalk country",
           "caption": "Dark flints lying in the turf on top of a chalk cliff, among the grass and yellow flowers; they cannot be picked up yet. We set the clock and the weather and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "eb77e614af6d07d0.jpg",
+          "width": 1152,
+          "height": 144,
+          "alt": "First light over the town, seen from a hill: smoke from the hearths below rises through the woods and drifts out toward the sea, and a cottage's chimney sends up a thin thread on the right. The picture is cut off above the streets. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "A town that looks lived in",
+          "caption": "First light over the town, seen from a hill: smoke from the hearths below rises through the woods and drifts out toward the sea, and a cottage's chimney sends up a thin thread on the right. The picture is cut off above the streets. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "e75a3d77fe5741be.jpg",
+          "width": 940,
+          "height": 345,
+          "alt": "A heap of hay left in a fenced yard where it was forked, to stay out until evening; the small white dot on it is the aiming mark. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "A town that looks lived in",
+          "caption": "A heap of hay left in a fenced yard where it was forked, to stay out until evening; the small white dot on it is the aiming mark. We set the clock and moved our test player by command. Nobody is in the picture."
         }
       ]
     },
