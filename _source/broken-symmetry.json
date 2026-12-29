@@ -1,9 +1,13 @@
 {
-  "revision": "a019c3d8d8ab256a504ed7cca1933cc8d07cf519",
+  "revision": "ea8038bc0bd20730abf02ad807bd16cf0dd76f45",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Dunes with marram, and springs under the downs",
+          "text": "Walk inland from a sand beach and the dunes now rise in ridges: bare sand at the front, then ridges held by stiff grey-green marram grass, with damp hollows of rushes between them and short turf further in. Where a stream starts on the chalk downs it now rises at their foot instead, with a spring at its head where you can stop to drink. Along a few shores an old beach of cobbles stands a few metres above today's sea, though for now trees grow over it. These need a new world, and springs at the chalk's foot are still rare. We walked one test island, moving our test player, setting the clock and clearing the weather by command."
+        },
         {
           "title": "The forge at work: the bellows' breath, scale on the ground, steam at the tub",
           "text": "Work the bellows at the forge and the fire's light jumps and turns whiter for a moment while the flames leap. Hammer hot iron and the flakes of scale that fly off now come to rest on the ground round the anvil, gathering as you work. A thin smoke rises off the coals into the hood, and hot iron dipped in the tub throws up steam. For now the scale is not kept once you walk away, and the smoke is faint by day. We tested by day at one open-air forge on one test island, moving our test player and setting the clock by command."
@@ -141,6 +145,38 @@
           "alt": "A thin smoke rises off the coals between the hood's stone cheeks, beside the bellows; by day it is still faint. We placed the camera by command and cropped the picture to the hearth. Nobody is in the picture.",
           "title": "The forge at work",
           "caption": "A thin smoke rises off the coals between the hood's stone cheeks, beside the bellows; by day it is still faint. We placed the camera by command and cropped the picture to the hearth. Nobody is in the picture."
+        },
+        {
+          "file": "09dcf94ee9f8f159.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Tufts of grey-green marram grass hold a sand ridge, with a green hollow beyond and a wood and the sea behind. We placed the camera by command and set the clock and clear weather. Nobody is in the picture.",
+          "title": "Dunes with marram, and springs under the downs",
+          "caption": "Tufts of grey-green marram grass hold a sand ridge, with a green hollow beyond and a wood and the sea behind. We placed the camera by command and set the clock and clear weather. Nobody is in the picture."
+        },
+        {
+          "file": "50f119bb15d0db29.jpg",
+          "width": 1600,
+          "height": 1108,
+          "alt": "Seen from above, bare sand ridges run behind the shore with green hollows between them, a wood and the sea beyond. We placed the camera by command and cropped the picture. Nobody is in the picture.",
+          "title": "Dunes with marram, and springs under the downs",
+          "caption": "Seen from above, bare sand ridges run behind the shore with green hollows between them, a wood and the sea beyond. We placed the camera by command and cropped the picture. Nobody is in the picture."
+        },
+        {
+          "file": "523481c9a7748974.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Rushes grow thick in a damp hollow below a sand ridge, seen on foot. We moved our test player by command. Nobody is in the picture.",
+          "title": "Dunes with marram, and springs under the downs",
+          "caption": "Rushes grow thick in a damp hollow below a sand ridge, seen on foot. We moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "9f6d2c15c634c3e2.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A creek runs out of the trees in a pine wood, and the game offers a drink at its head. We moved our test player by command. Nobody is in the picture.",
+          "title": "Dunes with marram, and springs under the downs",
+          "caption": "A creek runs out of the trees in a pine wood, and the game offers a drink at its head. We moved our test player by command. Nobody is in the picture."
         }
       ]
     },
