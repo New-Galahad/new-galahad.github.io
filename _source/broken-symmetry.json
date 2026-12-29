@@ -1,9 +1,13 @@
 {
-  "revision": "57def1bafa39364d43b6bf6180b76472c57d3d13",
+  "revision": "a019c3d8d8ab256a504ed7cca1933cc8d07cf519",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "The forge at work: the bellows' breath, scale on the ground, steam at the tub",
+          "text": "Work the bellows at the forge and the fire's light jumps and turns whiter for a moment while the flames leap. Hammer hot iron and the flakes of scale that fly off now come to rest on the ground round the anvil, gathering as you work. A thin smoke rises off the coals into the hood, and hot iron dipped in the tub throws up steam. For now the scale is not kept once you walk away, and the smoke is faint by day. We tested by day at one open-air forge on one test island, moving our test player and setting the clock by command."
+        },
         {
           "title": "Rivers that wander, and stone under the crags",
           "text": "Walk down from the high screes and the ground stays rough well past their foot: stony turf strewn with fallen blocks you pick your way round, and cones of loose stone at the gully mouths. Low by the old river loops, reeds and bulrushes grow on the damp ground round still water, and the lowland river now gets low banks and swales on the inside of its bends. Up in the hills we walked the rock gorge below a great waterfall. The new reed fringe is still thin, and lakes left by old river loops are rare on the small test island. A new world shows all of this. We tested on one test island, setting the clock and the weather and moving our test player by command."
@@ -105,6 +109,38 @@
           "alt": "A tall waterfall drops at the head of a narrow rock gorge, its creek running down over stones toward the camera. The fall was already in the game; this time we walked the gorge below it. We placed the camera by command. Nobody is in the picture.",
           "title": "Rivers that wander and fall",
           "caption": "A tall waterfall drops at the head of a narrow rock gorge, its creek running down over stones toward the camera. The fall was already in the game; this time we walked the gorge below it. We placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "d3046488fd629316.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A hammer blow on hot iron at the anvil throws white sparks and dark flakes of scale; the smith's own hand holds the hammer. We moved our test player by command and slowed the picture's clock for the shot.",
+          "title": "The forge at work",
+          "caption": "A hammer blow on hot iron at the anvil throws white sparks and dark flakes of scale; the smith's own hand holds the hammer. We moved our test player by command and slowed the picture's clock for the shot."
+        },
+        {
+          "file": "a7fdc98d01eea768.jpg",
+          "width": 1160,
+          "height": 680,
+          "alt": "Flakes of scale knocked off the iron lie on the bare earth round the anvil's stump after a spell of work. We placed the camera by command. Nobody is in the picture.",
+          "title": "The forge at work",
+          "caption": "Flakes of scale knocked off the iron lie on the bare earth round the anvil's stump after a spell of work. We placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "bd1a7efc61c4f4da.jpg",
+          "width": 980,
+          "height": 700,
+          "alt": "Hot iron dipped in the tub throws steam up off the water. We placed the camera by command and cropped the picture to the tub. Nobody is in the picture.",
+          "title": "The forge at work",
+          "caption": "Hot iron dipped in the tub throws steam up off the water. We placed the camera by command and cropped the picture to the tub. Nobody is in the picture."
+        },
+        {
+          "file": "ae0c3d85ee1116c1.jpg",
+          "width": 700,
+          "height": 640,
+          "alt": "A thin smoke rises off the coals between the hood's stone cheeks, beside the bellows; by day it is still faint. We placed the camera by command and cropped the picture to the hearth. Nobody is in the picture.",
+          "title": "The forge at work",
+          "caption": "A thin smoke rises off the coals between the hood's stone cheeks, beside the bellows; by day it is still faint. We placed the camera by command and cropped the picture to the hearth. Nobody is in the picture."
         }
       ]
     },
