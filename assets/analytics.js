@@ -133,7 +133,6 @@
       analytics_storage: 'granted', ad_storage: 'denied',
       ad_user_data: 'denied', ad_personalization: 'denied'
     })
-    tag('js', new Date())
     // Never pass the current URL, anchor, arbitrary campaign text or a referring path.
     const context = {
       page_location: canonical.href, page_referrer: referral(), page_title: document.title,
@@ -155,7 +154,10 @@
       const value = params.get(field === 'name' ? 'utm_campaign' : 'utm_' + field)
       if (allowed[field].includes(value)) context['campaign_' + field] = value
     }
-    tag('config', stream, context)
+    // A single Analytics destination is already attached in the Google tag.
+    // Set parameters before initialization so it never starts with the raw page URL.
+    tag('set', context)
+    tag('js', new Date())
     function send(name, properties = {}) {
       if (!active || Date.now() >= expires) return
       tag('event', name, {send_to: stream, page_kind: kind, game_slug: game, ...properties})
@@ -165,7 +167,7 @@
     script.id = 'studio-google-tag'
     script.async = true
     script.referrerPolicy = 'origin'
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + stream
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + stream
     document.head.append(script)
     watchLinks(send, game)
     watchContent(send)
