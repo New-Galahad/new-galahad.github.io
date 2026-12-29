@@ -5,6 +5,18 @@
     <link>https://newgalahad.com/devlog/</link>
     <description>Gameplay pictures and notes from development.</description>
     <item>
+      <title>Unsettled · You can look them in the face now</title>
+      <link>https://newgalahad.com/devlog/unsettled/#note-faces-close-up</link>
+      <guid>https://newgalahad.com/devlog/unsettled/#note-faces-close-up</guid>
+      <description>2026-12-29 · From above, the people in Unsettled could be fairly simple. Now you can float right up to them, and simple stopped working. So we’re remaking them one at a time, and the first three are in: Dev, Ines and Vesper. When Ines gets uneasy, a finger goes to their lips. When Ines is terrified, there’s no mistaking it.</description>
+    </item>
+    <item>
+      <title>Unsettled · How scared are they, exactly?</title>
+      <link>https://newgalahad.com/devlog/unsettled/#note-how-scared</link>
+      <guid>https://newgalahad.com/devlog/unsettled/#note-how-scared</guid>
+      <description>2026-12-29 · We used to show fear as a little drawing of a flame. From across a dark room it told you almost nothing. Now everyone has a plain bar over their head that you can read from the far end of the house.</description>
+    </item>
+    <item>
       <title>Unsettled · You’re not looking down at the ghost any more</title>
       <link>https://newgalahad.com/devlog/unsettled/#note-behind-your-own-eyes</link>
       <guid>https://newgalahad.com/devlog/unsettled/#note-behind-your-own-eyes</guid>

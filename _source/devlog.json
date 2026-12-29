@@ -7,6 +7,36 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/unsettled-ines.jpg",
+      "alt": "A person with grey streaked hair and square glasses cries out in a moonlit kitchen, one hand raised, the other gripping a clipboard.",
+      "caption": "Ines, who came with a clipboard and isn’t enjoying the visit. Captured in the current development version.",
+      "game": "unsettled",
+      "id": "faces-close-up",
+      "date": "2026-12-29",
+      "kind": "In development",
+      "title": "You can look them in the face now",
+      "body": [
+        "From above, the people in Unsettled could be fairly simple. Now you can float right up to them, and simple stopped working. So we’re remaking them one at a time, and the first three are in: Dev, Ines and Vesper. When Ines gets uneasy, a finger goes to their lips. When Ines is terrified, there’s no mistaking it.",
+        "Getting this close also shows you what’s wrong. It turned out that everyone had been sleeping with their eyes open. That was a little too good at being creepy, and it’s fixed.",
+        "The second family hasn’t been remade yet, and next to these three they look flat. They’re coming next."
+      ]
+    },
+    {
+      "image": "/assets/devlog/unsettled-fear.jpg",
+      "alt": "A dark kitchen seen from a doorway. A person stands with their back turned, and over their head are the name Dev, four dots, the word Shaken and a half filled fear bar.",
+      "caption": "Dev, shaken and looking the other way. This was captured on 28 December, just before Dev’s new model went in.",
+      "game": "unsettled",
+      "id": "how-scared",
+      "date": "2026-12-29",
+      "kind": "In development",
+      "title": "How scared are they, exactly?",
+      "body": [
+        "We used to show fear as a little drawing of a flame. From across a dark room it told you almost nothing. Now everyone has a plain bar over their head that you can read from the far end of the house.",
+        "The marked stretch in the middle is where a scare does the most. Stop short of it and they shrug it off. Go past it and they bolt before you’ve really worn them down. The dots beside their name are their nerve, and nobody leaves for good while there’s any left.",
+        "What we don’t know yet is whether a new player picks that up without being told."
+      ]
+    },
+    {
       "image": "/assets/devlog/unsettled-hands.jpg",
       "alt": "A moonlit kitchen seen through the eyes of a ghost, whose own pale blue hands hold a pair of long shears.",
       "caption": "Thimble, a tailor, waiting in the kitchen. Captured in the current development version.",
