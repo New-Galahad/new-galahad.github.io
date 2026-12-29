@@ -1,9 +1,13 @@
 {
-  "revision": "bcb1ad125c2628b0d125cd6720bafefbfb2d93a2",
+  "revision": "6878ad8d456a6a57f387bbfcd0fae08fb7c9a8d5",
   "days": [
     {
       "date": "2026-12-28",
       "notes": [
+        {
+          "title": "Stubble in the rows, rain on the corn",
+          "text": "Walk out into the fields after the harvest and the cut stubble now stands in its drill rows round your feet, short stiff straws among the stooks, greying through the winter until the plough turns it in. When rain comes the standing corn and its stubble darken and the heavy ears hang lower. The straws still end in a point rather than a flat cut, the stooks stay dry in the rain, and the edges between fields are not right yet. We tested on one test world, running its clock on to later seasons, setting the weather and moving our test player by command."
+        },
         {
           "title": "Swallow holes, dry valleys and fallen-in caves",
           "text": "Follow a small stream onto the limestone and it now drops into a swallow hole: a steep rock pit where the water goes underground, with a gully to climb back out. Elsewhere on the level limestone a cave's roof has fallen in, leaving a sheer-sided pit with a way down and often a short dark passage at the foot of its far wall. Below the swallow holes, dry valleys run on with no water in them, but they are hard to see under woodland, and so far only limestone has them: chalk ground is not in the world yet. Only some swallow holes open into a pit, the passages are short and end, and a new world is needed to see any of it. We played on two test worlds made from the same seed, moving our test player and setting the clock and weather by command."
@@ -345,6 +349,30 @@
           "alt": "The floor of a swallow hole where a small stream sinks into the limestone, between steep rock walls with ferns and reedmace, a gully running back up. We moved our test player and set the clock by command. Nobody is in the picture.",
           "title": "Streams that sink into the limestone",
           "caption": "The floor of a swallow hole where a small stream sinks into the limestone, between steep rock walls with ferns and reedmace, a gully running back up. We moved our test player and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "a5ce00c8464cd8d7.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Harvest time: ripe wheat still standing beside a cut field, its short stubble standing in rows among the stooks. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Fields through the year",
+          "caption": "Harvest time: ripe wheat still standing beside a cut field, its short stubble standing in rows among the stooks. We set the clock and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "bdccfef0b6fc055d.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same field in rain: the standing wheat and the cut stubble darken, and the heavy ears hang lower. We set the weather and the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Fields through the year",
+          "caption": "The same field in rain: the standing wheat and the cut stubble darken, and the heavy ears hang lower. We set the weather and the clock and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "77392e5e1bf0a988.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A field just after the harvest: the cut stubble stands in its drill rows, with stooks across the slope and a few weeds coming through. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Fields through the year",
+          "caption": "A field just after the harvest: the cut stubble stands in its drill rows, with stooks across the slope and a few weeds coming through. We set the clock and moved our test player by command. Nobody is in the picture."
         }
       ]
     },
