@@ -1,9 +1,13 @@
 {
-  "revision": "d768da603e2dd7f47de81ec4af3d620608d51ebb",
+  "revision": "58ebb059c53c4ac20cf321b1074cf7eea4841c5f",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "The thatcher: water reed, hazel spars and a roof laid in reed",
+          "text": "In winter the reed beds stand dead and tawny, and a sickle cuts them into water reed. At a small roof frame you split hazel spars from a bundle of rods with your knife, a spar a stroke, lay the reed course by course, pin each course down with the spars and beat the butts level with a leggett. Each town with thatched roofs now has a thatcher, who through the winter cuts real reed from the beds near the town into its stock. We tested on one test world by day, with a command laying out the roof frame, the reed heap and the rods. For now you thatch a small frame, not a whole house roof, reed cannot be bought at market, and a laid reed course still looks much like straw. The town's re-thatching from its own long straw was proved only in a test, and the thatcher's yard is not pictured yet."
+        },
         {
           "title": "Smoke in the forge room, sparks in the yard",
           "text": "Step into the smithy while its forge is kept in and look up: the smoke that spills from under the hood hangs as a grey haze under the floor beams. Out in the forge yard, every blow the town's smith lands on the anvil throws a spray of sparks and a quick flash. On cold mornings and evenings the townsfolk's breath now shows as faint pale wisps. We tested on one test world, setting the hour and the weather by command. The sparks are faint by day and fly off an empty anvil, and the town's smith works at the yard anvils rather than in the forge room. In this town's mild winter the breath is faint, and it was pictured only with the cold set by a test switch. Icicles along the eaves are built for a hard freeze with snow lying, but the test town's winter is too mild for that, so they were seen only under a test switch and are not something a player meets yet."
@@ -289,6 +293,38 @@
           "alt": "Inside the smithy, the smoke from its forge hangs as a soft grey haze under the floor beams. Nobody is in the picture.",
           "title": "The forge room and the town on a winter night",
           "caption": "Inside the smithy, the smoke from its forge hangs as a soft grey haze under the floor beams. Nobody is in the picture."
+        },
+        {
+          "file": "cae02541af28f8eb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A clump of water reed stands dead and tawny in a winter wood, ready for the sickle. Nobody is in the picture.",
+          "title": "The thatcher",
+          "caption": "A clump of water reed stands dead and tawny in a winter wood, ready for the sickle. Nobody is in the picture."
+        },
+        {
+          "file": "13766ab81d5f186d.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A bundle of hazel rods on the ground, split into thatching spars with the knife, a spar a stroke. Nobody is in the picture.",
+          "title": "The thatcher",
+          "caption": "A bundle of hazel rods on the ground, split into thatching spars with the knife, a spar a stroke. Nobody is in the picture."
+        },
+        {
+          "file": "0672b71bdc2b34d8.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The player's own hands drive a spar along a freshly laid course of reed on a small roof frame.",
+          "title": "The thatcher",
+          "caption": "The player's own hands drive a spar along a freshly laid course of reed on a small roof frame."
+        },
+        {
+          "file": "c843d6ec9ff2520c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Under the eaves the reed's butts are beaten level with a leggett, the stroke judged crisp. Nobody is in the picture.",
+          "title": "The thatcher",
+          "caption": "Under the eaves the reed's butts are beaten level with a leggett, the stroke judged crisp. Nobody is in the picture."
         }
       ]
     },
