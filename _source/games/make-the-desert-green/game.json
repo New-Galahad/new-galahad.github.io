@@ -1,6 +1,15 @@
 {
   "name": "Make the Desert Green",
   "order": 1,
+  "headline": "Make the Desert Green · Solo and co-op restoration game",
+  "play_modes": ["SinglePlayer", "CoOp"],
+  "trailer": {
+    "file": "trailer.mp4",
+    "poster": "mill.webp",
+    "uploaded": "2026-12-27T02:53:03-05:00",
+    "duration": "PT40S",
+    "summary": "Watch a dry river turn a mill wheel, a buried mosaic emerge from the dust and an orchard bloom in Make the Desert Green."
+  },
   "description": "Unblock rivers, plant wildflowers and bring a desert back to life in this first-person restoration game. Play solo or with a friend.",
   "cover_alt": "A stream flows between a red canyon and a blooming orchard.",
   "screenshots": [

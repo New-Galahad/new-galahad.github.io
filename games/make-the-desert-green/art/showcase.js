@@ -30,7 +30,12 @@
   const pairs = [...frame.querySelectorAll('[data-scene]')]
   pairs.forEach(pair => {
     const button = document.createElement('button')
-    const preview = pair.querySelector('img').cloneNode()
+    const source = pair.querySelector('img')
+    const preview = new Image()
+    preview.width = 224
+    preview.height = 126
+    preview.loading = 'lazy'
+    preview.src = source.dataset.thumb || source.src
     preview.alt = ''
     button.append(preview, pair.dataset.scene)
     button.setAttribute('aria-pressed', String(!pair.hidden))

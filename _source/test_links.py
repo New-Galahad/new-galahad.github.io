@@ -17,14 +17,21 @@ class References(HTMLParser):
         for key, value in attrs:
             if key == "id":
                 self.ids.append(value)
-            if key in ("href", "src", "srcset"):
+            if key == "srcset":
+                for item in value.split(","):
+                    ref, *descriptor = item.split()
+                    if descriptor and (len(descriptor) != 1 or not descriptor[0].endswith("w")
+                                       or int(descriptor[0][:-1]) <= 0):
+                        raise ValueError("Malformed image width " + item)
+                    self.links.append(ref)
+            if key in ("href", "src", "data-thumb", "poster"):
                 self.links.append(value)
 
 
 class SiteLinks(unittest.TestCase):
     def test_pages(self):
         root = Path(__file__).resolve().parents[1]
-        paths = [urlsplit(item.text).path for item in ET.parse(root / "sitemap.xml").iterfind(".//{*}loc")]
+        paths = [urlsplit(item.text).path for item in ET.parse(root / "sitemap.xml").iterfind("{*}url/{*}loc")]
         self.assertIn("/devlog/", paths)
         pages = {}
         for path in paths + ["/404.html", "/privacy/"]:

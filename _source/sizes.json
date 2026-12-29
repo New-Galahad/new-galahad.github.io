@@ -1,0 +1,417 @@
+{
+  "/assets/highlands.webp": {
+    "width": 2079,
+    "height": 756,
+    "digest": "c1f84de839e28fef5e1df162356fc2129b0a7fbaff8ddd8b41b7c96ccc819731",
+    "images": {
+      "1120": "/assets/sizes/c1f84de839e28f-1120.webp",
+      "1600": "/assets/sizes/c1f84de839e28f-1600.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/hero-mobile.webp": {
+    "width": 1438,
+    "height": 810,
+    "digest": "c28d05d7240a026a4df92d14ceb55974c5f0ca56516688aae155a85845c9a1dc",
+    "images": {
+      "820": "/assets/sizes/c28d05d7240a02-820.webp",
+      "960": "/assets/sizes/c28d05d7240a02-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/hero.webp": {
+    "width": 3000,
+    "height": 969,
+    "digest": "6b0f432755c241e97a548993c7774b758ed54092186c04636eb6d39b32fe4d6e",
+    "images": {
+      "1920": "/assets/sizes/6b0f432755c241-1920.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/title.png": {
+    "width": 1226,
+    "height": 720,
+    "digest": "557fa752d812823236c2b062684d428902fe32b35f0bac2b38fa5380fbc1684a",
+    "images": {
+      "680": "/assets/sizes/557fa752d81282-680.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/cover.jpg": {
+    "width": 1200,
+    "height": 630,
+    "digest": "18ba331b2d6f00d571de70832fcd2e85a99f91946626f49430dfb5faa6f71ade",
+    "images": {
+      "320": "/assets/sizes/18ba331b2d6f00-320.webp",
+      "760": "/assets/sizes/18ba331b2d6f00-760.webp"
+    }
+  },
+  "/assets/covers/broken-symmetry.webp": {
+    "width": 1731,
+    "height": 909,
+    "digest": "4d236316dcb16a8308004e19610581013703a84a9609086645825ef902924df2",
+    "images": {
+      "760": "/assets/sizes/4d236316dcb16a-760.webp",
+      "1280": "/assets/sizes/4d236316dcb16a-1280.webp"
+    }
+  },
+  "/assets/covers/fill-the-grand-canyon.webp": {
+    "width": 1731,
+    "height": 909,
+    "digest": "f2b46844e2e472b2c6920d8c3821ae797992068c183b657aa4a85bb11838fc03",
+    "images": {
+      "760": "/assets/sizes/f2b46844e2e472-760.webp",
+      "1280": "/assets/sizes/f2b46844e2e472-1280.webp"
+    }
+  },
+  "/assets/covers/unsettled.webp": {
+    "width": 1734,
+    "height": 907,
+    "digest": "8380f6db5f4b0562d2ce681e53bfe357ddb12e6073e4b1c05ed4ca48336bdf9c",
+    "images": {
+      "760": "/assets/sizes/8380f6db5f4b05-760.webp",
+      "1280": "/assets/sizes/8380f6db5f4b05-1280.webp"
+    }
+  },
+  "/assets/covers/moonrise-diner.png": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "0bbc1d565beee09f7e7db820e4852db7e62ec06a4a725a36688b508033605192",
+    "images": {
+      "760": "/assets/sizes/0bbc1d565beee0-760.webp",
+      "1280": "/assets/sizes/0bbc1d565beee0-1280.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/lantern.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "3b83ef667cd36bac13b3454330969c77afe795156fd451f5b0ae6cf17216accc",
+    "images": {
+      "224": "/assets/sizes/3b83ef667cd36b-224.webp",
+      "820": "/assets/sizes/3b83ef667cd36b-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/mill.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "bd1dffa7b1c33e6137aa82ffce4afd7ccf519edc66f41494a40653751bffc2aa",
+    "images": {
+      "224": "/assets/sizes/bd1dffa7b1c33e-224.webp",
+      "820": "/assets/sizes/bd1dffa7b1c33e-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/opal.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "8cf16d88b3640d27cc5b0a70938b8eca81236b4f9ee913f567cfa75a607fe0fc",
+    "images": {
+      "224": "/assets/sizes/8cf16d88b3640d-224.webp",
+      "820": "/assets/sizes/8cf16d88b3640d-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/visitor.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "3ed70c2b4bcad7cfeed349fd013eaeda737e8262f6f93ff17ec75c66899ed1c8",
+    "images": {
+      "224": "/assets/sizes/3ed70c2b4bcad7-224.webp",
+      "820": "/assets/sizes/3ed70c2b4bcad7-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/baths.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "3da416b49c29f9949e53eb57138cd17e7247ed5a305a0f15820405d84310b000",
+    "images": {
+      "224": "/assets/sizes/3da416b49c29f9-224.webp",
+      "820": "/assets/sizes/3da416b49c29f9-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/beacon.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "bf8c2ebc63cad53bf6b28e95b0b7ccc6e3eaa2098c38651fecc34c7205907325",
+    "images": {
+      "224": "/assets/sizes/bf8c2ebc63cad5-224.webp",
+      "820": "/assets/sizes/bf8c2ebc63cad5-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/mural.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "0f755f581231c16b113b10663b24d26b6d9a15cc7dcd1fd3355d77e3fa9f45bb",
+    "images": {
+      "224": "/assets/sizes/0f755f581231c1-224.webp",
+      "820": "/assets/sizes/0f755f581231c1-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/orchard.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "34c594ae800d7ac6d4f8a5f8876bd2dba98711db7fd19b07e648cbfb87a90f8b",
+    "images": {
+      "224": "/assets/sizes/34c594ae800d7a-224.webp",
+      "820": "/assets/sizes/34c594ae800d7a-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/pier.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "c0d43c9ea935ac0a03e4f53056ff46b8100dbb2251a53d0729b8efe565135da7",
+    "images": {
+      "224": "/assets/sizes/c0d43c9ea935ac-224.webp",
+      "820": "/assets/sizes/c0d43c9ea935ac-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/river.webp": {
+    "width": 1520,
+    "height": 855,
+    "digest": "5719ecf7efa15ddd80ecf20727146994287803bb9a4cbd3b7bde2883414bc069",
+    "images": {
+      "224": "/assets/sizes/5719ecf7efa15d-224.webp",
+      "820": "/assets/sizes/5719ecf7efa15d-820.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/mill-before.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "6f68643fc6f30a5e2231b0aa8c23dc665b28e47db38de240b88e4d9bd2502af1",
+    "images": {
+      "224": "/assets/sizes/6f68643fc6f30a-224.webp",
+      "960": "/assets/sizes/6f68643fc6f30a-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/mill-after.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "e14ac81ad858dd8ce2b27479159f17dca3243bd9e48ae6dc5f2411c5c0989539",
+    "images": {
+      "224": "/assets/sizes/e14ac81ad858dd-224.webp",
+      "960": "/assets/sizes/e14ac81ad858dd-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/lantern-before.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "e86b675507850c2a8e9cf0efc0b25b992d14bf170db713103da95bcfb73717e4",
+    "images": {
+      "224": "/assets/sizes/e86b675507850c-224.webp",
+      "960": "/assets/sizes/e86b675507850c-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/lantern-after.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "103f65ba15b14940be700c64d320d6f83e19708477810eddfe7797dfd32be70e",
+    "images": {
+      "224": "/assets/sizes/103f65ba15b149-224.webp",
+      "960": "/assets/sizes/103f65ba15b149-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/baths-before.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "cb477f99a70fac6f8e6daea1fa25bfc823fb7a8b3a171a82a887f7b8a01c9b4b",
+    "images": {
+      "224": "/assets/sizes/cb477f99a70fac-224.webp",
+      "960": "/assets/sizes/cb477f99a70fac-960.webp"
+    }
+  },
+  "/games/make-the-desert-green/art/baths-after.webp": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "1659d6d1e969c24e95b53d1bf2b54470b858f69bc0ae75fc6bb10a4685b9a5e4",
+    "images": {
+      "224": "/assets/sizes/1659d6d1e969c2-224.webp",
+      "960": "/assets/sizes/1659d6d1e969c2-960.webp"
+    }
+  },
+  "/assets/devlog/moonrise-flip.png": {
+    "width": 1920,
+    "height": 1080,
+    "digest": "b41974cf7376851f2599f1d9b61ab926a23052b440663ad73b6d5d2556287197",
+    "images": {
+      "780": "/assets/sizes/b41974cf737685-780.webp"
+    }
+  },
+  "/assets/devlog/unsettled-ines.jpg": {
+    "width": 1024,
+    "height": 576,
+    "digest": "9d44091c39b89b29bc001616d8f1d678fba0eff78514c206148699a68066309b",
+    "images": {
+      "780": "/assets/sizes/9d44091c39b89b-780.webp"
+    }
+  },
+  "/assets/devlog/unsettled-fear.jpg": {
+    "width": 1280,
+    "height": 720,
+    "digest": "221f4e22d8df21a0b14a0a134a07a14d8bb875525cd1989154049caffc436957",
+    "images": {
+      "780": "/assets/sizes/221f4e22d8df21-780.webp"
+    }
+  },
+  "/assets/devlog/unsettled-hands.jpg": {
+    "width": 1024,
+    "height": 576,
+    "digest": "03558515116fecc3d1bd6293ebc38a70519a6b00348e083c65b676f9030136b3",
+    "images": {
+      "780": "/assets/sizes/03558515116fec-780.webp"
+    }
+  },
+  "/assets/devlog/unsettled-startled.jpg": {
+    "width": 1024,
+    "height": 576,
+    "digest": "a8accefcdb2eccbd0f33caf1f020fab3bd5dfd478bc281fd02250f53880b6ace",
+    "images": {
+      "780": "/assets/sizes/a8accefcdb2ecc-780.webp"
+    }
+  },
+  "/assets/devlog/unsettled-parlour.jpg": {
+    "width": 1024,
+    "height": 576,
+    "digest": "8ed4b6b556fb0f779df3e5d530322b0f1977e900f34f2c0e02ef8bf40284172b",
+    "images": {
+      "780": "/assets/sizes/8ed4b6b556fb0f-780.webp"
+    }
+  },
+  "/assets/devlog/shore.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "d25d27e51343afe0fff9702ffa30217f473939cbe5043d5af54278c7bc19be02",
+    "images": {
+      "780": "/assets/sizes/d25d27e51343af-780.webp"
+    }
+  },
+  "/assets/devlog/falls.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "68677463e3de3a5737df9733fa27cd74891edad507c1b0d33bb1867c9df5d1f6",
+    "images": {
+      "780": "/assets/sizes/68677463e3de3a-780.webp"
+    }
+  },
+  "/assets/devlog/pond.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "16c153691f374bf8049901e22ae7be48b039db8865d0dc59734adc67b6e8bd4c",
+    "images": {
+      "780": "/assets/sizes/16c153691f374b-780.webp"
+    }
+  },
+  "/assets/broken-symmetry/765fe59b797a528a.jpg": {
+    "width": 1200,
+    "height": 820,
+    "digest": "0ca434f75c4aee19e0365b26a443ca02f9de3cb665ac19c005c2191ad5660fbf",
+    "images": {
+      "320": "/assets/sizes/0ca434f75c4aee-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/ed5ac18e4830884b.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "237a1933544b888fe2f9ae5601f2b0ee08d82e2c5723f351ae64d605760ebaae",
+    "images": {
+      "320": "/assets/sizes/237a1933544b88-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/ea51a8a7db11eb8b.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "5782e376b3fba9c7fc95ab2486a3f33c5b8af45ae55fd83c3571d3a0523f32df",
+    "images": {
+      "320": "/assets/sizes/5782e376b3fba9-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/cee4c315704bd4dd.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "43d868bb3b209771ea3258c4768fa12ed59cd4a44082abb79f66d8dc73987f7b",
+    "images": {
+      "320": "/assets/sizes/43d868bb3b2097-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/218f1d40b98176f4.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "a4e3a46eaf94fb4617a78494829137428899b00d6ed1d83173fe08773dffb279",
+    "images": {
+      "320": "/assets/sizes/a4e3a46eaf94fb-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/4be29c28c95f9298.jpg": {
+    "width": 1516,
+    "height": 663,
+    "digest": "5fbdc8c53c0fcc2bf99df819270e60382282b47a624f201dd03ceecd2e635f46",
+    "images": {
+      "320": "/assets/sizes/5fbdc8c53c0fcc-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/7f9436e7b054b741.jpg": {
+    "width": 1138,
+    "height": 640,
+    "digest": "95f12e554205a07e76aad7b7b00435c32ac0c919c11cffcb07329ed2ee34cb68",
+    "images": {
+      "320": "/assets/sizes/95f12e554205a0-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/b9e85aaa0b87e1a4.jpg": {
+    "width": 1100,
+    "height": 600,
+    "digest": "609a000f1a178a557f014d77409b51d9421664983b7039fbf9da594ddccd2b1c",
+    "images": {
+      "320": "/assets/sizes/609a000f1a178a-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/87395a3199f36c32.jpg": {
+    "width": 1382,
+    "height": 831,
+    "digest": "2f11c6894c9e9d28a732414f804ce4e72bf48ad3945c67ca08ae83a0940ecfc6",
+    "images": {
+      "320": "/assets/sizes/2f11c6894c9e9d-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/3e93623121ee4ea3.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "bcd5b3c83db8e525735dcc8f5f724238eb2780b24acd06a89da382279534818f",
+    "images": {
+      "320": "/assets/sizes/bcd5b3c83db8e5-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/4072babc8e18190f.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "679c78d845ef216e1895076b3a23c77c61e3fdfabc8f1b0dfe4f946053b706ea",
+    "images": {
+      "320": "/assets/sizes/679c78d845ef21-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/0ad97ac70b9c2e9c.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "18e6082112a403c636260faed315d347b2ed9663ed6196b6775c14064cacd3a6",
+    "images": {
+      "320": "/assets/sizes/18e6082112a403-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/dfd61116ede2290c.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "c9d3b9c88ae268850071327b176bc85ce4d786c4629403e97bf5a6ed321d2ad6",
+    "images": {
+      "320": "/assets/sizes/c9d3b9c88ae268-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/5446383fdc22a269.jpg": {
+    "width": 1600,
+    "height": 900,
+    "digest": "3bc62b706b7c04eb9dd98f449ba6f4465ad2468c922662ceb6754c0d3661aa4d",
+    "images": {
+      "320": "/assets/sizes/3bc62b706b7c04-320.webp"
+    }
+  },
+  "/assets/broken-symmetry/0ffd3ea071641877.jpg": {
+    "width": 1600,
+    "height": 449,
+    "digest": "4e0cd921715c7250749d82b80ae0feeefb3e6362e930ad336927dc525f5f14ab",
+    "images": {
+      "320": "/assets/sizes/4e0cd921715c72-320.webp"
+    }
+  }
+}

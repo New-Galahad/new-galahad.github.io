@@ -83,12 +83,27 @@ Use only `_source/platforms.json` for availability. It supplies the homepage, di
 - For a release use `{"state": "live", "url": "…"}` with the permanent HTTPS product link. Verify the product, intended market and ordinary customer access first. A wishlist, demo or invitation does not establish a live full game. The build checks URL format only.
 - Remove withdrawn stores promptly. Use planned again only for a confirmed return. Review the listing on the actual site after deployment.
 
+### Search previews, media and measurement
+
+Page metadata, breadcrumbs, structured data and the image sitemap come from the public catalog and reviewed stories. Keep game.json in sync with visible play modes and real trailer metadata. The trailer upload date is the original public site addition. Check links, dates, descriptions and media on every update. Keep unverified prices, ratings and release plans out of search markup.
+
+For [optional website measurement](./_source/measurement.md), keep the consent controls, the privacy page and the event definitions in sync. After editing scripts or styles, change their version in the page template or builder. Run the JavaScript tests below with Node 20 or later. They have no network dependencies.
+
+The standard Python build uses checked-in responsive sizes. New pictures work immediately with their originals. To prepare smaller variants for new or replaced artwork, use a separate temporary tools directory with Node 22 or later. Review the new images and sizes.json, remove any obsolete variants after checking references, then rebuild. Full-size originals remain the links for enlarged photos.
+
+~~~sh
+TOOLS=$(mktemp -d)
+npm install --prefix "$TOOLS" --no-audit --no-fund sharp@0.35.6
+NODE_PATH="$TOOLS/node_modules" node _source/optimize.cjs
+~~~
+
 ### Verify an edit
 
 ~~~sh
 python3 _source/build.py
 python3 _source/build.py --check
 python3 -B -m unittest discover -s _source
+node --test _source/test_analytics.cjs
 git diff --check
 ~~~
 
