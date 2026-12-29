@@ -1,9 +1,13 @@
 {
-  "revision": "58ebb059c53c4ac20cf321b1074cf7eea4841c5f",
+  "revision": "c6e3ea2f190ae6f590878a2d49bb4b3a6c231511",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Far villages come to life as you walk toward them",
+          "text": "Far from the town, villages now wait as a count of their people until someone comes near. Walk within two and a half kilometres of one and the game pauses to settle the land ahead: when you are back, the village stands there with its houses, fields, market and well, its people about their day, and a rough track to the nearest place. It stays: we saved, reopened the world and walked the village again. Ask a villager who they are and they name their neighbours. Villages are now also kept apart by kind, as real country is. We tested on two test islands, a small one and a larger one 40 km across, moving the player most of the way by command; the default island is unchanged and has no far villages yet. Laying a village out sends everyone off for a short wait, about half a minute on the small island and a couple of minutes on the big one. A far village's road takes a bridge where it must cross deep water, but no road in our tests needed one, so that is not seen yet."
+        },
         {
           "title": "The thatcher: water reed, hazel spars and a roof laid in reed",
           "text": "In winter the reed beds stand dead and tawny, and a sickle cuts them into water reed. At a small roof frame you split hazel spars from a bundle of rods with your knife, a spar a stroke, lay the reed course by course, pin each course down with the spars and beat the butts level with a leggett. Each town with thatched roofs now has a thatcher, who through the winter cuts real reed from the beds near the town into its stock. We tested on one test world by day, with a command laying out the roof frame, the reed heap and the rods. For now you thatch a small frame, not a whole house roof, reed cannot be bought at market, and a laid reed course still looks much like straw. The town's re-thatching from its own long straw was proved only in a test, and the thatcher's yard is not pictured yet."
@@ -325,6 +329,22 @@
           "alt": "Under the eaves the reed's butts are beaten level with a leggett, the stroke judged crisp. Nobody is in the picture.",
           "title": "The thatcher",
           "caption": "Under the eaves the reed's butts are beaten level with a leggett, the stroke judged crisp. Nobody is in the picture."
+        },
+        {
+          "file": "dee56b6da7cdb8db.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A far village just laid out as the player came near: timber-framed houses under tile and thatch over the stumps of the trees cleared for it, the sea beyond. The player was moved most of the way by command. Nobody is in the picture.",
+          "title": "A settled island",
+          "caption": "A far village just laid out as the player came near: timber-framed houses under tile and thatch over the stumps of the trees cleared for it, the sea beyond. The player was moved most of the way by command. Nobody is in the picture."
+        },
+        {
+          "file": "a6d7d30cacee7901.jpg",
+          "width": 1360,
+          "height": 765,
+          "alt": "The same village's street of thatched, timber-framed houses under a snowy mountain, the same day. Nobody is in the picture.",
+          "title": "A settled island",
+          "caption": "The same village's street of thatched, timber-framed houses under a snowy mountain, the same day. Nobody is in the picture."
         }
       ]
     },
