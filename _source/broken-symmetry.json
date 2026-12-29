@@ -1,9 +1,13 @@
 {
-  "revision": "c6e3ea2f190ae6f590878a2d49bb4b3a6c231511",
+  "revision": "859ff69c8ca09990c3d8f6a141d6c9edd3f57e99",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Salt marshes, moorland bogs and sea arches",
+          "text": "On sheltered sandy shores a salt marsh now grows behind the beach: a green turf of saltmarsh grass, sea rush and samphire cut by muddy creeks. At low tide you can walk off it down a creek and out onto the bare flats, and the highest spring tides cover it again. High on the hills, just under the treeline, heath gives way to moorland bog where the ground lies wet, with dark pools, rushes and cotton grass. Where a thin buttress of rock or a small island meets the sea, the waves have cut an arch through it, and at low water you can walk through. These need a new world. For now the heath reads as grass because its heather does not show, cotton grass heads look like white sticks rather than tufts, the marsh is only a thin fringe along the shore, and the bog is not soft underfoot. We walked across a marsh and a bog and through an arch on one test island, moving our test player, setting the clock and clearing the weather by command. Nobody has swum through the arch on the small island yet."
+        },
         {
           "title": "Far villages come to life as you walk toward them",
           "text": "Far from the town, villages now wait as a count of their people until someone comes near. Walk within two and a half kilometres of one and the game pauses to settle the land ahead: when you are back, the village stands there with its houses, fields, market and well, its people about their day, and a rough track to the nearest place. It stays: we saved, reopened the world and walked the village again. Ask a villager who they are and they name their neighbours. Villages are now also kept apart by kind, as real country is. We tested on two test islands, a small one and a larger one 40 km across, moving the player most of the way by command; the default island is unchanged and has no far villages yet. Laying a village out sends everyone off for a short wait, about half a minute on the small island and a couple of minutes on the big one. A far village's road takes a bridge where it must cross deep water, but no road in our tests needed one, so that is not seen yet."
@@ -345,6 +349,38 @@
           "alt": "The same village's street of thatched, timber-framed houses under a snowy mountain, the same day. Nobody is in the picture.",
           "title": "A settled island",
           "caption": "The same village's street of thatched, timber-framed houses under a snowy mountain, the same day. Nobody is in the picture."
+        },
+        {
+          "file": "fb3b620948b4f9a2.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A salt marsh at low tide: saltmarsh grass and dark clumps of sea rush, with a bare mud creek bed running out to the wide flats and the sea. We placed the camera and set the clock by command. Nobody is in the picture.",
+          "title": "Salt marshes",
+          "caption": "A salt marsh at low tide: saltmarsh grass and dark clumps of sea rush, with a bare mud creek bed running out to the wide flats and the sea. We placed the camera and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "7a97b5fa94a10d02.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "From a wooded bank above the shore, the green band of salt marsh between the trees and the rippled flats bared by the tide, with dark notches where its creeks run out. We placed the camera and set the clock by command. Nobody is in the picture.",
+          "title": "Salt marshes",
+          "caption": "From a wooded bank above the shore, the green band of salt marsh between the trees and the rippled flats bared by the tide, with dark notches where its creeks run out. We placed the camera and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "e898e5a5702489ca.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Standing inside a sea arch at low water, looking through the rock to the light and the wooded cliff beyond. We placed the camera and set the clock by command. Nobody is in the picture.",
+          "title": "Sea arches",
+          "caption": "Standing inside a sea arch at low water, looking through the rock to the light and the wooded cliff beyond. We placed the camera and set the clock by command. Nobody is in the picture."
+        },
+        {
+          "file": "39ffbaddf11e536c.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A sea cave opening at the foot of a low rock cliff over the wet shore at low tide, with woods and a mountain behind. We placed the camera and set the clock by command. Nobody is in the picture.",
+          "title": "Salt marshes, moorland bogs and sea arches",
+          "caption": "A sea cave opening at the foot of a low rock cliff over the wet shore at low tide, with woods and a mountain behind. We placed the camera and set the clock by command. Nobody is in the picture."
         }
       ]
     },
