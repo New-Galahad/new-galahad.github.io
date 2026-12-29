@@ -48,10 +48,10 @@ def status(stores, title=None):
             if row["state"] == state:
                 name = STORES[store][0]
                 if state == "live":
-                    name = f'<a href="{escape(row["url"])}">{name} ↗</a>'
+                    name = f'<a href="{escape(row["url"])}" data-store="{store}">{name} ↗</a>'
                 elif store == "steam" and title:
                     search = "https://store.steampowered.com/search/?term=" + quote_plus(title)
-                    name = (f'<a href="{search}" aria-label="Search Steam for {escape(title)}" '
+                    name = (f'<a href="{search}" data-search="steam" aria-label="Search Steam for {escape(title)}" '
                             f'title="Search Steam for {escape(title)}">Steam (search ↗)</a>')
                 elif store == "app-store":
                     name = "iOS"

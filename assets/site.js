@@ -29,8 +29,12 @@ if (gallery) {
     button.type = 'button'
     button.setAttribute('aria-label', 'Show ' + slide.querySelector('figcaption').textContent)
     button.setAttribute('aria-controls', gallery.id)
-    const image = slide.querySelector('img').cloneNode()
+    const source = slide.querySelector('img')
+    const image = new Image()
+    image.width = 224
+    image.height = 126
     image.loading = 'lazy'
+    image.src = source.dataset.thumb || source.src
     image.alt = ''
     button.append(image)
     button.addEventListener('click', () => show(i))
@@ -38,7 +42,7 @@ if (gallery) {
     return button
   }) : []
   let current = 0
-  function show(n) {
+  function show(n, userAction = true) {
     current = (n + slides.length) % slides.length
     slides.forEach((slide, i) => slide.hidden = i !== current)
     thumbs.forEach((button, i) => button.setAttribute('aria-pressed', String(i === current)))
@@ -46,8 +50,9 @@ if (gallery) {
     const caption = slides[current].querySelector('figcaption').textContent
     counters.forEach(el => el.textContent = (current+1) + ' / ' + slides.length)
     captions.forEach(el => el.textContent = caption)
-    viewer.src = img.src
+    if (dialog.open) viewer.src = img.src
     viewer.alt = img.alt
+    if (userAction) gallery.dispatchEvent(new CustomEvent('slideview', {detail: current + 1}))
   }
   buttons.forEach(el => el.addEventListener('click', () => show(current + Number(el.dataset.step))))
   for (const area of [gallery, dialog]) {
@@ -67,11 +72,14 @@ if (gallery) {
     })
   }
   const expand = gallery.querySelector('.expand')
-  expand.addEventListener('click', () => dialog.showModal())
+  expand.addEventListener('click', () => {
+    viewer.src = slides[current].querySelector('img').src
+    dialog.showModal()
+  })
   dialog.querySelector('.close').addEventListener('click', () => dialog.close())
   dialog.addEventListener('click', e => { if(e.target === dialog) dialog.close() })
   dialog.addEventListener('close', () => expand.focus({preventScroll:true}))
-  show(0)
+  show(0, false)
   gallery.classList.add('ready')
 }
 document.documentElement.classList.add('js')

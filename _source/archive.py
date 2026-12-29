@@ -81,7 +81,7 @@ def reader(day, stamp, newer, older):
         if len(day["notes"]) > 3:
             contents = "".join(f'<li><a href="#entry-{i}">{escape(n["title"])}</a></li>'
                                for i, n in enumerate(day["notes"], 1))
-            parts.append(f'<details><summary>Find a note</summary><ol>{contents}</ol></details>')
+            parts.append(f'<details data-topic="find-a-note"><summary>Find a note</summary><ol>{contents}</ol></details>')
         for i, item in enumerate(day["notes"], 1):
             parts.append(f'<article id="entry-{i}"><h3><a href="#entry-{i}">{escape(item["title"])}</a></h3>'
                          f'<p>{escape(item["text"])}</p></article>')

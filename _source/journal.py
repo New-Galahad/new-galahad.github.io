@@ -87,7 +87,7 @@ def card(entry, titles, first):
                    f'<img src="{entry["image"]}" alt="{prose(entry["alt"])}"{lazy}></a>'
                    f'<figcaption>{prose(entry["caption"])}</figcaption></figure>')
     paragraphs = "".join(f"<p>{prose(p)}</p>" for p in entry["body"])
-    return (f'<article id="{anchor}" class="note"><div class="note-copy">'
+    return (f'<article id="{anchor}" class="note" data-game="{game}"><div class="note-copy">'
             f'<div class="byline"><a href="{target(game)}">{prose(titles[game])}</a>'
             f'<span>{prose(entry["kind"])}</span></div>'
             f'<h3><a href="{permalink(entry)}">{prose(entry["title"])}</a></h3>'
@@ -95,8 +95,8 @@ def card(entry, titles, first):
             f'</div>{picture}</article>')
 
 
-def pages(root, games, page, studio, star, history=None):
-    titles, entries = load(root)
+def pages(root, games, page, studio, star, history=None, *, content=None):
+    titles, entries = content or load(root)
     listings = platforms.load(root, titles)
     if history is None:
         history = archive.read(root)
