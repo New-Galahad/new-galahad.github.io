@@ -1,9 +1,13 @@
 {
-  "revision": "1081095fc9cc0842e2526c6decbd55dd26535ef4",
+  "revision": "6f6cbcaa9962181886d2967932767cc9705c9d78",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Boats on the shore, and slates of their own rock",
+          "text": "Walk down to the beach below a seaside village and you find three small clinker-built boats drawn up above the tide line, oars laid across the thwarts, with nets of open mesh hung to dry on pole racks behind them. In the hills, slate roofs are now drawn slate by slate in the colour of the rock they were split from, and one household splits new slates in its yard each day. For now the boats and nets are only drawn: nobody builds or mends them yet. We tested on one test world, setting the clock and moving our test player by command."
+        },
         {
           "title": "A home's hearth corner, and the tools by the door",
           "text": "Step into a home in town and the hearth has what a household keeps there: the iron cook pot by the fire, gone from the floor and hung over the flames while a meal cooks, a poker with its point in the ash and its shaft resting over the kerb stones, and a water bucket with its ladle across the rim. Inside the street door of every home that keeps no workshop, the spade and hatchet stand heads down against the wall. For now these are drawn by rule; the households do not buy them yet. We tested on one test world, setting the clock, keeping the weather clear and moving our test player and camera by command."
@@ -57,6 +61,30 @@
           "alt": "Inside a home's street door, the spade and the hatchet stand heads down against the wall on the rush-strewn floor, the water bucket with its ladle at the corner. We set the clock and the weather and placed the camera by command. Nobody is in the picture.",
           "title": "A home's hearth corner, and the tools by the door",
           "caption": "Inside a home's street door, the spade and the hatchet stand heads down against the wall on the rush-strewn floor, the water bucket with its ladle at the corner. We set the clock and the weather and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "dbbde3ea4a3b387b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Two small clinker-built boats drawn up on the sand below a seaside village, oars laid across the thwarts, with nets of open mesh hung to dry on pole racks under the trees behind. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Boats and net racks on the shore",
+          "caption": "Two small clinker-built boats drawn up on the sand below a seaside village, oars laid across the thwarts, with nets of open mesh hung to dry on pole racks under the trees behind. We set the clock and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "109cedaa8ad48294.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Three boats in a row at the top of the beach, where the wood meets the sand, with the sea beyond on the right. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Boats and net racks on the shore",
+          "caption": "Three boats in a row at the top of the beach, where the wood meets the sand, with the sea beyond on the right. We set the clock and moved our test player by command. Nobody is in the picture."
+        },
+        {
+          "file": "8a302a8de3c15404.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A barn and a cottage in a hill village, roofed with stone slates of the local rock laid course by course. We set the clock and moved our test player by command. Nobody is in the picture.",
+          "title": "Slates of the right stone",
+          "caption": "A barn and a cottage in a hill village, roofed with stone slates of the local rock laid course by course. We set the clock and moved our test player by command. Nobody is in the picture."
         }
       ]
     },
