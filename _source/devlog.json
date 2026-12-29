@@ -3,9 +3,24 @@
     "make-the-desert-green": "Make the Desert Green",
     "fill-the-grand-canyon": "Fill the Grand Canyon",
     "unsettled": "Unsettled",
-    "broken-symmetry": "Broken Symmetry"
+    "broken-symmetry": "Broken Symmetry",
+    "moonrise-diner": "Moonrise Diner"
   },
   "entries": [
+    {
+      "image": "/assets/devlog/moonrise-flip.png",
+      "alt": "A pancake turns in midair on its way to the plate in front of Clover, a rabbit at the counter.",
+      "caption": "Clover’s first order in the Moonrise Diner prototype.",
+      "game": "moonrise-diner",
+      "id": "midnight-flip",
+      "date": "2026-12-29",
+      "kind": "In development",
+      "title": "One more turn before it lands",
+      "body": [
+        "The pancake is halfway across the counter. Do you let it land or tap again for a little flair?",
+        "We’re building Moonrise Diner for Roblox. A night shift lasts five orders, and you can earn new recipes as you play. We’re still working out how much help to give you on that first flip."
+      ]
+    },
     {
       "image": "/assets/devlog/unsettled-ines.jpg",
       "alt": "A person with grey streaked hair and square glasses cries out in a moonlit kitchen, one hand raised, the other gripping a clipboard.",

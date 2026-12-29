@@ -109,8 +109,12 @@ def pages(root, games, page, studio, star, history=None):
         subset = [e for e in entries if not game or e["game"] == game]
         tabs = []
         for key, label in [("", "All games"), *titles.items()]:
+            if key and "roblox" in listings[key] and key != game:
+                continue
             current = ' aria-current="page"' if game == key else ""
             tabs.append(f'<a href="{target(key)}"{current}>{prose(label)}</a>')
+        if any("roblox" in stores for stores in listings.values()):
+            tabs.append('<a href="/roblox/">Roblox games →</a>')
         links = '<a href="/devlog/feed.xml">Subscribe via RSS</a>'
         if any(g["base"] == "/games/" + game for g in games):
             links = f'<a href="/games/{game}/">About the game →</a>' + links

@@ -41,3 +41,13 @@ class Availability(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.load({})
         self.assertEqual(self.load({"game": {}}), {"game": {}})
+
+    def test_roblox_only_allows_a_public_listing_format(self):
+        url = "https://www.roblox.com/games/123"
+        row = self.load({"game": {"roblox": {"state": "live", "url": url}}})
+        self.assertIn(f'href="{url}"', platforms.status(row["game"]))
+        for bad in (url+"?privateServerLinkCode=x", url+"#share", url+"/test",
+                    url.replace("123", "0"), url.replace(".com", ".com.example.org"),
+                    url.replace("https:", "http:"), url.replace("/games/", "/share/")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.load({"game": {"roblox": {"state": "live", "url": bad}}})

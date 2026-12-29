@@ -57,7 +57,7 @@ def read_game(directory):
     return dict(**fields, base=base, art=art, source=directory, shots=shots, order=data['order'])
 
 
-def page(path, title, description, body, game=None):
+def page(path, title, description, body, game=None, *, cover=None):
     footer = '<a href="/support/">Player support</a><a href="/studio/privacy/">Website privacy</a>'
     share, alt = "/assets/studio.jpg", "A green knight looks towards a hilltop castle."
     if game:
@@ -69,8 +69,13 @@ def page(path, title, description, body, game=None):
                       f'<a href="{base}/privacy/">Game privacy</a>') + footer
         share, alt = game["art"] + "/cover.jpg", game["cover_alt"]
     extra = '<meta name="robots" content="noindex">' if path == "/404.html" else ""
-    media = ""
+    media, version = "", 2
+    if path == "/roblox/":
+        media = '<link rel="stylesheet" href="/assets/collections.css?v=1">\n'
+    if cover:
+        share, alt = cover["cover"], cover["cover_alt"]
     if game and path == game["base"] + "/" and (game["source"] / "showcase.html").is_file():
+        version = 3
         media = (f'<link rel="stylesheet" href="{game["art"]}/showcase.css?v=2">\n'
                  f'<script defer src="{game["art"]}/showcase.js?v=2"></script>\n')
     if path.startswith(archive.BASE):
@@ -79,7 +84,8 @@ def page(path, title, description, body, game=None):
         share, alt = "/assets/devlog/falls.jpg", "A waterfall across a rocky valley in Broken Symmetry."
     PAGES[path] = render("page.html", body=body, footer_links=footer, canonical=URL+path,
                          title=title, description=description, share=URL+share, share_alt=alt,
-                         extra=extra, media=media, version=3 if media else 2)
+                         extra=extra, media=media, version=version,
+                         roblox_current=' aria-current="page"' if path == "/roblox/" else "")
 
 
 def article(title, body, game=None):
@@ -130,6 +136,36 @@ def directory_links(games, destination):
     return '<ul class="directory">' + "\n".join(rows) + '</ul>'
 
 
+def roblox_collection(cards, listings, titles, entries):
+    selected = [slug for slug in cards if "roblox" in listings[slug]]
+    selected.sort(key=lambda slug: listings[slug]["roblox"]["state"] != "live")
+    features = []
+    for slug in selected:
+        card = cards[slug]
+        row = listings[slug]["roblox"]
+        live = row["state"] == "live"
+        features.append(render("roblox.html", **card,
+                               label="Available now" if live else "In development",
+                               href=escape(row["url"]) if live else journal.target(slug),
+                               action="Play on Roblox" if live else "Read the devlog",
+                               arrow=ICONS["out" if live else "right"],
+                               more=f'<a href="{journal.target(slug)}">Devlog</a>' if live else ""))
+    latest = next((e for e in entries if e["game"] in selected), None)
+    notes = ""
+    if latest:
+        notes = ('<section class="lab-news"><h2 class="heading-rule">Latest from the lab</h2>'
+                 + journal.card(latest, titles, True) + '</section>')
+    else:
+        features.append('<p>We have no Roblox games to show just yet. Explore our other games in the meantime.</p>')
+    body = ('<div class="wrap collection lab"><div class="collection-head">'
+            '<h1 class="heading-rule">Roblox games</h1>'
+            f'<a href="/games/">Other games {ICONS["right"]}</a></div>'
+            + "".join(features) + notes + '</div>')
+    page("/roblox/", f"Roblox games · {STUDIO}",
+         "Explore Roblox games from New Galahad Studios and follow the latest news from the lab.",
+         body, cover=cards[selected[0]] if selected else None)
+
+
 def build(check=False):
     PAGES.clear()
     games = [read_game(d) for d in (SRC/"games").iterdir() if d.is_dir()]
@@ -143,27 +179,31 @@ def build(check=False):
         game["status"] = platforms.status(listings[slug], titles[slug])
     previews = json.loads((SRC / "covers.json").read_text(encoding="utf-8"),
                           object_pairs_hook=platforms.unique)
-    cards = []
+    cards = {}
     for game in games:
         slug = game["source"].name
-        cards.append(render("card.html", **game, cover=game["art"] + "/cover.jpg",
-                            destination=game["base"] + "/", cta="View game",
-                            extra_link=f'<a href="/devlog/{slug}/">Devlog {ICONS["right"]}</a>'))
+        cards[slug] = dict(**game, cover=game["art"] + "/cover.jpg",
+                           destination=game["base"] + "/", cta="View game",
+                           extra_link=f'<a href="/devlog/{slug}/">Devlog {ICONS["right"]}</a>')
     if set(previews) != set(titles) - {g["source"].name for g in games}:
         raise ValueError("Every game needs exactly one full page or preview cover")
     for slug, info in previews.items():
-        cover = f"/assets/covers/{slug}.webp"
-        if not (ROOT / cover[1:]).is_file():
-            raise ValueError("Missing cover for " + slug)
-        cards.append(render("card.html", name=escape(titles[slug]), description=escape(info["description"]),
-                            cover=cover, cover_alt=escape(info["alt"]), destination=journal.target(slug),
-                            status=platforms.status(listings[slug], titles[slug]), cta="Read devlog", extra_link=""))
-    catalog = '<div class="catalog" id="platforms">' + "\n".join(cards) + '</div>'
+        covers = [f"/assets/covers/{slug}.{ext}" for ext in ("webp", "png")
+                  if (ROOT / "assets/covers" / f"{slug}.{ext}").is_file()]
+        if len(covers) != 1:
+            raise ValueError("Expected exactly one cover for " + slug)
+        cards[slug] = dict(name=escape(titles[slug]), description=escape(info["description"]),
+                           cover=covers[0], cover_alt=escape(info["alt"]), destination=journal.target(slug),
+                           status=platforms.status(listings[slug], titles[slug]), cta="Read devlog", extra_link="")
+    catalog = ('<div class="catalog" id="platforms">' +
+               "\n".join(render("card.html", **card) for slug, card in cards.items()
+                         if "roblox" not in listings[slug]) + '</div>')
     page("/", f"{STUDIO} · Independent game studio",
          "Explore our games, find player support and get in touch with New Galahad Studios.",
          render("home.html", catalog=catalog))
     page("/games/", f"Our games · {STUDIO}", "Explore all games by New Galahad Studios.",
          '<section class="wrap collection"><h1 class="heading-rule">Our games</h1>'+catalog+'</section>')
+    roblox_collection(cards, listings, titles, entries)
     page("/support/", f"Player support · {STUDIO}", "Find help for your game or email the studio.",
          article("Player support", render("support.html", help_links=directory_links(games, "support"))))
     page("/studio/privacy/", f"Website privacy · {STUDIO}",

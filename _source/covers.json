@@ -10,5 +10,9 @@
   "unsettled": {
     "description": "You’re the ghost. The humans have moved into your house. Plan your scares and send them packing.",
     "alt": "Unsettled title art of a ghost outside a moonlit haunted house."
+  },
+  "moonrise-diner": {
+    "description": "A fox would like breakfast at midnight. Flip a pancake, bounce it off the toaster and land it on a moving plate.",
+    "alt": "Moonrise Diner title art with a fox watching a buttered pancake fly across the counter."
   }
 }

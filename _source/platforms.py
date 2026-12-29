@@ -5,6 +5,7 @@ import re
 from urllib.parse import quote_plus
 
 STORES = {
+    "roblox": ("Roblox", r"https://www\.roblox\.com/games/[1-9][0-9]*/?"),
     "steam": ("Steam", r"https://store\.steampowered\.com/app/[1-9][0-9]*/(?:[A-Za-z0-9_-]+/?)?"),
     "google-play": ("Android · Google Play", r"https://play\.google\.com/store/apps/details\?id=[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+"),
     "app-store": ("iOS · App Store", r"https://apps\.apple\.com/(?:[a-z]{2}/)?app/(?:[a-zA-Z0-9-]+/)?id[1-9][0-9]*/?"),
