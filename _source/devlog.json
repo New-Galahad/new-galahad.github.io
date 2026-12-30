@@ -9,9 +9,9 @@
   },
   "entries": [
     {
-      "image": "",
-      "alt": "",
-      "caption": "",
+      "image": "/assets/devlog/roof-orchard.webp",
+      "alt": "Three orange trees stand behind a Citrus Ready sign beside a striped rooftop soda stand in the flooded city.",
+      "caption": "A level-three orchard earns you three pieces of wood per harvest. Promotional render of the prototype.",
       "game": "we-live-on-the-roof",
       "id": "oranges-on-the-roof",
       "date": "2026-12-30",

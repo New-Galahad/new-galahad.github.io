@@ -69,6 +69,15 @@
       "1280": "/assets/sizes/8380f6db5f4b05-1280.webp"
     }
   },
+  "/assets/covers/we-live-on-the-roof.webp": {
+    "width": 1672,
+    "height": 941,
+    "digest": "3f37f14612177f60f252ffab0d7be3e3b91eea425bee7dd3017365ea10d4a8d3",
+    "images": {
+      "760": "/assets/sizes/3f37f14612177f-760.webp",
+      "1280": "/assets/sizes/3f37f14612177f-1280.webp"
+    }
+  },
   "/assets/covers/moonrise-diner.png": {
     "width": 1920,
     "height": 1080,
@@ -220,6 +229,22 @@
     "images": {
       "224": "/assets/sizes/1659d6d1e969c2-224.webp",
       "960": "/assets/sizes/1659d6d1e969c2-960.webp"
+    }
+  },
+  "/assets/devlog/roof-orchard.webp": {
+    "width": 1600,
+    "height": 900,
+    "digest": "ef9fe8dad7b3ea597162819591ef98908800a1e299d1a03a0ac3b3d15fddc9c3",
+    "images": {
+      "780": "/assets/sizes/ef9fe8dad7b3ea-780.webp"
+    }
+  },
+  "/assets/devlog/roof-first-tide.webp": {
+    "width": 1672,
+    "height": 941,
+    "digest": "3f37f14612177f60f252ffab0d7be3e3b91eea425bee7dd3017365ea10d4a8d3",
+    "images": {
+      "780": "/assets/sizes/3f37f14612177f-780.webp"
     }
   },
   "/assets/devlog/moonrise-flip.png": {
