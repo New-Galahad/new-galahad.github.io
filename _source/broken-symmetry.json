@@ -1,9 +1,13 @@
 {
-  "revision": "1a591f32d80278f186b1eecc3f8633bba8621f15",
+  "revision": "97fedd1b6606f37b59ea1ffdcac118f6ad4de622",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Fire in the bread oven, a lantern at the alewife's door",
+          "text": "Step into the bakery before dawn and the bread oven is burning: a wood fire in its mouth lights the bakehouse while the oven is fired. Once the loaves are in, the hot stone glows dull red in the mouth while the day's baking goes on. After dark the alewife's door, under its bush of green leaves, has a horn lantern lit beside it while the houses round her are up, and two of the cooper's casks stand by her wall, one of ale with its tap. For now the casks stand there by rule rather than from her own stock, and the baking glow reads as a flat red patch. We tested one bakery and one alewife's door on one test world, setting the hour and placing the camera by command; an inn's door was not looked at, and steam off a fresh batch of loaves is still to come."
+        },
         {
           "title": "Meal dust in the mill, and a stain round the tan pit",
           "text": "Step into the mill while the miller grinds and pale meal dust drifts off the spout as the sacks fill, a faint haze hangs low over the floor, and flour dusts the floor round the stones and the doorway. When the stones stop at sunset the dust settles. Out by the tan pit, the bark liquor now stains the dug bowl and the lip round it near black, darker while hides lie soaking. Both are subtle for now: the dust and the flour are faint, and the stain shows plainest on bare earth and only faintly under grass. We tested one mill and one pit on one test world, setting the hour by command. Cloth drying on tenter frames waits until the town has a fuller and a dyer, and a town tanner and a windmill are still to come."
@@ -401,6 +405,30 @@
           "alt": "A tan pit while hides soak in it: the bark liquor has stained its dug bowl and the lip round it near black, fainter where grass and ferns grow over it. We set the clock and placed the camera by command. Nobody is in the picture.",
           "title": "Meal dust in the mill, and a stain round the tan pit",
           "caption": "A tan pit while hides soak in it: the bark liquor has stained its dug bowl and the lip round it near black, fainter where grass and ferns grow over it. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "2ddbc58ccd3e5bfc.jpg",
+          "width": 1600,
+          "height": 1080,
+          "alt": "The bread oven's mouth before dawn while the oven is fired: a wood fire burns on the oven floor and lights the stone face and the bakehouse wall. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "The bakehouse at dawn and the alehouse at night",
+          "caption": "The bread oven's mouth before dawn while the oven is fired: a wood fire burns on the oven floor and lights the stone face and the bakehouse wall. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "4ddadf84b0bb65ce.jpg",
+          "width": 1120,
+          "height": 1080,
+          "alt": "An alewife's door by day, her bush of green leaves hung from its bracket beside the door and two of the cooper's casks standing by the wall. We placed the camera by command. Nobody is in the picture.",
+          "title": "The bakehouse at dawn and the alehouse at night",
+          "caption": "An alewife's door by day, her bush of green leaves hung from its bracket beside the door and two of the cooper's casks standing by the wall. We placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "c471bafdf4e8da66.jpg",
+          "width": 880,
+          "height": 1080,
+          "alt": "The same door after dark: a horn lantern lit on its bracket by the door lights the bush and the casks below. We set the clock and placed the camera by command, and cropped the picture to the lantern's side. Nobody is in the picture.",
+          "title": "The bakehouse at dawn and the alehouse at night",
+          "caption": "The same door after dark: a horn lantern lit on its bracket by the door lights the bush and the casks below. We set the clock and placed the camera by command, and cropped the picture to the lantern's side. Nobody is in the picture."
         }
       ]
     },
