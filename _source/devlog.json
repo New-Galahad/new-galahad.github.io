@@ -9,6 +9,20 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/roof-postcards.webp",
+      "alt": "Four postcards clipped above a turquoise sofa under a crescent of lights, with orange trees and a rooftop soda counter behind them.",
+      "caption": "All four postcards above the sofa, with the optional Starlight Terrace arch. Promotional render of the prototype.",
+      "game": "we-live-on-the-roof",
+      "id": "postcards-from-the-roof",
+      "date": "2026-12-30",
+      "kind": "In development",
+      "title": "Postcards from the roof",
+      "body": [
+        "Someone saved a jellyfish tank. Someone else built a soda counter. Between tides, open your roof to the crew or visit another player on your server. Follow the gold arrow to their postbox and sign a card to take home.",
+        "Your first signature of the day earns you one wood. The first guest to sign on your roof earns you another. Collect Sunset, Citrus, Lighthouse and Cherry Soda to fill the line above your sofa. Playing solo? The Marlin Club changes its card each day. Visits and all four cards are free."
+      ]
+    },
+    {
       "image": "/assets/devlog/roof-fleet.webp",
       "alt": "Two yellow ducks in sailor hats, two orange fish and two crescent moons ride six lantern boats across the flooded bay.",
       "caption": "The lantern parade uses the last six boats you launched. Promotional render of the prototype.",
