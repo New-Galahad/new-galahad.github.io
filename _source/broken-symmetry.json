@@ -1,9 +1,13 @@
 {
-  "revision": "97fedd1b6606f37b59ea1ffdcac118f6ad4de622",
+  "revision": "b6f53a1b02914ce1b0c273e5ff0fa1bacae98bfa",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "The salter: salt from the sea",
+          "text": "On the shingle above the tide you can now tread a shallow pan of clay earth into the beach, wade out to fill a bucket with sea water and pour it in. After a couple of clear days the sun and the wind leave a white crust that you rake up as salt. Sea water can also be boiled down in a cook pot hung over a fire and the crystals skimmed into a basket to drain, and venison packed with salt in a tight cask comes out a day later as salted venison. A coast town now has a salter who makes salt from its own sea water. We played each step once on one stretch of shore on one test world, with the clay earth, the tools, the venison and the passing days given by command. The boiling pot was not pictured, the town's own pans are not drawn yet, its salt has not been seen on a market stall, and a new world is needed to see any of it."
+        },
         {
           "title": "Fire in the bread oven, a lantern at the alewife's door",
           "text": "Step into the bakery before dawn and the bread oven is burning: a wood fire in its mouth lights the bakehouse while the oven is fired. Once the loaves are in, the hot stone glows dull red in the mouth while the day's baking goes on. After dark the alewife's door, under its bush of green leaves, has a horn lantern lit beside it while the houses round her are up, and two of the cooper's casks stand by her wall, one of ale with its tap. For now the casks stand there by rule rather than from her own stock, and the baking glow reads as a flat red patch. We tested one bakery and one alewife's door on one test world, setting the hour and placing the camera by command; an inn's door was not looked at, and steam off a fresh batch of loaves is still to come."
@@ -429,6 +433,30 @@
           "alt": "The same door after dark: a horn lantern lit on its bracket by the door lights the bush and the casks below. We set the clock and placed the camera by command, and cropped the picture to the lantern's side. Nobody is in the picture.",
           "title": "The bakehouse at dawn and the alehouse at night",
           "caption": "The same door after dark: a horn lantern lit on its bracket by the door lights the bush and the casks below. We set the clock and placed the camera by command, and cropped the picture to the lantern's side. Nobody is in the picture."
+        },
+        {
+          "file": "2ee95df3177914b9.jpg",
+          "width": 1420,
+          "height": 525,
+          "alt": "A salt pan laid on the shingle above the tide, its clay floor trodden flat and its banks raised round it, a laid fire and a cask behind. We gave the clay earth by command. Nobody is in the picture.",
+          "title": "The salter",
+          "caption": "A salt pan laid on the shingle above the tide, its clay floor trodden flat and its banks raised round it, a laid fire and a cask behind. We gave the clay earth by command. Nobody is in the picture."
+        },
+        {
+          "file": "6dfe2969f983b086.jpg",
+          "width": 1600,
+          "height": 958,
+          "alt": "A pan after two clear days, half raked: white flakes of salt left along its edges, the heap of dug earth beside it and the rake on the stones. We gave the earth and the rake and passed the days by command. Nobody is in the picture.",
+          "title": "The salter",
+          "caption": "A pan after two clear days, half raked: white flakes of salt left along its edges, the heap of dug earth beside it and the rake on the stones. We gave the earth and the rake and passed the days by command. Nobody is in the picture."
+        },
+        {
+          "file": "2214c38222efacbd.jpg",
+          "width": 900,
+          "height": 486,
+          "alt": "An iron pot of sea water hung from a tripod on the shore, the salt pan behind it. We gave the pot and the firewood by command; the boiling is not shown. Nobody is in the picture.",
+          "title": "The salter",
+          "caption": "An iron pot of sea water hung from a tripod on the shore, the salt pan behind it. We gave the pot and the firewood by command; the boiling is not shown. Nobody is in the picture."
         }
       ]
     },
