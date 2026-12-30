@@ -9,6 +9,22 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/roof-fleet.webp",
+      "alt": "Two yellow ducks in sailor hats, two orange fish and two crescent moons ride six lantern boats across the flooded bay.",
+      "caption": "The lantern parade uses the last six boats you launched. Promotional render of the prototype.",
+      "game": "we-live-on-the-roof",
+      "id": "after-the-last-star",
+      "date": "2026-12-30",
+      "kind": "In development",
+      "title": "After the last star",
+      "body": [
+        "All 28 towers have called back. What do you do when the radio rings again?",
+        "In the latest prototype, Friday’s blackout sends you to opposite ends of the hotel. A friend can get the other fuse. On Tuesday there’s a duckling tangled up behind the desk. There are seven different calls, one for each day of the week.",
+        "The 28th star earns you enough sparks to launch a little boat. After that, your first rescue of the day earns two sparks and every extra rescue earns one. You can try to beat your own time on each route, too.",
+        "Your last six boats put on a show. Two ducks, two fish and two moon sails give you rainbow fireworks. Six ducks in matching hats? Gold."
+      ]
+    },
+    {
       "image": "/assets/devlog/roof-orchard.webp",
       "alt": "Three orange trees stand behind a Citrus Ready sign beside a striped rooftop soda stand in the flooded city.",
       "caption": "A level-three orchard earns you three pieces of wood per harvest. Promotional render of the prototype.",
