@@ -1,5 +1,5 @@
 {
-  "revision": "375827eda304f2620d8c92fa845ec83169c26b26",
+  "revision": "167c4efe7ab3e80e752c4a85522c15e47d8b61d4",
   "days": [
     {
       "date": "2026-12-30",
@@ -51,6 +51,10 @@
         {
           "title": "The estuary up close: tidal mud that follows the tide",
           "text": "Walk down to a river mouth at low water and its banks are now grey-brown tidal mud instead of a flat purple sheet, with a wet shine in the band the tide has just left and fine ripple marks near your feet. As the tide comes in, sea water spreads over the mud and the low salt marsh, and the banks come out again on the ebb; for a while after high water the low marsh keeps shallow pans of water. Ground soft enough to slow you is drawn a little darker, with water glinting in small hollows, before you sink into it. We tried it on one test world, moving our test player by command and setting the clock and weather. The mud, its shine, the ripple marks and the pans are drawn by rule, not from where the water truly ran: any low wet ground near the sea draws as tidal mud, the pans can read pale at a low view, and there are no fish in the estuary yet."
+        },
+        {
+          "title": "The ropewalk: yarn spun walking backwards, twine for nets, line for rods",
+          "text": "At the head of the roper's walk there is now a spinning wheel. Hook hemp onto the whirl on the head post, hold the work key and walk backwards down the walk with both hands on the hemp at your waist, and the yarn grows from the whirl to your hands. Walk steadily and it comes out even; jog and it draws thin, stand still and it lumps. At the far end it comes off as a rope yarn, net twine or fishing line. Three rope yarns lay into rope at the crank, six hanks of twine knot a net, and a hank of line ties a new leader on a worn float rod so it fishes again. A yarn left half spun breaks off after a while, and the town's roper now spins down its own walk before turning the crank. We tried it on two test worlds, giving the hemp, the twine and a worn rod by command and setting the clock and weather. The hemp is still bought, not grown and dressed, the hook and weight of a new leader come from no trade yet, and the roper's spinning was seen only in still pictures."
         }
       ],
       "pictures": [
@@ -341,6 +345,22 @@
           "alt": "Seen from above at dawn near high water: the tide spread over the estuary's mud as a glassy sheet, below a wooded hill. Nobody is in the picture.",
           "title": "The estuary and salt marsh up close",
           "caption": "Seen from above at dawn near high water: the tide spread over the estuary's mud as a glassy sheet, below a wooded hill. Nobody is in the picture."
+        },
+        {
+          "file": "ea3d81ff889c5786.jpg",
+          "width": 770,
+          "height": 960,
+          "alt": "The spinning wheel at the head of the roper's walk, beside the whirl on its post, with a rope yarn being spun out from the whirl down the walk in light rain. The spinner is cropped out, and nobody is in the picture.",
+          "title": "The ropewalk and cordage",
+          "caption": "The spinning wheel at the head of the roper's walk, beside the whirl on its post, with a rope yarn being spun out from the whirl down the walk in light rain. The spinner is cropped out, and nobody is in the picture."
+        },
+        {
+          "file": "aa737c87ecb5b393.jpg",
+          "width": 1580,
+          "height": 1080,
+          "alt": "Rope being laid on the roper's walk: the wooden top rides on the strands near a trestle that holds them up. The roper is cropped out, nobody is in the picture, and the white dot is the game's crosshair.",
+          "title": "The ropewalk and cordage",
+          "caption": "Rope being laid on the roper's walk: the wooden top rides on the strands near a trestle that holds them up. The roper is cropped out, nobody is in the picture, and the white dot is the game's crosshair."
         }
       ]
     },
