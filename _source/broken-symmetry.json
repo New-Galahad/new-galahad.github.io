@@ -1,5 +1,5 @@
 {
-  "revision": "01a0adb77b0a2950443d16830c0fde9c117c720a",
+  "revision": "7bbac8a78667003893919138478dd07d5fbd84a1",
   "days": [
     {
       "date": "2026-12-30",
@@ -31,6 +31,10 @@
         {
           "title": "Boats, nets and walls that hold the hill",
           "text": "You can now knot a fishing net by hand: peg a head rope out between two stakes and knot the meshes row by row until the net hangs whole, and spread a torn net flat to knot its holes shut one by one. You can also build a small clinker boat on its stocks, setting up the oak keel and stems and hanging the strakes in pairs from the keel up, each lap laid with moss and pitch and clenched with the smith's nails. In a town by the sea one household now knots nets in its yard beside a drying pole, and another builds a boat on its stocks over the working day. Where a house is cut deep into a slope, a dry-stone wall now holds the bank, and behind most houses the yard meets its coping level. We played each of these once on test worlds, with the cord, wood, oak, moss, pitch, nails and the torn net given by command. The walls only half read: at the deepest cut a groove of dug earth still runs behind the wall, and some walls have a low ramp of earth at their foot. The boats cannot be launched or rowed yet, and the town's boat is drawn afresh each day without taking timber from the town's stock. A new world is needed to see the walls."
+        },
+        {
+          "title": "Fishing at the mill pond with a float rod",
+          "text": "The ponds on the streams now hold real fish, brown trout and longfin eels, counted one by one: a fish you land is gone from the water, one you lose swims back. With a float rod and a scrap of offal you cast where you look and watch the float. If it lies over on its side the hook is on the mud, so you slide the float nearer the hook and cast again until it stands up. A few small dips, then the float dips hard with a ring spreading round it: strike then and not before, hold to take line in and ease off when the fish runs, and a tired trout or eel is scooped up and shown in your hand. We played it on test worlds, with the rod lent and the weather and clock set by command. Only the float rod is here so far: no fly, nets, eel basket or cooking yet, the float is small at the rod's full reach, and in a shared game the fight is not yet checked by the host."
         }
       ],
       "pictures": [
@@ -201,6 +205,30 @@
           "alt": "A broken dark line of cast weed along the upper beach, where the spring tides reach, below the trees. For now the line is flat colour. Nobody is in the picture.",
           "title": "The waterside up close",
           "caption": "A broken dark line of cast weed along the upper beach, where the spring tides reach, below the trees. For now the line is flat colour. Nobody is in the picture."
+        },
+        {
+          "file": "edffefbb921911a6.jpg",
+          "width": 1160,
+          "height": 652,
+          "alt": "The take on a still pond: the float dips at the end of the line and a ring spreads round it. At the rod's full reach the float is small. We lent the rod and set clear weather by command. Nobody is in the picture.",
+          "title": "Fishing with a float rod",
+          "caption": "The take on a still pond: the float dips at the end of the line and a ring spreads round it. At the rod's full reach the float is small. We lent the rod and set clear weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "1e2752cba8d76faf.jpg",
+          "width": 1600,
+          "height": 891,
+          "alt": "A brown trout of 360 g landed with a float rod and held up in the hand at the water's edge; the fish is drawn in code. We lent the rod and set clear weather by command. Nobody is in the picture.",
+          "title": "Fishing with a float rod",
+          "caption": "A brown trout of 360 g landed with a float rod and held up in the hand at the water's edge; the fish is drawn in code. We lent the rod and set clear weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "4f6ed6cfb6c064c9.jpg",
+          "width": 1600,
+          "height": 891,
+          "alt": "A longfin eel of 170 g landed from the same pond and held up in the hand. We lent the rod, set the clock and clear weather by command. Nobody is in the picture.",
+          "title": "Fishing with a float rod",
+          "caption": "A longfin eel of 170 g landed from the same pond and held up in the hand. We lent the rod, set the clock and clear weather by command. Nobody is in the picture."
         }
       ]
     },
