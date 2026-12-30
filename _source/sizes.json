@@ -454,5 +454,13 @@
     "images": {
       "780": "/assets/sizes/2dd069d2c50930-780.webp"
     }
+  },
+  "/assets/devlog/roof-hammer.webp": {
+    "width": 1600,
+    "height": 900,
+    "digest": "9b47f8418bea012e2f4725e5973d0f78b121dd297ca7939cf0378d8451a1ec28",
+    "images": {
+      "780": "/assets/sizes/9b47f8418bea01-780.webp"
+    }
   }
 }

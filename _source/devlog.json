@@ -9,6 +9,21 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/roof-hammer.webp",
+      "alt": "A black and gold sledgehammer by the concierge desk, a glowing hotel lamp and the cracked pink spa wall across the tiled floor.",
+      "caption": "Two jobs on the same hotel floor. Promotional render of the prototype.",
+      "game": "we-live-on-the-roof",
+      "id": "the-lamp-and-the-hammer",
+      "date": "2026-12-30",
+      "kind": "In development",
+      "title": "The lamp and the hammer",
+      "body": [
+        "When the moon goes up, the crew can split up. The player who started the winch gets a marker for the hotel lamp. A friend gets a different one, over the sledgehammer by the concierge desk.",
+        "Can you break through the spa wall before the lamp gets home? Swing when the pointer hits green to smash it in one go. If the lamp wins the race, every hit still counts. Once the lamp is home and the wall is down, you can rig the hot tub.",
+        "On your own, send the lamp up and head straight for the hammer. You can get a swing in while the crane is still moving."
+      ]
+    },
+    {
       "image": "/assets/devlog/roof-postcards.webp",
       "alt": "Four postcards clipped above a turquoise sofa under a crescent of lights, with orange trees and a rooftop soda counter behind them.",
       "caption": "All four postcards above the sofa, with the optional Starlight Terrace arch. Promotional render of the prototype.",
