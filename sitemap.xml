@@ -1305,6 +1305,9 @@
   <url>
     <loc>https://newgalahad.com/devlog/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-hammer.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/roof-postcards.webp</image:loc>
     </image:image>
     <image:image>
@@ -1449,6 +1452,9 @@
   <url>
     <loc>https://newgalahad.com/devlog/we-live-on-the-roof/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-hammer.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/roof-postcards.webp</image:loc>
     </image:image>
     <image:image>
@@ -1509,7 +1515,7 @@
       <image:loc>https://newgalahad.com/assets/covers/moonrise-diner.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://newgalahad.com/assets/devlog/roof-postcards.webp</image:loc>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-hammer.webp</image:loc>
     </image:image>
   </url>
   <url>
