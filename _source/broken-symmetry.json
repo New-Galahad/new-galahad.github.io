@@ -1,6 +1,49 @@
 {
-  "revision": "9faeb31ac1d180f9aa830e37165b6abb9694c07b",
+  "revision": "a30d2dc6b513acc6b7bba4bb9d9bbaaa1fd6b3f9",
   "days": [
+    {
+      "date": "2026-12-30",
+      "notes": [
+        {
+          "title": "Boats, nets and walls that hold the hill",
+          "text": "You can now knot a fishing net by hand: peg a head rope out between two stakes and knot the meshes row by row until the net hangs whole, and spread a torn net flat to knot its holes shut one by one. You can also build a small clinker boat on its stocks, setting up the oak keel and stems and hanging the strakes in pairs from the keel up, each lap laid with moss and pitch and clenched with the smith's nails. In a town by the sea one household now knots nets in its yard beside a drying pole, and another builds a boat on its stocks over the working day. Where a house is cut deep into a slope, a dry-stone wall now holds the bank, and behind most houses the yard meets its coping level. We played each of these once on test worlds, with the cord, wood, oak, moss, pitch, nails and the torn net given by command. The walls only half read: at the deepest cut a groove of dug earth still runs behind the wall, and some walls have a low ramp of earth at their foot. The boats cannot be launched or rowed yet, and the town's boat is drawn afresh each day without taking timber from the town's stock. A new world is needed to see the walls."
+        }
+      ],
+      "pictures": [
+        {
+          "file": "a7b2ba441c12fe2c.jpg",
+          "width": 850,
+          "height": 189,
+          "alt": "A small clinker boat built by hand, standing on its two oak stocks on open ground, the rivet heads showing along the laps of its strakes. We gave the oak, moss, pitch and nails by command, and the picture is cropped tight to the hull. Nobody is in the picture.",
+          "title": "Build a boat by hand",
+          "caption": "A small clinker boat built by hand, standing on its two oak stocks on open ground, the rivet heads showing along the laps of its strakes. We gave the oak, moss, pitch and nails by command, and the picture is cropped tight to the hull. Nobody is in the picture."
+        },
+        {
+          "file": "d07e7f32240a8e18.jpg",
+          "width": 1320,
+          "height": 625,
+          "alt": "A hemp net knotted row by row, hanging nearly finished on its frame of two stakes. We gave the cord and wood by command, and the picture is cropped to the net. Nobody is in the picture.",
+          "title": "A net maker knots the nets",
+          "caption": "A hemp net knotted row by row, hanging nearly finished on its frame of two stakes. We gave the cord and wood by command, and the picture is cropped to the net. Nobody is in the picture."
+        },
+        {
+          "file": "3b211969b9222194.jpg",
+          "width": 960,
+          "height": 690,
+          "alt": "A torn net spread flat on bare ground, holes open in its meshes, ready to be mended knot by knot. Nothing tears a net in play yet, so the torn net was given by command. Nobody is in the picture.",
+          "title": "A net maker knots the nets",
+          "caption": "A torn net spread flat on bare ground, holes open in its meshes, ready to be mended knot by knot. Nothing tears a net in play yet, so the torn net was given by command. Nobody is in the picture."
+        },
+        {
+          "file": "8bb7f810d6c1f73a.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Behind a house cut into a slope, a dry-stone wall holds the yard back, its coping level with the ground above it. Behind the deepest cut on the same test world a groove of dug earth still runs behind the wall. Nobody is in the picture.",
+          "title": "Hill houses' fronts clear of the bank",
+          "caption": "Behind a house cut into a slope, a dry-stone wall holds the yard back, its coping level with the ground above it. Behind the deepest cut on the same test world a groove of dug earth still runs behind the wall. Nobody is in the picture."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "notes": [
