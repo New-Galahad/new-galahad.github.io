@@ -1,5 +1,5 @@
 {
-  "revision": "9ecd14a092869c105f339ea2ef1e7a919bc20cb1",
+  "revision": "9d872adc77a7726a958c1de4218f9b924db823cd",
   "days": [
     {
       "date": "2026-12-30",
@@ -43,6 +43,10 @@
         {
           "title": "Salt marsh at the river mouths, ground that gives, and caverns under the hills",
           "text": "Walk down to where a river meets the sea and its mouth now opens into a salt marsh: saltmarsh grass either side of the channel, dark mud banks and creeks running into the river. Step out onto the mud, into a bog's pools or onto wet ground round a spring and the ground gives: you slow down and sink a little. In limestone country the hole a stream vanishes down now leads on, into a sloping passage and one or two chambers with the sunk stream's dry bed along the floor, and you can walk in from the gully to the far chamber. We tried it on a few test worlds, moving our test player by command and setting the clock and weather. The caverns are dry and dark, and you cannot carry a lamp yet, so the cavern picture used a test light. A heavy load should sink you deeper, but nobody has tried that in play. Many river mouths are short where the rivers drop steeply to the sea, the mud reads too purple, the caverns are only on one size of island so far and not every limestone island has one."
+        },
+        {
+          "title": "Bees, honey and wax, and the chandler",
+          "text": "In the old woods, bees now fly in and out of a dark hole in a hollow tree on warm, dry days, and in the swarming months a swarm may hang on the trunk as a dark cluster of bees. Coil a straw skep by hand round by round, set it on a wooden stand and shake the swarm into it; later light a smoke roll at a fire, smoke the skep, cut the combs, crush them on a cloth over a clay crock so the honey runs through, and stir what is left in a pot at the fire until beeswax rises clear. Dip a wick in the melted wax by hand for a gold candle that burns half as long again as tallow. In town a chandler now crouches at its pot in a yard beside its six skeps, dipping candles from the hunter's fat and its own wax; homes without a lamp buy its candles and burn them in the evening, and on market day its pitch carries candles, honey and wax. We tried it on test worlds, giving the straw, cloth and pots and setting the swarm hanging and the season by command, with the clock and weather set. Homes buy most of the candles before market day, honey is sold but nobody eats it yet, a candle-lit window is hard to see at night, and a candle held by someone else still shows a grey box in their hand."
         }
       ],
       "pictures": [
@@ -285,6 +289,30 @@
           "alt": "Inside a cavern under a hole where a stream sinks into limestone: a wide chamber with the stream's dry bed cut along its floor. A test light stands in for a lamp, since you cannot carry one yet. Nobody is in the picture.",
           "title": "Estuaries, soft ground and limestone caverns",
           "caption": "Inside a cavern under a hole where a stream sinks into limestone: a wide chamber with the stream's dry bed cut along its floor. A test light stands in for a lamp, since you cannot carry one yet. Nobody is in the picture."
+        },
+        {
+          "file": "cd859f25728f1cbb.jpg",
+          "width": 1600,
+          "height": 993,
+          "alt": "A swarm of bees hanging in a dark cluster on a tree's trunk, more bees flying round it. We set the swarm hanging by command so it could be shown. Nobody is in the picture.",
+          "title": "Bees, honey and wax, and the chandler",
+          "caption": "A swarm of bees hanging in a dark cluster on a tree's trunk, more bees flying round it. We set the swarm hanging by command so it could be shown. Nobody is in the picture."
+        },
+        {
+          "file": "049f5aac0835bead.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Wild bees flying in and out of a dark hole in a hollow tree's trunk, where their colony lives. Nobody is in the picture.",
+          "title": "Bees, honey and wax, and the chandler",
+          "caption": "Wild bees flying in and out of a dark hole in a hollow tree's trunk, where their colony lives. Nobody is in the picture."
+        },
+        {
+          "file": "310ebc9e33e6aa72.jpg",
+          "width": 1200,
+          "height": 675,
+          "alt": "Honeycomb crushed on a cloth tied over a clay crock's mouth, so the honey runs through into it. The cloth and crock were given by command, and a fern hides part of the crock. Nobody is in the picture.",
+          "title": "Bees, honey and wax, and the chandler",
+          "caption": "Honeycomb crushed on a cloth tied over a clay crock's mouth, so the honey runs through into it. The cloth and crock were given by command, and a fern hides part of the crock. Nobody is in the picture."
         }
       ]
     },
