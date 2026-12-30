@@ -1,5 +1,5 @@
 {
-  "revision": "7bbac8a78667003893919138478dd07d5fbd84a1",
+  "revision": "fc75b7207a13f8cd79e0c2fa638dcc991ea4c784",
   "days": [
     {
       "date": "2026-12-30",
@@ -35,6 +35,10 @@
         {
           "title": "Fishing at the mill pond with a float rod",
           "text": "The ponds on the streams now hold real fish, brown trout and longfin eels, counted one by one: a fish you land is gone from the water, one you lose swims back. With a float rod and a scrap of offal you cast where you look and watch the float. If it lies over on its side the hook is on the mud, so you slide the float nearer the hook and cast again until it stands up. A few small dips, then the float dips hard with a ring spreading round it: strike then and not before, hold to take line in and ease off when the fish runs, and a tired trout or eel is scooped up and shown in your hand. We played it on test worlds, with the rod lent and the weather and clock set by command. Only the float rod is here so far: no fly, nets, eel basket or cooking yet, the float is small at the rod's full reach, and in a shared game the fight is not yet checked by the host."
+        },
+        {
+          "title": "Limestone country seen up close: streaked gorge walls, runnelled pavement, a calmer tarn",
+          "text": "Stand on the floor of a limestone gorge and look up: its pale walls now carry long dark streaks down their faces. Out on a limestone pavement the flat tops of the blocks are scored with narrow dark runnels, and up in the mountains a tarn lies calmer, its mirror of the snowy walls above a little sharper. The streaks and runnels are drawn by rule rather than from where water really runs, and the runnels fade on the rock right at your feet. We looked on one test world, walking up one gorge, across one pavement and down to one tarn, with the clock and weather set and our test player moved by command. No plants grow on the gorge walls yet, every lake is calmer and not only the tarns, and the larger islands have no limestone country yet."
         }
       ],
       "pictures": [
@@ -229,6 +233,30 @@
           "alt": "A longfin eel of 170 g landed from the same pond and held up in the hand. We lent the rod, set the clock and clear weather by command. Nobody is in the picture.",
           "title": "Fishing with a float rod",
           "caption": "A longfin eel of 170 g landed from the same pond and held up in the hand. We lent the rod, set the clock and clear weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "28412d248fad3f22.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A limestone gorge seen from its grassy floor, its pale walls streaked dark down their faces; the streaks are drawn by rule, not from where water runs. We set the clock and weather by command. Nobody is in the picture.",
+          "title": "Limestone up close: streaked gorge walls, runnelled pavement, a calmer tarn",
+          "caption": "A limestone gorge seen from its grassy floor, its pale walls streaked dark down their faces; the streaks are drawn by rule, not from where water runs. We set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "5d3f0ac50e4931e1.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Limestone pavement with narrow dark runnels scored across the flat tops of its blocks and ferns in the cracks between them. We set the clock and weather by command. Nobody is in the picture.",
+          "title": "Limestone up close: streaked gorge walls, runnelled pavement, a calmer tarn",
+          "caption": "Limestone pavement with narrow dark runnels scored across the flat tops of its blocks and ferns in the cracks between them. We set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "d65e0fd386c20306.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A mountain tarn lying calm below snowy rock walls, its mirror of them a little sharper than before, with dry grass on the near shore. We set the clock and weather by command. Nobody is in the picture.",
+          "title": "Limestone up close: streaked gorge walls, runnelled pavement, a calmer tarn",
+          "caption": "A mountain tarn lying calm below snowy rock walls, its mirror of them a little sharper than before, with dry grass on the near shore. We set the clock and weather by command. Nobody is in the picture."
         }
       ]
     },
