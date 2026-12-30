@@ -438,5 +438,13 @@
     "images": {
       "320": "/assets/sizes/4e0cd921715c72-320.webp"
     }
+  },
+  "/assets/devlog/roof-fleet.webp": {
+    "width": 1600,
+    "height": 900,
+    "digest": "ca083b343f8a9cd729ef8d26a7480f78fdfa844f80ee14adeea71e78a13bb959",
+    "images": {
+      "780": "/assets/sizes/ca083b343f8a9c-780.webp"
+    }
   }
 }
