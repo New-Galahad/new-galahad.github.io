@@ -1,9 +1,13 @@
 {
-  "revision": "b6f53a1b02914ce1b0c273e5ff0fa1bacae98bfa",
+  "revision": "9faeb31ac1d180f9aa830e37165b6abb9694c07b",
   "days": [
     {
       "date": "2026-12-29",
       "notes": [
+        {
+          "title": "Washing day and the well",
+          "text": "When the townsfolk come to a well for water, the ground round it now goes dark where each bucket is poured into a pail, the coping stones wet under a bucket set down and a puddle where many pours fall; it dries off over a few minutes in sun and wind, but not in rain or frost. The townsfolk walking home with full pails slop them as they go, leaving drops of water on the way and a splash at the door, and the wet marks only the ground, never the people standing in it or the pails they carry. A household's wash line now holds a linen shift and a pair of hose beside its sheets. We played it on one test world. The water is fetched before dawn on harvest days, so the well is mostly seen dry, and in the dawn light the wet reads faint, a little like shadow. Nobody has yet looked closely at the puddle's shine or the splash at a door, the drops have not been seen in grass, and the shift and hose flap so much in the wind that their edges look torn."
+        },
         {
           "title": "The salter: salt from the sea",
           "text": "On the shingle above the tide you can now tread a shallow pan of clay earth into the beach, wade out to fill a bucket with sea water and pour it in. After a couple of clear days the sun and the wind leave a white crust that you rake up as salt. Sea water can also be boiled down in a cook pot hung over a fire and the crystals skimmed into a basket to drain, and venison packed with salt in a tight cask comes out a day later as salted venison. A coast town now has a salter who makes salt from its own sea water. We played each step once on one stretch of shore on one test world, with the clay earth, the tools, the venison and the passing days given by command. The boiling pot was not pictured, the town's own pans are not drawn yet, its salt has not been seen on a market stall, and a new world is needed to see any of it."
@@ -457,6 +461,30 @@
           "alt": "An iron pot of sea water hung from a tripod on the shore, the salt pan behind it. We gave the pot and the firewood by command; the boiling is not shown. Nobody is in the picture.",
           "title": "The salter",
           "caption": "An iron pot of sea water hung from a tripod on the shore, the salt pan behind it. We gave the pot and the firewood by command; the boiling is not shown. Nobody is in the picture."
+        },
+        {
+          "file": "bd8145fd7e09a890.jpg",
+          "width": 640,
+          "height": 460,
+          "alt": "A household's wash line in the wind: a linen shift with its short sleeves and, beside it, a pair of linen hose. The wind lifts their edges so much that they look torn, which still needs softening. We set the clock and placed the camera by command. Nobody is in the picture.",
+          "title": "Washing day and the well",
+          "caption": "A household's wash line in the wind: a linen shift with its short sleeves and, beside it, a pair of linen hose. The wind lifts their edges so much that they look torn, which still needs softening. We set the clock and placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "3b48e13e3e1bb412.jpg",
+          "width": 800,
+          "height": 450,
+          "alt": "Looking straight down at bare earth at dawn: a dark wet spot where a townsperson carrying a full pail home slopped a little water on the way. The small white dot is the aim. We placed the camera by command. Nobody is in the picture.",
+          "title": "Washing day and the well",
+          "caption": "Looking straight down at bare earth at dawn: a dark wet spot where a townsperson carrying a full pail home slopped a little water on the way. The small white dot is the aim. We placed the camera by command. Nobody is in the picture."
+        },
+        {
+          "file": "31892056d24f943b.jpg",
+          "width": 800,
+          "height": 450,
+          "alt": "The same patch of earth in the same moment with the wet hidden by a tester's switch, to show what the drop adds. Nobody is in the picture.",
+          "title": "Washing day and the well",
+          "caption": "The same patch of earth in the same moment with the wet hidden by a tester's switch, to show what the drop adds. Nobody is in the picture."
         }
       ]
     },
