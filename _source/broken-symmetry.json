@@ -1,9 +1,13 @@
 {
-  "revision": "646806aa5474bdd72c6bc4adbb9f47fe7819530f",
+  "revision": "71ee00f187deaff0693856b72eedaa22aa732a6e",
   "days": [
     {
       "date": "2026-12-30",
       "notes": [
+        {
+          "title": "A village road cut into the land, and the carter's cart",
+          "text": "Walk toward a far village and the road to it is now shaped into the ground: graded through the dips, cut into the slopes, the banks at its fords brought down to the water. The village is laid out in about half a minute and the road is shaped over the next few minutes while you play, so the game no longer holds you off while it digs. Each dry morning a carter leads one of her household's horses and a two-wheeled cart of the town's flour to the village. She waits at the market ground and goes home with the village's wheat, both from the two places' real stores; on the days the cart does not go, the village's own carrier walks the wheat in. We saw it on one test world. The cart's look is half finished: its wood is plain and the shafts lie along the horse's flank. No road that needed a bridge turned up, so a far road's bridge was not seen, and the cart's trip home was not watched. You cannot ride or hire the cart yet, and loading the world again near a far village still takes a few minutes."
+        },
         {
           "title": "Market day: goods laid out their own way, a struck stall, a busier alehouse",
           "text": "The goods a seller could hold now have their own look on the market stall: reed, rushes and hazel spars in tied sheaves, oak and tan bark in pale curled slabs, malt, sand, quicklime and charcoal heaped in open sacks in their own colours, standing on the ground at the board's ends. When the merchant shuts up shop, the awning comes down and lies folded on the board, tied with its cord. On a market day the alewife's door keeps four casks out instead of two, and at night her lantern burns brighter. We saw it once on one test world, at one stall and one alewife's door, with the merchant's goods given by command, because for now it rarely holds them; no inn was seen. The bark's inner face reads too pale, and the extra casks were first set past the wall's end in a row; they now stand two deep."
@@ -153,6 +157,22 @@
           "alt": "The alewife's door on a market night: her lantern burning brighter and four casks out instead of two. Taken before the extra casks were set two deep. Nobody is in the picture.",
           "title": "Market day up close",
           "caption": "The alewife's door on a market night: her lantern burning brighter and four casks out instead of two. Taken before the extra casks were set two deep. Nobody is in the picture."
+        },
+        {
+          "file": "35ccbcf6049d6f7e.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The road to a far village shaped into the ground through the wood: a graded earth bed with its sides cut back into the slope. Nobody is in the picture.",
+          "title": "Roads that carry goods, and the carter",
+          "caption": "The road to a far village shaped into the ground through the wood: a graded earth bed with its sides cut back into the slope. Nobody is in the picture."
+        },
+        {
+          "file": "0d962cb744ac2c14.jpg",
+          "width": 800,
+          "height": 450,
+          "alt": "The carter's two-wheeled cart and the back of its horse at a village's market ground, the wood still plain and the shafts along the horse's flank. Cropped from a wider view to leave the people out; only the carter's shadow is left on the ground.",
+          "title": "Roads that carry goods, and the carter",
+          "caption": "The carter's two-wheeled cart and the back of its horse at a village's market ground, the wood still plain and the shafts along the horse's flank. Cropped from a wider view to leave the people out; only the carter's shadow is left on the ground."
         }
       ]
     },
