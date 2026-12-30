@@ -4,9 +4,25 @@
     "fill-the-grand-canyon": "Fill the Grand Canyon",
     "unsettled": "Unsettled",
     "broken-symmetry": "Broken Symmetry",
+    "we-live-on-the-roof": "We Live on the Roof",
     "moonrise-diner": "Moonrise Diner"
   },
   "entries": [
+    {
+      "image": "/assets/devlog/roof-first-tide.webp",
+      "alt": "Concept art of two rooftop salvagers hoisting a hot tub and a rubber duck above a flooded city.",
+      "caption": "Concept art for We Live on the Roof.",
+      "game": "we-live-on-the-roof",
+      "id": "hot-tub",
+      "date": "2026-12-29",
+      "kind": "In development",
+      "title": "The hot tub won’t fit through the door",
+      "body": [
+        "A lamp is a sensible thing to rescue from a flooded hotel. It’s useful, it’s light, and you can probably get it home before the water comes back.",
+        "Then you spot the hot tub.",
+        "In We Live on the Roof, the city below your rooftop home opens up at low tide. We’re building the first salvage trip around a hotel spa, a crane and a wall with a suspicious crack in it. We want to see how much trouble you’ll go to for a really good seat on the roof."
+      ]
+    },
     {
       "image": "/assets/devlog/moonrise-flip.png",
       "alt": "A pancake turns in midair on its way to the plate in front of Clover, a rabbit at the counter.",

@@ -1221,6 +1221,9 @@
   <url>
     <loc>https://newgalahad.com/devlog/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-first-tide.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/moonrise-flip.png</image:loc>
     </image:image>
     <image:image>
@@ -1342,6 +1345,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newgalahad.com/devlog/we-live-on-the-roof/</loc>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-first-tide.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newgalahad.com/devlog/moonrise-diner/</loc>
     <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/moonrise-flip.png</image:loc>
@@ -1383,10 +1392,13 @@
   <url>
     <loc>https://newgalahad.com/roblox/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/covers/we-live-on-the-roof.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/covers/moonrise-diner.png</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://newgalahad.com/assets/devlog/moonrise-flip.png</image:loc>
+      <image:loc>https://newgalahad.com/assets/devlog/roof-first-tide.webp</image:loc>
     </image:image>
   </url>
   <url>
