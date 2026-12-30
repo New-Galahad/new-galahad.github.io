@@ -1,9 +1,13 @@
 {
-  "revision": "baedeb9ae2a66b0170d7fb8b5faab2625b980c2d",
+  "revision": "646806aa5474bdd72c6bc4adbb9f47fe7819530f",
   "days": [
     {
       "date": "2026-12-30",
       "notes": [
+        {
+          "title": "Market day: goods laid out their own way, a struck stall, a busier alehouse",
+          "text": "The goods a seller could hold now have their own look on the market stall: reed, rushes and hazel spars in tied sheaves, oak and tan bark in pale curled slabs, malt, sand, quicklime and charcoal heaped in open sacks in their own colours, standing on the ground at the board's ends. When the merchant shuts up shop, the awning comes down and lies folded on the board, tied with its cord. On a market day the alewife's door keeps four casks out instead of two, and at night her lantern burns brighter. We saw it once on one test world, at one stall and one alewife's door, with the merchant's goods given by command, because for now it rarely holds them; no inn was seen. The bark's inner face reads too pale, and the extra casks were first set past the wall's end in a row; they now stand two deep."
+        },
         {
           "title": "Ferns in the limestone cracks, and gorges between pale walls",
           "text": "Walk out onto bare limestone pavement and the plants now keep to the cracks: hart's-tongue fern, a new plant with strap fronds, grows down in the grikes with male fern, dog's mercury and wood sorrel, while the flat tops stay grey rock. Where a dry valley drops steeply off the limestone it is now cut into a gorge between sheer pale walls, one to three on each island, its open floor of stones, ferns and grasses climbing at one even slope to a dry step at its head. The hollows the old ice carved high in the hills, with tarns under their back walls, were already in the world and are only pictured here. We counted the pavements and gorges on ten test islands and walked up one gorge from its mouth to its head, 528 m, on one of them, with the hour and weather set by command. Every gorge is dry for now, trees still stand at a gorge's very mouth, the floor under the head is steep, and the larger islands have no limestone country yet."
@@ -125,6 +129,30 @@
           "alt": "A tarn in an ice-carved hollow high in the hills, mirroring the snowy back wall above it. Hollows and tarns like this were already in the world; this is a first look at one. Nobody is in the picture.",
           "title": "Corries, tarns and gorges",
           "caption": "A tarn in an ice-carved hollow high in the hills, mirroring the snowy back wall above it. Hollows and tarns like this were already in the world; this is a first look at one. Nobody is in the picture."
+        },
+        {
+          "file": "efc414273fe49019.jpg",
+          "width": 640,
+          "height": 422,
+          "alt": "The end of a market stall on a market morning: open sacks of charcoal and quicklime, oak bark in pale curled slabs and a tied sheaf of reed, set on the ground. Cropped from a wider view. Nobody is in the picture.",
+          "title": "Market day up close",
+          "caption": "The end of a market stall on a market morning: open sacks of charcoal and quicklime, oak bark in pale curled slabs and a tied sheaf of reed, set on the ground. Cropped from a wider view. Nobody is in the picture."
+        },
+        {
+          "file": "a730ec0690618422.jpg",
+          "width": 1480,
+          "height": 700,
+          "alt": "The stall struck at dusk after the market closed: the awning folded and tied on the board, the poles bare, the crates packed underneath. Nobody is in the picture.",
+          "title": "Market day up close",
+          "caption": "The stall struck at dusk after the market closed: the awning folded and tied on the board, the poles bare, the crates packed underneath. Nobody is in the picture."
+        },
+        {
+          "file": "9f812434fd127f6b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The alewife's door on a market night: her lantern burning brighter and four casks out instead of two. Taken before the extra casks were set two deep. Nobody is in the picture.",
+          "title": "Market day up close",
+          "caption": "The alewife's door on a market night: her lantern burning brighter and four casks out instead of two. Taken before the extra casks were set two deep. Nobody is in the picture."
         }
       ]
     },
