@@ -1,5 +1,5 @@
 {
-  "revision": "fc75b7207a13f8cd79e0c2fa638dcc991ea4c784",
+  "revision": "9ecd14a092869c105f339ea2ef1e7a919bc20cb1",
   "days": [
     {
       "date": "2026-12-30",
@@ -39,6 +39,10 @@
         {
           "title": "Limestone country seen up close: streaked gorge walls, runnelled pavement, a calmer tarn",
           "text": "Stand on the floor of a limestone gorge and look up: its pale walls now carry long dark streaks down their faces. Out on a limestone pavement the flat tops of the blocks are scored with narrow dark runnels, and up in the mountains a tarn lies calmer, its mirror of the snowy walls above a little sharper. The streaks and runnels are drawn by rule rather than from where water really runs, and the runnels fade on the rock right at your feet. We looked on one test world, walking up one gorge, across one pavement and down to one tarn, with the clock and weather set and our test player moved by command. No plants grow on the gorge walls yet, every lake is calmer and not only the tarns, and the larger islands have no limestone country yet."
+        },
+        {
+          "title": "Salt marsh at the river mouths, ground that gives, and caverns under the hills",
+          "text": "Walk down to where a river meets the sea and its mouth now opens into a salt marsh: saltmarsh grass either side of the channel, dark mud banks and creeks running into the river. Step out onto the mud, into a bog's pools or onto wet ground round a spring and the ground gives: you slow down and sink a little. In limestone country the hole a stream vanishes down now leads on, into a sloping passage and one or two chambers with the sunk stream's dry bed along the floor, and you can walk in from the gully to the far chamber. We tried it on a few test worlds, moving our test player by command and setting the clock and weather. The caverns are dry and dark, and you cannot carry a lamp yet, so the cavern picture used a test light. A heavy load should sink you deeper, but nobody has tried that in play. Many river mouths are short where the rivers drop steeply to the sea, the mud reads too purple, the caverns are only on one size of island so far and not every limestone island has one."
         }
       ],
       "pictures": [
@@ -257,6 +261,30 @@
           "alt": "A mountain tarn lying calm below snowy rock walls, its mirror of them a little sharper than before, with dry grass on the near shore. We set the clock and weather by command. Nobody is in the picture.",
           "title": "Limestone up close: streaked gorge walls, runnelled pavement, a calmer tarn",
           "caption": "A mountain tarn lying calm below snowy rock walls, its mirror of them a little sharper than before, with dry grass on the near shore. We set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "8964c4eb28494383.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A river winding through a new salt marsh of grass and dark mud to the sea, seen from a dune above; the purple tint of the mud is still to be tuned. We set the clock and weather by command. Nobody is in the picture.",
+          "title": "Estuaries, soft ground and limestone caverns",
+          "caption": "A river winding through a new salt marsh of grass and dark mud to the sea, seen from a dune above; the purple tint of the mud is still to be tuned. We set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "ff895e931607c1b7.jpg",
+          "width": 1600,
+          "height": 710,
+          "alt": "Saltmarsh grass in tufts round a broad sheet of dark wet mud with shallow pools, the sea's edge beyond. We set the clock and weather by command. Nobody is in the picture.",
+          "title": "Estuaries, soft ground and limestone caverns",
+          "caption": "Saltmarsh grass in tufts round a broad sheet of dark wet mud with shallow pools, the sea's edge beyond. We set the clock and weather by command. Nobody is in the picture."
+        },
+        {
+          "file": "1c032714fe9183d4.jpg",
+          "width": 1600,
+          "height": 1016,
+          "alt": "Inside a cavern under a hole where a stream sinks into limestone: a wide chamber with the stream's dry bed cut along its floor. A test light stands in for a lamp, since you cannot carry one yet. Nobody is in the picture.",
+          "title": "Estuaries, soft ground and limestone caverns",
+          "caption": "Inside a cavern under a hole where a stream sinks into limestone: a wide chamber with the stream's dry bed cut along its floor. A test light stands in for a lamp, since you cannot carry one yet. Nobody is in the picture."
         }
       ]
     },
