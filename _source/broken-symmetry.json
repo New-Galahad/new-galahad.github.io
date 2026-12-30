@@ -1,5 +1,5 @@
 {
-  "revision": "9d872adc77a7726a958c1de4218f9b924db823cd",
+  "revision": "375827eda304f2620d8c92fa845ec83169c26b26",
   "days": [
     {
       "date": "2026-12-30",
@@ -47,6 +47,10 @@
         {
           "title": "Bees, honey and wax, and the chandler",
           "text": "In the old woods, bees now fly in and out of a dark hole in a hollow tree on warm, dry days, and in the swarming months a swarm may hang on the trunk as a dark cluster of bees. Coil a straw skep by hand round by round, set it on a wooden stand and shake the swarm into it; later light a smoke roll at a fire, smoke the skep, cut the combs, crush them on a cloth over a clay crock so the honey runs through, and stir what is left in a pot at the fire until beeswax rises clear. Dip a wick in the melted wax by hand for a gold candle that burns half as long again as tallow. In town a chandler now crouches at its pot in a yard beside its six skeps, dipping candles from the hunter's fat and its own wax; homes without a lamp buy its candles and burn them in the evening, and on market day its pitch carries candles, honey and wax. We tried it on test worlds, giving the straw, cloth and pots and setting the swarm hanging and the season by command, with the clock and weather set. Homes buy most of the candles before market day, honey is sold but nobody eats it yet, a candle-lit window is hard to see at night, and a candle held by someone else still shows a grey box in their hand."
+        },
+        {
+          "title": "The estuary up close: tidal mud that follows the tide",
+          "text": "Walk down to a river mouth at low water and its banks are now grey-brown tidal mud instead of a flat purple sheet, with a wet shine in the band the tide has just left and fine ripple marks near your feet. As the tide comes in, sea water spreads over the mud and the low salt marsh, and the banks come out again on the ebb; for a while after high water the low marsh keeps shallow pans of water. Ground soft enough to slow you is drawn a little darker, with water glinting in small hollows, before you sink into it. We tried it on one test world, moving our test player by command and setting the clock and weather. The mud, its shine, the ripple marks and the pans are drawn by rule, not from where the water truly ran: any low wet ground near the sea draws as tidal mud, the pans can read pale at a low view, and there are no fish in the estuary yet."
         }
       ],
       "pictures": [
@@ -313,6 +317,30 @@
           "alt": "Honeycomb crushed on a cloth tied over a clay crock's mouth, so the honey runs through into it. The cloth and crock were given by command, and a fern hides part of the crock. Nobody is in the picture.",
           "title": "Bees, honey and wax, and the chandler",
           "caption": "Honeycomb crushed on a cloth tied over a clay crock's mouth, so the honey runs through into it. The cloth and crock were given by command, and a fern hides part of the crock. Nobody is in the picture."
+        },
+        {
+          "file": "ca9a6eb776f1d0a0.jpg",
+          "width": 2560,
+          "height": 1440,
+          "alt": "Saltmarsh grass in front and a river mouth's grey-brown mud bank beyond it at low water, with pools left on the mud and the sea past it. Nobody is in the picture.",
+          "title": "The estuary and salt marsh up close",
+          "caption": "Saltmarsh grass in front and a river mouth's grey-brown mud bank beyond it at low water, with pools left on the mud and the sea past it. Nobody is in the picture."
+        },
+        {
+          "file": "0626038365ecce7b.jpg",
+          "width": 2560,
+          "height": 1440,
+          "alt": "Looking low across the bare tidal mud: fine ripple marks near the camera and a pool the ebb has left. Nobody is in the picture.",
+          "title": "The estuary and salt marsh up close",
+          "caption": "Looking low across the bare tidal mud: fine ripple marks near the camera and a pool the ebb has left. Nobody is in the picture."
+        },
+        {
+          "file": "5afee3d7f598bc3f.jpg",
+          "width": 2560,
+          "height": 1440,
+          "alt": "Seen from above at dawn near high water: the tide spread over the estuary's mud as a glassy sheet, below a wooded hill. Nobody is in the picture.",
+          "title": "The estuary and salt marsh up close",
+          "caption": "Seen from above at dawn near high water: the tide spread over the estuary's mud as a glassy sheet, below a wooded hill. Nobody is in the picture."
         }
       ]
     },
