@@ -1,9 +1,13 @@
 {
-  "revision": "a30d2dc6b513acc6b7bba4bb9d9bbaaa1fd6b3f9",
+  "revision": "849dfd403a27884275eea177311bb5a45e130fb0",
   "days": [
     {
       "date": "2026-12-30",
       "notes": [
+        {
+          "title": "The potter's kiln, and the wheel's cut-off",
+          "text": "Beside a brickyard you can now mark out a round brick kiln and lay it course by course from the yard's fired bricks and trodden clay. Set your leather-hard or dry pots inside, light it with the fire steel and stoke it a little at a time: the heat follows what burns, a fast rise while it is still cool cracks the pots, and a long enough soak at a white heat fires them. Once it is cold you draw the pots out one by one, the sound ones into your pack and the broken ones to the yard's sherd stack. The town's potter now fires a load of its own every few days, but only where clay lies near its home, and on those days its kiln burns in its yard with fire in the mouth and smoke from the top. A pot thrown on the kick wheel is now cut off with a cord and set on the drying floor. We played each of these once on one test world, with the bricks, clay and firewood given by command and the clock moved on by command to the potter's firing day. The town's kiln is only drawn while its potter works by day in dry weather, the pots look small in the chamber, the smoke is slim and the kiln's outer wall glows far too brightly."
+        },
         {
           "title": "Boats, nets and walls that hold the hill",
           "text": "You can now knot a fishing net by hand: peg a head rope out between two stakes and knot the meshes row by row until the net hangs whole, and spread a torn net flat to knot its holes shut one by one. You can also build a small clinker boat on its stocks, setting up the oak keel and stems and hanging the strakes in pairs from the keel up, each lap laid with moss and pitch and clenched with the smith's nails. In a town by the sea one household now knots nets in its yard beside a drying pole, and another builds a boat on its stocks over the working day. Where a house is cut deep into a slope, a dry-stone wall now holds the bank, and behind most houses the yard meets its coping level. We played each of these once on test worlds, with the cord, wood, oak, moss, pitch, nails and the torn net given by command. The walls only half read: at the deepest cut a groove of dug earth still runs behind the wall, and some walls have a low ramp of earth at their foot. The boats cannot be launched or rowed yet, and the town's boat is drawn afresh each day without taking timber from the town's stock. A new world is needed to see the walls."
@@ -41,6 +45,22 @@
           "alt": "Behind a house cut into a slope, a dry-stone wall holds the yard back, its coping level with the ground above it. Behind the deepest cut on the same test world a groove of dug earth still runs behind the wall. Nobody is in the picture.",
           "title": "Hill houses' fronts clear of the bank",
           "caption": "Behind a house cut into a slope, a dry-stone wall holds the yard back, its coping level with the ground above it. Behind the deepest cut on the same test world a groove of dug earth still runs behind the wall. Nobody is in the picture."
+        },
+        {
+          "file": "9871bbb827b3b833.jpg",
+          "width": 1500,
+          "height": 844,
+          "alt": "The town potter's brick kiln burning on a firing day, flames in its mouth between the two glowing cheeks and split firewood stacked beside it. Its outer wall glows far brighter than a real kiln's would. Nobody is in the picture.",
+          "title": "The potter's yard kiln",
+          "caption": "The town potter's brick kiln burning on a firing day, flames in its mouth between the two glowing cheeks and split firewood stacked beside it. Its outer wall glows far brighter than a real kiln's would. Nobody is in the picture."
+        },
+        {
+          "file": "4e46e23ba6183f53.jpg",
+          "width": 960,
+          "height": 476,
+          "alt": "A cooking pot just thrown on the kick wheel, standing on the wheel head before it is cut off with a cord and carried to the drying floor. The cord is below the edge of the picture. Nobody is in the picture.",
+          "title": "The cut-off cord",
+          "caption": "A cooking pot just thrown on the kick wheel, standing on the wheel head before it is cut off with a cord and carried to the drying floor. The cord is below the edge of the picture. Nobody is in the picture."
         }
       ]
     },
