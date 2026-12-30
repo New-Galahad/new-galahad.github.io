@@ -1397,9 +1397,6 @@
     <image:image>
       <image:loc>https://newgalahad.com/assets/covers/moonrise-diner.png</image:loc>
     </image:image>
-    <image:image>
-      <image:loc>https://newgalahad.com/assets/devlog/roof-first-tide.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://newgalahad.com/support/</loc>

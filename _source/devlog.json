@@ -9,6 +9,21 @@
   },
   "entries": [
     {
+      "image": "",
+      "alt": "",
+      "caption": "",
+      "game": "we-live-on-the-roof",
+      "id": "bell-on-the-boardwalk",
+      "date": "2026-12-29",
+      "kind": "In development",
+      "title": "The arcade or the aquarium?",
+      "body": [
+        "There’s a brass bell on the hotel balcony. Ring it with an arcade cabinet in tow and you’ll find the cabinet waiting under a striped awning on your roof. Take the other pier and you can bring home a tank of jellyfish instead.",
+        "You can only bring back one of these extras per tide. In a two-player test, the crane hauled the hot tub home while the other player was still out on the aquarium pier. The trip back to the bell was theirs to finish.",
+        "The souvenirs stay on the roof between rounds in the same session. They also come with company. Pixel wears shades. Diver packs a snorkel."
+      ]
+    },
+    {
       "image": "/assets/devlog/roof-first-tide.webp",
       "alt": "Concept art of two rooftop salvagers hoisting a hot tub and a rubber duck above a flooded city.",
       "caption": "Concept art for We Live on the Roof.",
