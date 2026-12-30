@@ -9,6 +9,22 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/unsettled-luring.jpg",
+      "alt": "A dim hall with a small lit lamp beside a cat statue. Ines walks in through the open door holding a notebook, and the words Goes to look are over their head.",
+      "caption": "Ines, coming to see about a lamp.",
+      "game": "unsettled",
+      "id": "come-and-look",
+      "date": "2026-12-30",
+      "kind": "In development",
+      "title": "What was that noise?",
+      "body": [
+        "You can get someone on their own now. Knock on a wall in an empty room, or put out a lamp, and one person comes to see what happened. Dev follows noises. Ines can’t leave a dark lamp alone.",
+        "It pays to wait. Let them stand there for a moment and the scare lands harder. Try the same trick too often and they start creeping in, then they bring company, and after that nobody comes for a while.",
+        "They’ve picked up habits too. Dev hums around the house when all is well, and the tune falls apart as the evening goes wrong.",
+        "So far luring only earns a patient ghost slightly more than chasing people from room to room. It may need to be worth more than that."
+      ]
+    },
+    {
       "image": "",
       "alt": "",
       "caption": "",
