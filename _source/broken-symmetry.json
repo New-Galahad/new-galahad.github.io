@@ -1,5 +1,5 @@
 {
-  "revision": "91f382e4b76ac5fd54cdf2ee78a2a31a0353b150",
+  "revision": "91f29e9fba26d991ddfc84aa44a447f12049e2af",
   "days": [
     {
       "date": "2026-12-31",
@@ -15,9 +15,53 @@
         {
           "title": "The town's flock, its shepherd and shearing day",
           "text": "Each town's sheep now go out together in the morning as one flock to one open common with their shepherd, and come home at dusk. Four days before shearing the flock is driven down to a stream bank first, and on shearing day the sheep stay in their fold and turn from woolly to shorn one by one through the day. The smith now makes wool shears, and a player holding a pair can clip a woolly ewe stroke by stroke; lambs keep their fleece. So far it is played on one test island and one town: the sheep stand on the stream bank rather than in the water, the common can lie on bare ground, we lent the shears by command rather than forging or buying them, and setting hurdles or driving a stray back is not built yet."
+        },
+        {
+          "title": "Eel baskets on the pond bed, and trout salted down in brine",
+          "text": "An eel basket set at the water's edge now lies on the bed where it is set: at a shallow edge its woven back and mouth stand out of the water, and deeper you see it through the water. Its cord runs over the bed and up the bank to a willow stake driven beside the water. The basket is drawn as an open weave with a funnel of rods at its mouth, where before it was a solid cone. Dressed trout salted down in a cooper's tub now lie in the brine split open with salt on them, and after a day in the brine they are drawn paler. The tub never shows more fish than went in. So far it is seen at one mill pond on one test island: two or three trout in a tub show as one, the brine still looks like grey stone in daylight, and nets drying or fish rising are not drawn yet."
         }
       ],
       "pictures": [
+        {
+          "file": "230af102228aaa73.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A woven eel basket set on the bed under a pond's edge, its cord running over the bed and up the bank to a willow stake. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fisher's waterside",
+          "caption": "A woven eel basket set on the bed under a pond's edge, its cord running over the bed and up the bank to a willow stake. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "d51d1ca8b9583476.jpg",
+          "width": 1600,
+          "height": 630,
+          "alt": "Two woven eel baskets set at a pond's edge: one at the shallow edge with its mouth out of the water, the other on the bed under it. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fisher's waterside",
+          "caption": "Two woven eel baskets set at a pond's edge: one at the shallow edge with its mouth out of the water, the other on the bed under it. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "2ba39338d8eee465.jpg",
+          "width": 1600,
+          "height": 760,
+          "alt": "Before: eel baskets drawn the old way, solid cones floating half under at one depth, their cords pulled taut up the bank. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fisher's waterside",
+          "caption": "Before: eel baskets drawn the old way, solid cones floating half under at one depth, their cords pulled taut up the bank. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "9eb0a7a901c7f9d5.jpg",
+          "width": 1260,
+          "height": 1080,
+          "alt": "One dressed trout salted down in a cooper's tub, split open in the brine with salt on it. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fisher's waterside",
+          "caption": "One dressed trout salted down in a cooper's tub, split open in the brine with salt on it. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "f07fb6def5344653.jpg",
+          "width": 1260,
+          "height": 1080,
+          "alt": "Trout a day in the brine, drawn paler now they are cured: five were salted down and four show. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fisher's waterside",
+          "caption": "Trout a day in the brine, drawn paler now they are cured: five were salted down and four show. Taken with a tester's camera. Nobody is in the picture."
+        },
         {
           "file": "f34348019df8092c.jpg",
           "width": 952,
