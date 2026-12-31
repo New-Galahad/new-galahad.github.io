@@ -1,5 +1,5 @@
 {
-  "revision": "91f29e9fba26d991ddfc84aa44a447f12049e2af",
+  "revision": "70f1fcecc4e5080ef16c11141da73d3aed0b138c",
   "days": [
     {
       "date": "2026-12-31",
@@ -19,9 +19,37 @@
         {
           "title": "Eel baskets on the pond bed, and trout salted down in brine",
           "text": "An eel basket set at the water's edge now lies on the bed where it is set: at a shallow edge its woven back and mouth stand out of the water, and deeper you see it through the water. Its cord runs over the bed and up the bank to a willow stake driven beside the water. The basket is drawn as an open weave with a funnel of rods at its mouth, where before it was a solid cone. Dressed trout salted down in a cooper's tub now lie in the brine split open with salt on them, and after a day in the brine they are drawn paler. The tub never shows more fish than went in. So far it is seen at one mill pond on one test island: two or three trout in a tub show as one, the brine still looks like grey stone in daylight, and nets drying or fish rising are not drawn yet."
+        },
+        {
+          "title": "Gorges below the waterfalls, backwaters, and where the fly lands",
+          "text": "Walk up a creek below a smaller waterfall and the banks close in to a rock gorge, the fall standing taller at its head over its pool. With a fly rod, the water under the fly now matters: a white riffle gives small trout readily, and the deep pool below it holds the big ones, a 1100 g brown trout on the test river. Beside a few rivers, a still backwater now lies where an old bend was cut off, still open to the river at its lower end. So far it is seen on one test island: the last few steps below a gorge's pool cannot be climbed yet and their water looks like flat pale sheets, backwaters are rare on the default island and their water stands a little above the river where they meet, and a walk all the way from a waterfall down to an oxbow lake was not finished."
         }
       ],
       "pictures": [
+        {
+          "file": "c9027cf13973d691.jpg",
+          "width": 1920,
+          "height": 914,
+          "alt": "A creek running out from between wooded slopes of pale rock, a tall stepped waterfall at the head of the gorge. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "Rivers that live",
+          "caption": "A creek running out from between wooded slopes of pale rock, a tall stepped waterfall at the head of the gorge. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "d3af8b7d5451cd96.jpg",
+          "width": 785,
+          "height": 630,
+          "alt": "A riffle breaking white across a green river among mossy stones, under a rock bank. Cropped from a player's view. Nobody is in the picture.",
+          "title": "Rivers that live",
+          "caption": "A riffle breaking white across a green river among mossy stones, under a rock bank. Cropped from a player's view. Nobody is in the picture."
+        },
+        {
+          "file": "fd45431ec5c26b54.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A still arm of water curving away among the woods, reflecting the trees, reeds along one side. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "Rivers that live",
+          "caption": "A still arm of water curving away among the woods, reflecting the trees, reeds along one side. Taken with a tester's camera. Nobody is in the picture."
+        },
         {
           "file": "230af102228aaa73.jpg",
           "width": 1920,
