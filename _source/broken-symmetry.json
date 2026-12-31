@@ -1,5 +1,5 @@
 {
-  "revision": "5b9be8d8d83b7ed02b01cb0f05aea809681b3844",
+  "revision": "deb18dfd03ba002336a3da341943a2b0ea9b1ff5",
   "days": [
     {
       "date": "2026-12-31",
@@ -55,6 +55,10 @@
         {
           "title": "Mist on still water at dawn",
           "text": "On a calm, cool morning a low mist now lies over lakes, oxbows and ponds, and it thins as the sun climbs. It comes in again through the evening, clears in wind or rain, and lies on the water under a morning fog too. Below a fall the rock round its foot is a little darker with spray. We saw it on one test island, with the clock and the weather set by command. For now the mist reads as one pale veil more than as drifting banks, the wet rock is faint at small falls and was not tried at the great ones, and the water's own warmth is not yet part of it. There are no pictures this time: we want a cleaner view of the mist before we show it."
+        },
+        {
+          "title": "A net that moves with the tide, and a better crab",
+          "text": "Set a net panel across the lower shore at low water and come back after the flood: bared again, its rope sags between the stakes and the fish it caught hang in the mesh, where the flood had lifted it taut, and the slack mesh bellies toward the sea whichever stake went in first. A crab turned up under a stone is now a mottled olive shore crab, drawn at its size by its weight, and a pulled handful of mussels shows as many shells as it weighs. A fish on the roasting stick is the one you put there, and it browns as it cooks. So far it is seen on one test island: the shallow sea over the flats barely shows yet, so a covered net looks as if it stood on dry sand, the mussel beds are only specks from standing height, and there are no rises on still water yet."
         }
       ],
       "pictures": [
@@ -305,6 +309,22 @@
           "alt": "A web dyed dark brown with oak bark to its deepest shade, dry and stretched on a tenter frame of round poles on bare sandy ground in town, houses behind; the pale strip at its left edge is an undyed web on another frame behind it. Cropped from a view in play. Nobody is in the picture.",
           "title": "Wool to cloth: fulling, the tenter and the dye bath",
           "caption": "A web dyed dark brown with oak bark to its deepest shade, dry and stretched on a tenter frame of round poles on bare sandy ground in town, houses behind; the pale strip at its left edge is an undyed web on another frame behind it. Cropped from a view in play. Nobody is in the picture."
+        },
+        {
+          "file": "77558a3f945a61fc.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A net panel staked across the bared lower shore at low water, its head rope sagging between the two stakes and two caught fish hanging in the slack mesh, rounded stones on rippled sand, the sea far off and birds over it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Fishing gear seen",
+          "caption": "A net panel staked across the bared lower shore at low water, its head rope sagging between the two stakes and two caught fish hanging in the slack mesh, rounded stones on rippled sand, the sea far off and birds over it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "0b24dd36a921d6cb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Fishing gear seen",
+          "caption": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
