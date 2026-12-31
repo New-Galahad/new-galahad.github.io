@@ -1,5 +1,5 @@
 {
-  "revision": "b4a92ebbae42cce9b9e72ed10a1680f3f8ad581d",
+  "revision": "e0beec067ed073da2a3180d7f205ca06162cdaba",
   "days": [
     {
       "date": "2026-12-31",
@@ -47,6 +47,10 @@
         {
           "title": "A creek that sinks and rises again",
           "text": "In limestone country a creek that drops into a swallow hole now comes back. Its water is carried under the ground and rises again downhill, and the creek runs on from there: on a test island it foams down a steep hillside toward the sea. Down in the swallow hole's cave, a stream now runs along a channel in the passage floor. So far it is seen on one test island: on gentle ground a rising is only a trickle and nothing marks the spring yet, and the cave stream cannot be waded."
+        },
+        {
+          "title": "Wool to cloth: fulling, the tenter and the dye bath",
+          "text": "A web of woollen cloth off the loom can now be fulled: tread it in your own tub with water and a little earth, and it comes out thick and shrunk. Hook it on a tenter frame of oak or ash, with the smith's nails for hooks, to dry. Then set your tub of water beside a burning fire with oak bark, elderberries, nettles, bracken, sloes or blackberries, and dip the web up to three shades deeper before it dries on the frame. One household in town now does the same in its yard, a web a day, and takes its cloth to market. The pictures shown earlier of the fuller's tub and the dye baths were about how the water looks; these show your own dye baths over a fire and a web you dyed, dry on its frame. So far it is seen on one test island: there is no mordant yet, so the colours stay muted, the web in the bath looks undyed during its first shade, and the town's bath has no fire under it."
         }
       ],
       "pictures": [
@@ -273,6 +277,30 @@
           "alt": "A limestone cave passage with a pale stream running along a channel in its floor into the dark. Lit by a tester's lamp, as the game has no light to carry yet, and taken before the stream was drawn shallower. The screen's overlays hidden. Nobody is in the picture.",
           "title": "Streams that go underground",
           "caption": "A limestone cave passage with a pale stream running along a channel in its floor into the dark. Lit by a tester's lamp, as the game has no light to carry yet, and taken before the stream was drawn shallower. The screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "3b6d75756b745095.jpg",
+          "width": 1440,
+          "height": 1080,
+          "alt": "A cooper's tub holding a reddish-brown dye bath of oak bark beside a burning fire ringed with stones, a pale web lying in folds in the water, long grass and flowers round it. Cropped from a view in play. Nobody is in the picture.",
+          "title": "Wool to cloth: fulling, the tenter and the dye bath",
+          "caption": "A cooper's tub holding a reddish-brown dye bath of oak bark beside a burning fire ringed with stones, a pale web lying in folds in the water, long grass and flowers round it. Cropped from a view in play. Nobody is in the picture."
+        },
+        {
+          "file": "72638cdc92f67da9.jpg",
+          "width": 1450,
+          "height": 1080,
+          "alt": "A second tub holding a purple dye bath of elderberries beside a burning fire, a pale web lying in folds in it, another tub behind in the grass. Cropped from a view in play. Nobody is in the picture.",
+          "title": "Wool to cloth: fulling, the tenter and the dye bath",
+          "caption": "A second tub holding a purple dye bath of elderberries beside a burning fire, a pale web lying in folds in it, another tub behind in the grass. Cropped from a view in play. Nobody is in the picture."
+        },
+        {
+          "file": "5a996337878f5621.jpg",
+          "width": 796,
+          "height": 940,
+          "alt": "A web dyed dark brown with oak bark to its deepest shade, dry and stretched on a tenter frame of round poles on bare sandy ground in town, houses behind; the pale strip at its left edge is an undyed web on another frame behind it. Cropped from a view in play. Nobody is in the picture.",
+          "title": "Wool to cloth: fulling, the tenter and the dye bath",
+          "caption": "A web dyed dark brown with oak bark to its deepest shade, dry and stretched on a tenter frame of round poles on bare sandy ground in town, houses behind; the pale strip at its left edge is an undyed web on another frame behind it. Cropped from a view in play. Nobody is in the picture."
         }
       ]
     },
