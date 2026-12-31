@@ -1,5 +1,5 @@
 {
-  "revision": "dfe28f3ae03e16415a5bcc9c37e2f708cc0495eb",
+  "revision": "cb49a8584a75ff04c438a18f419e90009591270f",
   "days": [
     {
       "date": "2026-12-31",
@@ -7,9 +7,38 @@
         {
           "title": "The whole flock seen",
           "text": "Walk out to a town's common and the whole flock is there. The sheep too far off to move on their own, past those near enough to graze and walk, now stand in their own models with lambs among the ewes, where before they were grey shapes or not drawn at all. So far it is seen on one test island; the far sheep stand still in one pose and never lie down, and the ground under the flock is drawn as a ploughed field, not cropped grass."
+        },
+        {
+          "title": "A fly on the stream, an eel basket, and a trout salted down",
+          "text": "A fly rod now fishes running water: the fly drifts on the stream's own current, and the line has to be mended so the fly drifts clean before a trout will take it. A wicker eel basket can be set in a stream with its mouth facing up or down the current and raised at dawn; in our test a basket facing upstream held two eels and one facing downstream held only debris. A trout can be laid on a wooden board and dressed with a knife, stroke by stroke, then laid down in brine with salt in a tight tub. So far it is played on one test island below one weir; drawing the salted fish back out was not played, a single fish is too small for the market stall to buy yet, and the river bed below the weir is sometimes drawn dry while it still holds water."
         }
       ],
-      "pictures": []
+      "pictures": [
+        {
+          "file": "f34348019df8092c.jpg",
+          "width": 952,
+          "height": 1080,
+          "alt": "A fly rod held over a green woodland stream in light rain, its line bowed down to the water and rings spreading where the fly landed. We lent the rod by command. Nobody is in the picture.",
+          "title": "Fly fishing below the mill",
+          "caption": "A fly rod held over a green woodland stream in light rain, its line bowed down to the water and rings spreading where the fly landed. We lent the rod by command. Nobody is in the picture."
+        },
+        {
+          "file": "a2e75b76212cf430.jpg",
+          "width": 1600,
+          "height": 485,
+          "alt": "A brown trout just landed on the fly, held up over the green water it was caught in, the rod beside it. Nobody is in the picture.",
+          "title": "Fly fishing below the mill",
+          "caption": "A brown trout just landed on the fly, held up over the green water it was caught in, the rod beside it. Nobody is in the picture."
+        },
+        {
+          "file": "f385969c602acca3.jpg",
+          "width": 1080,
+          "height": 468,
+          "alt": "An eel held up over the wicker basket it was raised in, early in the morning, the basket's cord running off to the right. We lent the basket and set the clock by command. Nobody is in the picture.",
+          "title": "An eel basket in the channel",
+          "caption": "An eel held up over the wicker basket it was raised in, early in the morning, the basket's cord running off to the right. We lent the basket and set the clock by command. Nobody is in the picture."
+        }
+      ]
     },
     {
       "date": "2026-12-30",
