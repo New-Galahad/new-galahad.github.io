@@ -1374,6 +1374,9 @@
   <url>
     <loc>https://newgalahad.com/devlog/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/elowens-first-spark.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/roof-hammer.webp</image:loc>
     </image:image>
     <image:image>
@@ -1546,6 +1549,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://newgalahad.com/devlog/the-arcane-physician/</loc>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/elowens-first-spark.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newgalahad.com/</loc>
     <image:image>
       <image:loc>https://newgalahad.com/assets/highlands.webp</image:loc>
@@ -1562,6 +1571,9 @@
     <image:image>
       <image:loc>https://newgalahad.com/assets/covers/unsettled.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/covers/the-arcane-physician.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://newgalahad.com/games/</loc>
@@ -1576,6 +1588,9 @@
     </image:image>
     <image:image>
       <image:loc>https://newgalahad.com/assets/covers/unsettled.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/covers/the-arcane-physician.webp</image:loc>
     </image:image>
   </url>
   <url>

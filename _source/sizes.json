@@ -462,5 +462,21 @@
     "images": {
       "780": "/assets/sizes/9b47f8418bea01-780.webp"
     }
+  },
+  "/assets/covers/the-arcane-physician.webp": {
+    "width": 1200,
+    "height": 630,
+    "digest": "50fbcdaf1c7e0d8fa2fdd0ec9a2c3f2cca002bd67833c354fe1914fdfd8af76b",
+    "images": {
+      "760": "/assets/sizes/50fbcdaf1c7e0d-760.webp"
+    }
+  },
+  "/assets/devlog/elowens-first-spark.webp": {
+    "width": 1672,
+    "height": 941,
+    "digest": "eb8b514c4e2161e99ee511491d51ea7b075a5f880de439b85eb07b522e29d35d",
+    "images": {
+      "780": "/assets/sizes/eb8b514c4e2161-780.webp"
+    }
   }
 }

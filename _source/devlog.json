@@ -5,9 +5,24 @@
     "unsettled": "Unsettled",
     "broken-symmetry": "Broken Symmetry",
     "we-live-on-the-roof": "We Live on the Roof",
-    "moonrise-diner": "Moonrise Diner"
+    "moonrise-diner": "Moonrise Diner",
+    "the-arcane-physician": "The Arcane Physician"
   },
   "entries": [
+    {
+      "image": "/assets/devlog/elowens-first-spark.webp",
+      "alt": "Elowen watches a golden spark branch into fine threads under a brass lens held above her forearm.",
+      "caption": "Concept art for The Arcane Physician.",
+      "game": "the-arcane-physician",
+      "id": "elowens-first-spark",
+      "date": "2026-12-31",
+      "kind": "Design",
+      "title": "Elowen’s first spark",
+      "body": [
+        "Elowen Ashford, an apprentice baker, rests her arm on a velvet cushion. You turn the brass wheel on your lens. A fine gold thread comes into focus beneath her skin.",
+        "We’re designing the moment she spots it too. Her eyes follow the light, her eyebrows lift, and for a second you’re both looking at the same tiny spark. Finding it is only the beginning of her care."
+      ]
+    },
     {
       "image": "/assets/devlog/roof-hammer.webp",
       "alt": "A black and gold sledgehammer by the concierge desk, a glowing hotel lamp and the cracked pink spa wall across the tiled floor.",

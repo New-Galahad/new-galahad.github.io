@@ -202,7 +202,7 @@ def build(check=False):
     cards = {}
     for game in games:
         slug = game["source"].name
-        cards[slug] = dict(**game, cover=game["art"] + "/cover.jpg",
+        cards[slug] = dict(**game, cover=game["art"] + "/cover.jpg", cover_caption="",
                            destination=game["base"] + "/", cta="View game",
                            extra_link=f'<a href="/devlog/{slug}/">Devlog {ICONS["right"]}</a>')
     if set(previews) != set(titles) - {g["source"].name for g in games}:
@@ -212,7 +212,9 @@ def build(check=False):
                   if (ROOT / "assets/covers" / f"{slug}.{ext}").is_file()]
         if len(covers) != 1:
             raise ValueError("Expected exactly one cover for " + slug)
+        caption = escape(info.get("caption", ""))
         cards[slug] = dict(name=escape(titles[slug]), description=escape(info["description"]),
+                           cover_caption=f'<div class="byline"><span>{caption}</span></div>' if caption else "",
                            cover=covers[0], cover_alt=escape(info["alt"]), destination=journal.target(slug),
                            status=platforms.status(listings[slug], titles[slug]), cta="Read devlog", extra_link="")
     def catalog(heading):
@@ -223,7 +225,7 @@ def build(check=False):
     render_page("/", f"{STUDIO} · Independent game studio",
          "Discover independent games from New Galahad Studios. Restore a desert, build a village or haunt a house. Watch gameplay and follow development.",
          render("home.html", catalog=catalog("h3")))
-    render_page("/games/", f"Our games · {STUDIO}", "Explore Make the Desert Green, Broken Symmetry, Fill the Grand Canyon and Unsettled. See gameplay, development notes and planned platforms.",
+    render_page("/games/", f"Our games · {STUDIO}", "Explore Make the Desert Green, Broken Symmetry, Fill the Grand Canyon, Unsettled and The Arcane Physician. See gameplay, development notes and planned platforms.",
          '<section class="wrap collection"><h1 class="heading-rule">Our games</h1>'+catalog('h2')+'</section>')
     roblox_collection(cards, listings, titles, entries, render_page)
     render_page("/support/", f"Player support · {STUDIO}", "Find help for New Galahad Studios games, including controls, accessibility, local saves and co-op. Contact the studio to report a problem.",
