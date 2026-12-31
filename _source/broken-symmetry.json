@@ -1,5 +1,5 @@
 {
-  "revision": "0e369fd543c0b1e2a55ca474a39e646a248630e0",
+  "revision": "9da9a2883a4a095c83131087116c99c6373bddbb",
   "days": [
     {
       "date": "2026-12-31",
@@ -31,9 +31,37 @@
         {
           "title": "A tan yard by the river, and a hide scraped on both sides",
           "text": "Walk downstream of the mill and you find a tan yard: three pits dug in a row in the river bank, away from the houses and wells, with a fleshing beam at the end. One household of the town now works as its tanner, buying the hunter's hides and moving them from pit to pit over a few days until they come out as leather. On your own beam a hide is now scraped on both sides: first the flesh side, then it is turned over and the hair scraped off down to the pale grain. So far it is seen on one test island: the hides under the dark liquor do not show yet, the tanner stands by the beam rather than working it, and its leather sold on to the linen armourer was seen only in the books."
+        },
+        {
+          "title": "Tan pits full of liquor",
+          "text": "Walk up to the town's tan yard and its pits now hold their bark liquor right to the sides of the hole, matte and brown, with the hides soaking in it showing paler. Before, each pit showed a small blue disc floating partway down the hole. Under the fleshing beam, the flesh and fat scraped off a hide lie in a small heap. So far it is seen on one test island: the colour step from pit to pit is slight in the wide view, plants still grow up through the liquor and its edge is rough where a bank is low, and the heap goes when the hide comes off the beam."
         }
       ],
       "pictures": [
+        {
+          "file": "aaebc527e31b050c.jpg",
+          "width": 1820,
+          "height": 750,
+          "alt": "Three tan pits dug in a row in a bank, each filled to its sides with matte brown liquor with paler hide shapes lying in it, ferns growing up through the right pit, the fleshing beam's end at the right edge. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The tan yard",
+          "caption": "Three tan pits dug in a row in a bank, each filled to its sides with matte brown liquor with paler hide shapes lying in it, ferns growing up through the right pit, the fleshing beam's end at the right edge. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "b6b84dd457a82e35.jpg",
+          "width": 1820,
+          "height": 750,
+          "alt": "The same view as the pits were drawn before: a small blue-black disc low in each hole. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The tan yard",
+          "caption": "The same view as the pits were drawn before: a small blue-black disc low in each hole. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "0e4c0f5e1753e14f.jpg",
+          "width": 1370,
+          "height": 1080,
+          "alt": "A hide over the fleshing beam, part scraped, with a small pale and pink heap of scrapings on the ground under it. Cropped from a tester's camera view. Nobody is in the picture.",
+          "title": "The tan yard",
+          "caption": "A hide over the fleshing beam, part scraped, with a small pale and pink heap of scrapings on the ground under it. Cropped from a tester's camera view. Nobody is in the picture."
+        },
         {
           "file": "db530077f0da1e47.jpg",
           "width": 1710,
