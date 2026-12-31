@@ -1,5 +1,5 @@
 {
-  "revision": "9da9a2883a4a095c83131087116c99c6373bddbb",
+  "revision": "56aa74682a55468c5cd5df4bc978f212ba7ea073",
   "days": [
     {
       "date": "2026-12-31",
@@ -35,9 +35,45 @@
         {
           "title": "Tan pits full of liquor",
           "text": "Walk up to the town's tan yard and its pits now hold their bark liquor right to the sides of the hole, matte and brown, with the hides soaking in it showing paler. Before, each pit showed a small blue disc floating partway down the hole. Under the fleshing beam, the flesh and fat scraped off a hide lie in a small heap. So far it is seen on one test island: the colour step from pit to pit is slight in the wide view, plants still grow up through the liquor and its edge is rough where a bank is low, and the heap goes when the hide comes off the beam."
+        },
+        {
+          "title": "The fuller's tub and the dye baths at work",
+          "text": "Tread a web of wool in a fuller's tub and the water now turns from clear to grey as you go, with a band of grey scum against the staves; before, it stayed one flat dark colour. Dye baths steam while a fire burns beside them, and a wet web stretched on its frame drips onto a dark wet patch of ground until it dries. So far it is seen on one test island: there is no splash as you tread yet, dyed cloth is not at market yet, and the drips are small specks at a distance."
         }
       ],
       "pictures": [
+        {
+          "file": "99f79cc10ca5ebaa.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "A fuller's tub half trodden: grey water with a band of grey scum against the staves and pale lumps on it, the web's thick folds in the middle, a fence behind. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fuller's and dyer's yard at work",
+          "caption": "A fuller's tub half trodden: grey water with a band of grey scum against the staves and pale lumps on it, the web's thick folds in the middle, a fence behind. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "e3d1202c6d59f4ae.jpg",
+          "width": 1200,
+          "height": 800,
+          "alt": "The same view as the tub was drawn before: flat dark water and thinner folds. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The fuller's and dyer's yard at work",
+          "caption": "The same view as the tub was drawn before: flat dark water and thinner folds. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "185c2dd386e71804.jpg",
+          "width": 1860,
+          "height": 1040,
+          "alt": "Two dye baths steaming beside a lit fire in long grass, the nearer one purple, a tenter frame at the top right. Cropped from a tester's camera view. Nobody is in the picture.",
+          "title": "The fuller's and dyer's yard at work",
+          "caption": "Two dye baths steaming beside a lit fire in long grass, the nearer one purple, a tenter frame at the top right. Cropped from a tester's camera view. Nobody is in the picture."
+        },
+        {
+          "file": "05a36d871d70ed24.jpg",
+          "width": 1400,
+          "height": 720,
+          "alt": "The foot of a wet web on its frame, small drips falling from it onto a dark wet patch of ground, a tub beside the frame. Cropped from a tester's camera view. Nobody is in the picture.",
+          "title": "The fuller's and dyer's yard at work",
+          "caption": "The foot of a wet web on its frame, small drips falling from it onto a dark wet patch of ground, a tub beside the frame. Cropped from a tester's camera view. Nobody is in the picture."
+        },
         {
           "file": "aaebc527e31b050c.jpg",
           "width": 1820,
