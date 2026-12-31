@@ -1,5 +1,5 @@
 {
-  "revision": "70f1fcecc4e5080ef16c11141da73d3aed0b138c",
+  "revision": "78928f9abfb23cc79beb0f667983ae4efc86fa63",
   "days": [
     {
       "date": "2026-12-31",
@@ -23,9 +23,37 @@
         {
           "title": "Gorges below the waterfalls, backwaters, and where the fly lands",
           "text": "Walk up a creek below a smaller waterfall and the banks close in to a rock gorge, the fall standing taller at its head over its pool. With a fly rod, the water under the fly now matters: a white riffle gives small trout readily, and the deep pool below it holds the big ones, a 1100 g brown trout on the test river. Beside a few rivers, a still backwater now lies where an old bend was cut off, still open to the river at its lower end. So far it is seen on one test island: the last few steps below a gorge's pool cannot be climbed yet and their water looks like flat pale sheets, backwaters are rare on the default island and their water stands a little above the river where they meet, and a walk all the way from a waterfall down to an oxbow lake was not finished."
+        },
+        {
+          "title": "The road between two settlements, its middle cropped short",
+          "text": "The cart road between two settlements now reads as a way people and carts use every day: the grass down its middle between the wheel lines is cropped low and the grass along its edges trodden shorter, where before tall grass stood in a ridge down the middle and in walls at both edges. After rain the road goes dark and water stands in its wheel line. So far it is seen on one test island: the road's wear does not yet come from the traffic that really uses it, it has no side ditches, and the very edge of the verge still stands taller than the middle."
         }
       ],
       "pictures": [
+        {
+          "file": "19827b18027ea3f1.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A cart track through woodland, the grass down its middle cropped low between the wheel lines and the verges shorter. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The road between towns",
+          "caption": "A cart track through woodland, the grass down its middle cropped low between the wheel lines and the verges shorter. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "0b61aa847d159f8d.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same view as the road was drawn before: tall grass in a ridge down the middle and standing in walls at both edges. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The road between towns",
+          "caption": "The same view as the road was drawn before: tall grass in a ridge down the middle and standing in walls at both edges. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "53f4deb1ad79bf4e.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The road under a grey sky after rain, its earth dark and wet, small puddles standing in a line down one wheel track. From a player's view with the interface hidden. Nobody is in the picture.",
+          "title": "The road between towns",
+          "caption": "The road under a grey sky after rain, its earth dark and wet, small puddles standing in a line down one wheel track. From a player's view with the interface hidden. Nobody is in the picture."
+        },
         {
           "file": "c9027cf13973d691.jpg",
           "width": 1920,
