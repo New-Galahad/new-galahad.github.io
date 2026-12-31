@@ -1,5 +1,5 @@
 {
-  "revision": "e40d6cd5b47b31a912021a161d809b5b0e97947e",
+  "revision": "d9e9bdce9b31c534778e2c2cca48cd2b9dab2bd4",
   "days": [
     {
       "date": "2026-12-30",
@@ -59,9 +59,21 @@
         {
           "title": "The chandler's yard in its stages",
           "text": "Walk past the town chandler at work and its yard now shows the day's candles hung to set on a rack of four rods, some fuller than others, with bare wicks on the nearest rod waiting for their first dip. We saw it on one test town in spring, setting the clock and weather by command. Only the tallow days were seen in play; the gold wax candles were not, and the stages on the rack still read close to one another."
+        },
+        {
+          "title": "Riffles that break white",
+          "text": "Where a woodland brook runs shallow over its stones, the water now breaks white across its width in torn patches, not only round the stones. Just beyond, the deeper pool stays dark and glassy, under a steep bank on one side with a pale sandy bank on the other. So far it is seen on one brook of one test island, and close up the patches can look a little blobby."
         }
       ],
       "pictures": [
+        {
+          "file": "9ebb9d6776b5e239.jpg",
+          "width": 1440,
+          "height": 864,
+          "alt": "A woodland brook breaking white over a shallow riffle of stones, with a dark, glassy pool beyond, a pale sandy bank on one side and a steep cut bank on the other. Taken with a tester's camera; the small white dot is the game's crosshair. Nobody is in the picture.",
+          "title": "Riffles that break white",
+          "caption": "A woodland brook breaking white over a shallow riffle of stones, with a dark, glassy pool beyond, a pale sandy bank on one side and a steep cut bank on the other. Taken with a tester's camera; the small white dot is the game's crosshair. Nobody is in the picture."
+        },
         {
           "file": "a7b2ba441c12fe2c.jpg",
           "width": 850,
