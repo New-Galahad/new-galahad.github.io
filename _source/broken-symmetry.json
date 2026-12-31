@@ -1,5 +1,5 @@
 {
-  "revision": "56aa74682a55468c5cd5df4bc978f212ba7ea073",
+  "revision": "24835dfdf350f33c0f601d53b395b6f8a1901120",
   "days": [
     {
       "date": "2026-12-31",
@@ -39,6 +39,10 @@
         {
           "title": "The fuller's tub and the dye baths at work",
           "text": "Tread a web of wool in a fuller's tub and the water now turns from clear to grey as you go, with a band of grey scum against the staves; before, it stayed one flat dark colour. Dye baths steam while a fire burns beside them, and a wet web stretched on its frame drips onto a dark wet patch of ground until it dries. So far it is seen on one test island: there is no splash as you tread yet, dyed cloth is not at market yet, and the drips are small specks at a distance."
+        },
+        {
+          "title": "Fishing on the shore at low water",
+          "text": "At low water the lower shore now lies bare, scattered with rounded stones; lift one and a shore crab may be under it, or pull a handful of mussels off it. Hold a dip hoop under the shallow sea as a shoal of sprat swims over the rim and lift it with a handful in the bag. Stake a net panel across the bare shore and grey mullet swim into its mesh on the flood, hauled in at the next ebb; a fresh fish can then be roasted on a stick over a fire and eaten. So far it is seen on one test island: crabs and mussels have no use yet, and the fish on the stick is small and hard to see."
         }
       ],
       "pictures": [
@@ -233,6 +237,22 @@
           "alt": "A ewe just clipped by hand, its back smooth, beside a woolly ewe and lambs still in their fleece. We lent the shears by command. Nobody is in the picture.",
           "title": "The common and the shepherd",
           "caption": "A ewe just clipped by hand, its back smooth, beside a woolly ewe and lambs still in their fleece. We lent the shears by command. Nobody is in the picture."
+        },
+        {
+          "file": "435af22f4958cb34.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The lower shore bare at low water: rounded grey stones on rippled sand, small mussels on some of them, one stone dark and wet, the sea far off. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Fishing on the shore at low water",
+          "caption": "The lower shore bare at low water: rounded grey stones on rippled sand, small mussels on some of them, one stone dark and wet, the sea far off. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "69249a848e8b62b9.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A dip hoop held under clear shallow water over a sandy floor, its rim and bag among a small shoal of sprat. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Fishing on the shore at low water",
+          "caption": "A dip hoop held under clear shallow water over a sandy floor, its rim and bag among a small shoal of sprat. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
