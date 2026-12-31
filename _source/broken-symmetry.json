@@ -1,6 +1,16 @@
 {
-  "revision": "d9e9bdce9b31c534778e2c2cca48cd2b9dab2bd4",
+  "revision": "dfe28f3ae03e16415a5bcc9c37e2f708cc0495eb",
   "days": [
+    {
+      "date": "2026-12-31",
+      "notes": [
+        {
+          "title": "The whole flock seen",
+          "text": "Walk out to a town's common and the whole flock is there. The sheep too far off to move on their own, past those near enough to graze and walk, now stand in their own models with lambs among the ewes, where before they were grey shapes or not drawn at all. So far it is seen on one test island; the far sheep stand still in one pose and never lie down, and the ground under the flock is drawn as a ploughed field, not cropped grass."
+        }
+      ],
+      "pictures": []
+    },
     {
       "date": "2026-12-30",
       "notes": [
@@ -66,6 +76,22 @@
         }
       ],
       "pictures": [
+        {
+          "file": "2a3221c0c0f6a965.jpg",
+          "width": 768,
+          "height": 432,
+          "alt": "Shorn ewes and their lambs grazing at a wood's edge, the sheep further back in their own models. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The whole flock seen",
+          "caption": "Shorn ewes and their lambs grazing at a wood's edge, the sheep further back in their own models. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "6436e7f6c8905d75.jpg",
+          "width": 768,
+          "height": 432,
+          "alt": "The same view drawn the old way, a few seconds apart: the sheep further back are grey shapes. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The whole flock seen",
+          "caption": "The same view drawn the old way, a few seconds apart: the sheep further back are grey shapes. Taken with a tester's camera. Nobody is in the picture."
+        },
         {
           "file": "9ebb9d6776b5e239.jpg",
           "width": 1440,
