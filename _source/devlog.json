@@ -10,6 +10,22 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/unsettled-mirror.jpg",
+      "alt": "Odile stands with their back to us in a dark bedroom, in a teal jumper, yellow shawl and purple skirt, looking into a tall mirror. A pale green light glows beside their reflection.",
+      "caption": "Odile at the mirror. The green light is you.",
+      "game": "unsettled",
+      "id": "second-family-close-up",
+      "date": "2026-12-31",
+      "kind": "In development",
+      "title": "The second family can take a closer look",
+      "body": [
+        "Last time we said the second family looked flat beside the first. Robin, Odile and Rook, the hunter who comes to help them, have now been remade too, with faces and movements of their own.",
+        "You can get right behind Odile while they look into the mirror. Then they notice there’s a light in there with them.",
+        "Stopping time is more use than it was. When you’re looking at the whole house, you can stop everything, give each of your ghosts something to do, and start time again. They set off together.",
+        "It still gets messy when several people crowd into one room. Their names and fear bars pile up over the very faces we’ve just remade, so that needs work."
+      ]
+    },
+    {
       "image": "/assets/devlog/elowens-first-spark.webp",
       "alt": "Elowen watches a golden spark branch into fine threads under a brass lens held above her forearm.",
       "caption": "Concept art for The Arcane Physician.",
