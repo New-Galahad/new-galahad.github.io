@@ -1,5 +1,5 @@
 {
-  "revision": "78928f9abfb23cc79beb0f667983ae4efc86fa63",
+  "revision": "0e369fd543c0b1e2a55ca474a39e646a248630e0",
   "days": [
     {
       "date": "2026-12-31",
@@ -27,9 +27,29 @@
         {
           "title": "The road between two settlements, its middle cropped short",
           "text": "The cart road between two settlements now reads as a way people and carts use every day: the grass down its middle between the wheel lines is cropped low and the grass along its edges trodden shorter, where before tall grass stood in a ridge down the middle and in walls at both edges. After rain the road goes dark and water stands in its wheel line. So far it is seen on one test island: the road's wear does not yet come from the traffic that really uses it, it has no side ditches, and the very edge of the verge still stands taller than the middle."
+        },
+        {
+          "title": "A tan yard by the river, and a hide scraped on both sides",
+          "text": "Walk downstream of the mill and you find a tan yard: three pits dug in a row in the river bank, away from the houses and wells, with a fleshing beam at the end. One household of the town now works as its tanner, buying the hunter's hides and moving them from pit to pit over a few days until they come out as leather. On your own beam a hide is now scraped on both sides: first the flesh side, then it is turned over and the hair scraped off down to the pale grain. So far it is seen on one test island: the hides under the dark liquor do not show yet, the tanner stands by the beam rather than working it, and its leather sold on to the linen armourer was seen only in the books."
         }
       ],
       "pictures": [
+        {
+          "file": "db530077f0da1e47.jpg",
+          "width": 1710,
+          "height": 780,
+          "alt": "Three tan pits dug in a row in a river bank, dark liquor in each, the spoil banked in front and the fleshing beam at the right edge with a hide over it. Taken with a tester's camera. Nobody is in the picture.",
+          "title": "The tanner and the leather worker",
+          "caption": "Three tan pits dug in a row in a river bank, dark liquor in each, the spoil banked in front and the fleshing beam at the right edge with a hide over it. Taken with a tester's camera. Nobody is in the picture."
+        },
+        {
+          "file": "5907b8806c45e2f2.jpg",
+          "width": 1740,
+          "height": 530,
+          "alt": "A hide over the fleshing beam, turned hair side up: pale where it is scraped clean, a brown band where the hair is still on, the river behind. Cropped from a player's view. Nobody is in the picture.",
+          "title": "The tanner and the leather worker",
+          "caption": "A hide over the fleshing beam, turned hair side up: pale where it is scraped clean, a brown band where the hair is still on, the river behind. Cropped from a player's view. Nobody is in the picture."
+        },
         {
           "file": "19827b18027ea3f1.jpg",
           "width": 1600,
