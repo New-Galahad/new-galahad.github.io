@@ -1,5 +1,5 @@
 {
-  "revision": "d1edd3397cdf6155aebcabaeb7b35d2b530231f4",
+  "revision": "af04279b000477ce70b0ec7e76088f6a8f511f5d",
   "days": [
     {
       "date": "2027-01-01",
@@ -27,6 +27,10 @@
         {
           "title": "Rivers that reach the sea",
           "text": "Where a river meets the sea, the last stretch of its valley is now drowned: a flat floor of reeds and mud between wooded slopes, the river winding across it to the beach, and at its top the water tumbling down a short steep step where the tide stops. Where a sunk creek comes back up in limestone country it now most often rises into a small pool you can wade into and drink from, and the shallow stream on a limestone cave's floor is real water to splash through and drink. So far it is seen on one test island, where these valleys are short, and the cascade at a valley's head cannot yet be climbed."
+        },
+        {
+          "title": "Fish that look like fish, the eel tub and the board true",
+          "text": "Lay a trout on your board by day and it is no longer a pale metal spindle with a chrome snout: its skin is matt and pale tan, darker along the back, with dark spots in pale rings and a few red ones. A tub standing by the water no longer has nettles growing up through it, and its water is clear enough to see the tub's floor. The board you dress fish on shows its grain and no nettles grow through it, a tied fly is drawn at its real size, a fire's ring of stones is no longer buried in nettles, a lime pit's dug sides are bare earth instead of a pale fog over grass, and fish in the pot go from wet to matt as they cook. So far it is seen on one test island, by day in clear weather; eels swimming in a tub have not been seen yet with their new skin, and the lime on a pit's steepest wall still looks like splashes."
         }
       ],
       "pictures": [
@@ -117,6 +121,86 @@
           "alt": "A narrow white creek running down a steep grassy slope between moss-covered white boulders, toward a flat green shore, a strip of woods, a sandy beach and the calm sea beyond. The top part of a larger frame; the screen's overlays are hidden. Nobody is in the picture.",
           "title": "Rivers that reach the sea",
           "caption": "A narrow white creek running down a steep grassy slope between moss-covered white boulders, toward a flat green shore, a strip of woods, a sandy beach and the calm sea beyond. The top part of a larger frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ec2129d83377050f.jpg",
+          "width": 1580,
+          "height": 1080,
+          "alt": "A trout lying on a wooden dressing board, its skin matt and pale tan, darker along its back, with dark spots ringed in pale and a few red spots; a small blocky red heap beside it and nettle stems coming up through the planks. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Fish that look like fish",
+          "caption": "A trout lying on a wooden dressing board, its skin matt and pale tan, darker along its back, with dark spots ringed in pale and a few red spots; a small blocky red heap beside it and nettle stems coming up through the planks. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "3ae53ac2ff82e70b.jpg",
+          "width": 1580,
+          "height": 1080,
+          "alt": "The same view drawn the old way, a moment apart: the trout is a pale cream spindle with a silver, metal-looking snout and no spots. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Fish that look like fish",
+          "caption": "The same view drawn the old way, a moment apart: the trout is a pale cream spindle with a silver, metal-looking snout and no spots. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "671abc1a0c7fedea.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A wooden tub bound with hoops standing on bare earth, its water clear enough to see the tub's floor, one bright glint of the sun on it; grass, moss, reeds and a mossy boulder around it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The eel tub true",
+          "caption": "A wooden tub bound with hoops standing on bare earth, its water clear enough to see the tub's floor, one bright glint of the sun on it; grass, moss, reeds and a mossy boulder around it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "3650d1e68d822319.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same view drawn the old way, a moment apart: nettles grow up through the tub and in front of it, and its water is a flat slate-grey disc. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The eel tub true",
+          "caption": "The same view drawn the old way, a moment apart: nettles grow up through the tub and in front of it, and its water is a flat slate-grey disc. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "f0776044718a7856.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A tied fishing fly, small as a real one, lying on the planks of a dressing board with the wood's fine grain showing; nettle stems at the upper left. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The board and the fly true",
+          "caption": "A tied fishing fly, small as a real one, lying on the planks of a dressing board with the wood's fine grain showing; nettle stems at the upper left. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "32aa319ea81c5385.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same view drawn the old way, a moment apart: the planks are a flat peach colour with no grain, and the fly is drawn several times too large. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The board and the fly true",
+          "caption": "The same view drawn the old way, a moment apart: the planks are a flat peach colour with no grain, and the fly is drawn several times too large. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "77863788a2eab261.jpg",
+          "width": 1560,
+          "height": 1080,
+          "alt": "An empty dressing board of pale grained planks lying on bare earth and moss, nothing growing up through it, nettles and reeds further back. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Bare ground under the board",
+          "caption": "An empty dressing board of pale grained planks lying on bare earth and moss, nothing growing up through it, nettles and reeds further back. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "26863cb6b071e99b.jpg",
+          "width": 1560,
+          "height": 1080,
+          "alt": "The same view drawn the old way, a moment apart: nettle stems grow up through the board's planks. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Bare ground under the board",
+          "caption": "The same view drawn the old way, a moment apart: nettle stems grow up through the board's planks. The right part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "c1f975e11b31ec8b.jpg",
+          "width": 1600,
+          "height": 1041,
+          "alt": "A square pit dug into grassy ground, its sloping sides bare brown earth with pale patches of lime on them that look like splashes, a pale grey liquor with white lumps in it filling its floor. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Lime stain on a pit's steep sides",
+          "caption": "A square pit dug into grassy ground, its sloping sides bare brown earth with pale patches of lime on them that look like splashes, a pale grey liquor with white lumps in it filling its floor. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "8151331f167addfd.jpg",
+          "width": 1600,
+          "height": 1041,
+          "alt": "The same view drawn the old way, a moment apart: a pale foggy haze lies over grass on the pit's sides. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Lime stain on a pit's steep sides",
+          "caption": "The same view drawn the old way, a moment apart: a pale foggy haze lies over grass on the pit's sides. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
