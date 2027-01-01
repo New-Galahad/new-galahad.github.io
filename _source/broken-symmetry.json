@@ -1,5 +1,5 @@
 {
-  "revision": "77664e7353a246df9ab49e4cd28da9c750f1a376",
+  "revision": "19807e89ce1422b2a9c2457e90977bba88ec495f",
   "days": [
     {
       "date": "2026-12-31",
@@ -67,6 +67,10 @@
         {
           "title": "A woodward who fells oaks for their bark",
           "text": "Walk into the woods outside the village and you may find a felled oak lying where it fell, peeled of its bark so the pale wood shows. One household now works as the town's woodward: it fells a real oak from the forest, peels it in spring and early summer, and sells the bark to the tanner, whose hides now go first into a lime pit filled from the masons' yard. The woodward does not swing an axe yet; it stands by its stem. So far it is seen on one test island: its stems are carted off rather than sold to the town's builders, and the lime pit is not shown, as its close look was only mended after the pictures were taken."
+        },
+        {
+          "title": "A fold of hurdles, a crook and a stray",
+          "text": "Walk out by the town's farmsteads and a flock with no fenced pen now has a fold of woven hazel hurdles, its gate facing the common; lift a hurdle onto your shoulder with E and stake it again where you like, or back into the gap. The town's shepherd now carries a hazel crook out with the flock. Now and then a sheep wanders off the common: walk round behind it and it walks away from you, so you can steer it home. So far it is seen on one test island: the picture shows the empty fold by day, a hurdle on your shoulder is not drawn for others, and sheep walking into the fold at dusk have not been seen yet."
         }
       ],
       "pictures": [
@@ -365,6 +369,14 @@
           "alt": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Lakes that live",
           "caption": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "01f3eec3e68fcb56.jpg",
+          "width": 1920,
+          "height": 960,
+          "alt": "An empty fold of woven hazel hurdles standing in tall grass, the panels staked upright with a gap at one corner, bare ground in front and tree trunks in the wood behind. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The shepherd's year",
+          "caption": "An empty fold of woven hazel hurdles standing in tall grass, the panels staked upright with a gap at one corner, bare ground in front and tree trunks in the wood behind. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
