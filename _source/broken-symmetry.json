@@ -1,6 +1,33 @@
 {
-  "revision": "57acc26545e0735ba0c323596c981de15864fa76",
+  "revision": "3eb633599f8a17ce97f7bf8b6b46b303a8cbf3ce",
   "days": [
+    {
+      "date": "2027-01-01",
+      "notes": [
+        {
+          "title": "Wet shingle and milk of lime",
+          "text": "Walk down to a lake and the shingle is dark and wet along the water; where the wind blows toward that shore over open water a small wash runs up the stones and drains back every few seconds, with a thin line of foam at its front. A sheltered shore stays wet and still. In the tan yard the lime pit is no longer a flat white board: its milk is mottled, and white lumps of lime putty float in it, each in a wet grey ring. So far it is seen on one test island in a breeze; a gale is not tried, and at a few corners the lime pit's liquor still shows a pale edge past its bank."
+        }
+      ],
+      "pictures": [
+        {
+          "file": "88c43971aea558ea.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Three eels swimming round in a wooden tub of water, their dark backs awash. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "An eel tub",
+          "caption": "Three eels swimming round in a wooden tub of water, their dark backs awash. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "a7502f1da7fefc18.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Dark wet shingle along the edge of a calm lake, with a few thin flecks of white foam where the water meets the stones; dry shingle with fallen leaves and pebbles behind, a wooded far shore across the water under a cloudy sky, a few birds on and over the water. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Wet lake shores",
+          "caption": "Dark wet shingle along the edge of a calm lake, with a few thin flecks of white foam where the water meets the stones; dry shingle with fallen leaves and pebbles behind, a wooded far shore across the water under a cloudy sky, a few birds on and over the water. The screen's overlays are hidden. Nobody is in the picture."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "notes": [
