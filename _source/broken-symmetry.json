@@ -1,5 +1,5 @@
 {
-  "revision": "3eb633599f8a17ce97f7bf8b6b46b303a8cbf3ce",
+  "revision": "4b53c4c6e3948e2b866e0bb05e7663bb57b3f40c",
   "days": [
     {
       "date": "2027-01-01",
@@ -7,6 +7,10 @@
         {
           "title": "Wet shingle and milk of lime",
           "text": "Walk down to a lake and the shingle is dark and wet along the water; where the wind blows toward that shore over open water a small wash runs up the stones and drains back every few seconds, with a thin line of foam at its front. A sheltered shore stays wet and still. In the tan yard the lime pit is no longer a flat white board: its milk is mottled, and white lumps of lime putty float in it, each in a wet grey ring. So far it is seen on one test island in a breeze; a gale is not tried, and at a few corners the lime pit's liquor still shows a pale edge past its bank."
+        },
+        {
+          "title": "White water down the chute",
+          "text": "Stand below a high waterfall and the steep chute now runs white from its lip to the pool in one sheet, where it used to break into blocks at every step. In the tan yard a pit's liquor now fades into its earth bank at the corners instead of standing over it with a hard pale edge, and at dusk the sea round your feet no longer holds a pale rectangle of sky. So far it is seen on one test island in clear weather; the chute's sides and the pool's edge still end in straight lines in places."
         }
       ],
       "pictures": [
@@ -25,6 +29,14 @@
           "alt": "Dark wet shingle along the edge of a calm lake, with a few thin flecks of white foam where the water meets the stones; dry shingle with fallen leaves and pebbles behind, a wooded far shore across the water under a cloudy sky, a few birds on and over the water. The screen's overlays are hidden. Nobody is in the picture.",
           "title": "Wet lake shores",
           "caption": "Dark wet shingle along the edge of a calm lake, with a few thin flecks of white foam where the water meets the stones; dry shingle with fallen leaves and pebbles behind, a wooded far shore across the water under a cloudy sky, a few birds on and over the water. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "a4d3cc2c63178a38.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "White froth down steep chutes",
+          "caption": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture."
         }
       ]
     },
