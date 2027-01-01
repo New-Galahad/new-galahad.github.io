@@ -1,5 +1,5 @@
 {
-  "revision": "af04279b000477ce70b0ec7e76088f6a8f511f5d",
+  "revision": "f699ce4a85856a13c8e5c35c18817eaafd9def15",
   "days": [
     {
       "date": "2027-01-01",
@@ -31,6 +31,10 @@
         {
           "title": "Fish that look like fish, the eel tub and the board true",
           "text": "Lay a trout on your board by day and it is no longer a pale metal spindle with a chrome snout: its skin is matt and pale tan, darker along the back, with dark spots in pale rings and a few red ones. A tub standing by the water no longer has nettles growing up through it, and its water is clear enough to see the tub's floor. The board you dress fish on shows its grain and no nettles grow through it, a tied fly is drawn at its real size, a fire's ring of stones is no longer buried in nettles, a lime pit's dug sides are bare earth instead of a pale fog over grass, and fish in the pot go from wet to matt as they cook. So far it is seen on one test island, by day in clear weather; eels swimming in a tub have not been seen yet with their new skin, and the lime on a pit's steepest wall still looks like splashes."
+        },
+        {
+          "title": "Reeds standing in the lake",
+          "text": "Walk off the bank of a lake's sheltered bay and you wade out among bulrushes and reeds standing in the water, their stems running down through the clear water to the floor. The ground under a reed bay now runs out as a broad, shallow flat, and a lake's windward shore runs up as a gentle shingle beach. So far it is seen in one reed bay and on one shore of one test island by day in clear weather; the reed stems still show a white band at the water line, the bulrush heads are boxy, reeds do not yet stand in slow rivers, and a new world is needed to see any of it."
         }
       ],
       "pictures": [
@@ -201,6 +205,30 @@
           "alt": "The same view drawn the old way, a moment apart: a pale foggy haze lies over grass on the pit's sides. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
           "title": "Lime stain on a pit's steep sides",
           "caption": "The same view drawn the old way, a moment apart: a pale foggy haze lies over grass on the pit's sides. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "36a1e7e8e534657d.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Reeds and bulrushes standing in the clear shallow water of a lake, their stems running down through the water to a stony floor, a reed bank and woods behind and a snow-streaked mountain beyond, mirrored in the water; white bands show on the stems where they meet the surface, and the bulrush heads are plain brown blocks. Taken standing in the water, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Reeds standing in the shallows",
+          "caption": "Reeds and bulrushes standing in the clear shallow water of a lake, their stems running down through the water to a stony floor, a reed bank and woods behind and a snow-streaked mountain beyond, mirrored in the water; white bands show on the stems where they meet the surface, and the bulrush heads are plain brown blocks. Taken standing in the water, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "87023c209e9dbc0b.jpg",
+          "width": 1600,
+          "height": 1080,
+          "alt": "Tall reeds and a few bulrushes standing in clear water close at hand, their stems seen through the surface down to the stony floor, open lake water to the left and a low wooded far shore; the bulrush heads are boxy brown blocks and the stems turn pale near the water line. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Reeds standing in the shallows",
+          "caption": "Tall reeds and a few bulrushes standing in clear water close at hand, their stems seen through the surface down to the stony floor, open lake water to the left and a low wooded far shore; the bulrush heads are boxy brown blocks and the stems turn pale near the water line. The left part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "b936c771d6345ecd.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A lake's shingle shore running away along the water, dark wet pebbles at the water's edge and paler dry shingle rising gently to grass, reeds and woodland on the right, the far trees mirrored in the calm water under a sky of small clouds; flat white smears lie on some of the pebbles. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Beaches shaped by the wind",
+          "caption": "A lake's shingle shore running away along the water, dark wet pebbles at the water's edge and paler dry shingle rising gently to grass, reeds and woodland on the right, the far trees mirrored in the calm water under a sky of small clouds; flat white smears lie on some of the pebbles. The screen's overlays are hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
