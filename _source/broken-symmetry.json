@@ -1,5 +1,5 @@
 {
-  "revision": "9850219540f2c8a97e7e78c2acf54e897d8b9401",
+  "revision": "31002889cc73c6fa549c0ec6d29200c40394720e",
   "days": [
     {
       "date": "2027-01-01",
@@ -19,6 +19,10 @@
         {
           "title": "Fish in the pot, eels kept alive",
           "text": "The iron pot over a fire now takes fish like any other food, a trout or an eel once gutted on the board, and shows it as white flakes once cooked. On the same board a fly can be tied by hand, turn by turn, onto a hook bought from the smith. Eels from a basket can go straight into a wooden tub of water by the bank and come out fresh one at a time, the shore net now stands on ash stakes, and the town's fisher keeps its own eel baskets in its pond and sells its eels and trout at the market stall. So far it is seen on one test island; the rod still casts its usual fly rather than the one you tied, and the fisher is not yet seen walking out to its baskets."
+        },
+        {
+          "title": "Clean water under the birds",
+          "text": "Birds flying over a still lake no longer hang thin dotted lines down its reflection, and the far woods are still mirrored as before. Where the tide runs up a river's mouth or over a flooded flat, the water now shows clear over its sand instead of a milky white sheet cut into straight-edged plates, though a few plates are still left on steep banks. The tanner's lime pit also has its curd drifted unevenly against the bank. So far it is seen on one test island, by day in clear weather."
         }
       ],
       "pictures": [
@@ -53,6 +57,38 @@
           "alt": "A woven eel basket lying under clear water near a sandy bank, tied by a cord to a stake on the shore. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
           "title": "The fisher's own gear",
           "caption": "A woven eel basket lying under clear water near a sandy bank, tied by a cord to a stake on the shore. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "28f5c4daa06adeb6.jpg",
+          "width": 1600,
+          "height": 608,
+          "alt": "A still lake on a clear day, the far woods mirrored in it, with no dotted lines hanging down the water below the birds; leaves of an overhanging tree at the top. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Clean lake reflections",
+          "caption": "A still lake on a clear day, the far woods mirrored in it, with no dotted lines hanging down the water below the birds; leaves of an overhanging tree at the top. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "d665835ac107d8f7.jpg",
+          "width": 1600,
+          "height": 608,
+          "alt": "The same view drawn the old way, a moment apart: thin dotted lines hang down the water at the left, in the reflection under the birds. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Clean lake reflections",
+          "caption": "The same view drawn the old way, a moment apart: thin dotted lines hang down the water at the left, in the reflection under the birds. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "2f32bbe9e6542546.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The sea flooding a flat shore, clear and shallow over rippled sand and scattered stones, under a cloudy sky with birds over the far water; one faint straight line still crosses it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Calmer near water as a wave passes",
+          "caption": "The sea flooding a flat shore, clear and shallow over rippled sand and scattered stones, under a cloudy sky with birds over the far water; one faint straight line still crosses it. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "1b66df6dadc53c15.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same view drawn the old way, a moment apart: the water is a milky white sheet cut into straight-edged plates. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Calmer near water as a wave passes",
+          "caption": "The same view drawn the old way, a moment apart: the water is a milky white sheet cut into straight-edged plates. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
