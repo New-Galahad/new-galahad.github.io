@@ -1,5 +1,5 @@
 {
-  "revision": "0cfb24dce2e198733215d73913beb9c29c9bfac1",
+  "revision": "9850219540f2c8a97e7e78c2acf54e897d8b9401",
   "days": [
     {
       "date": "2027-01-01",
@@ -15,6 +15,10 @@
         {
           "title": "A fire under the dye bath",
           "text": "On the mornings it dyes, the town's dyer now lays and lights a small fire beside its tub and dyes the day's cloth only while it burns, as a player's bath must. Its firewood and its oak bark are bought from the woodward, who peels the bark from the oaks it fells. After the shearing the flocks' keepers sell their wool, and on market day a player can buy the town's own wool at the merchant's counter. The fire is still drawn as a lone flame without a pile of wood under it. So far it is seen on one test island."
+        },
+        {
+          "title": "Fish in the pot, eels kept alive",
+          "text": "The iron pot over a fire now takes fish like any other food, a trout or an eel once gutted on the board, and shows it as white flakes once cooked. On the same board a fly can be tied by hand, turn by turn, onto a hook bought from the smith. Eels from a basket can go straight into a wooden tub of water by the bank and come out fresh one at a time, the shore net now stands on ash stakes, and the town's fisher keeps its own eel baskets in its pond and sells its eels and trout at the market stall. So far it is seen on one test island; the rod still casts its usual fly rather than the one you tied, and the fisher is not yet seen walking out to its baskets."
         }
       ],
       "pictures": [
@@ -22,9 +26,9 @@
           "file": "88c43971aea558ea.jpg",
           "width": 1600,
           "height": 900,
-          "alt": "Three eels swimming round in a wooden tub of water, their dark backs awash. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "alt": "Three eels lying coiled in the water of a wooden tub. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
           "title": "An eel tub",
-          "caption": "Three eels swimming round in a wooden tub of water, their dark backs awash. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+          "caption": "Three eels lying coiled in the water of a wooden tub. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "a7502f1da7fefc18.jpg",
@@ -41,6 +45,14 @@
           "alt": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture.",
           "title": "White froth down steep chutes",
           "caption": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ecae1ac83b3c5c97.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A woven eel basket lying under clear water near a sandy bank, tied by a cord to a stake on the shore. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The fisher's own gear",
+          "caption": "A woven eel basket lying under clear water near a sandy bank, tied by a cord to a stake on the shore. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
@@ -432,6 +444,14 @@
           "alt": "Clear shallow sea over rippled sand and scattered pebbles on a tidal flat, a set net on two stakes standing in it with three fish caught in the mesh; a band of white water runs along the far horizon with a few birds above it. Seen at standing height with the screen's overlays hidden. Nobody is in the picture.",
           "title": "The flood over the sand",
           "caption": "Clear shallow sea over rippled sand and scattered pebbles on a tidal flat, a set net on two stakes standing in it with three fish caught in the mesh; a band of white water runs along the far horizon with a few birds above it. Seen at standing height with the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "b5b212523f34169c.jpg",
+          "width": 1600,
+          "height": 792,
+          "alt": "An iron pot hung by its handle over a fire ringed with stones, between two poles of a tripod, a pale broth in it with white flakes of cooked fish and steam rising. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Fish stew",
+          "caption": "An iron pot hung by its handle over a fire ringed with stones, between two poles of a tripod, a pale broth in it with white flakes of cooked fish and steam rising. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "01f3eec3e68fcb56.jpg",
