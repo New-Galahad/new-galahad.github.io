@@ -10,6 +10,22 @@
   },
   "entries": [
     {
+      "image": "/assets/devlog/unsettled-reaction.jpg",
+      "alt": "Dev stands in a dim kitchen, wide-eyed and looking back over their shoulder with a hand going to their neck. The fear bar above their yellow hat has faded so their face is clear.",
+      "caption": "Dev, just after a cold breath on the neck. We set this moment up in the game to check the signs.",
+      "game": "unsettled",
+      "id": "faces-first",
+      "date": "2027-01-01",
+      "kind": "In development",
+      "title": "Getting out of the way of the scream",
+      "body": [
+        "We kept covering up the best part. You’d sneak up, scare someone, and their own name tag would be sitting across their face when they reacted.",
+        "Now names and fear bars stay above or beside people. When a scare lands, nearly all of it fades for about a second, so you can watch what you did.",
+        "People have better manners too. Two of them could meet in a narrow gap and just stand there, each waiting for the other. They let each other past now.",
+        "With the text at its largest, a sign can still land on a face now and then in a crowded room."
+      ]
+    },
+    {
       "image": "/assets/devlog/unsettled-mirror.jpg",
       "alt": "Odile stands with their back to us in a dark bedroom, in a teal jumper, yellow shawl and purple skirt, looking into a tall mirror. A pale green light glows beside their reflection.",
       "caption": "Odile at the mirror. The green light is you.",

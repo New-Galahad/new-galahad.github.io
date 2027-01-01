@@ -1479,6 +1479,9 @@
   <url>
     <loc>https://newgalahad.com/devlog/</loc>
     <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/unsettled-reaction.jpg</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/unsettled-mirror.jpg</image:loc>
     </image:image>
     <image:image>
@@ -1550,6 +1553,9 @@
   </url>
   <url>
     <loc>https://newgalahad.com/devlog/unsettled/</loc>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/devlog/unsettled-reaction.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://newgalahad.com/assets/devlog/unsettled-mirror.jpg</image:loc>
     </image:image>
