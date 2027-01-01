@@ -1,5 +1,5 @@
 {
-  "revision": "55ebc26beeff2b5773cb76976647055ac31a2cab",
+  "revision": "ecc946362cade50ce2d207d0246359103a8cdfbe",
   "days": [
     {
       "date": "2027-01-01",
@@ -43,6 +43,10 @@
         {
           "title": "Oak lengths for the trades, stumps in the wood, bark for the tanner",
           "text": "Walk into the wood a few days after the town's woodward has felled an oak and it lies peeled and sawn into lengths where it fell, a short dark stump with a pale sawn top at its butt. The woodward sells the lengths to the cooper, the turner and the tanner, and they are laid in their yards. With a barking iron from the smith a player levers broad strips of bark off a felled oak and sells them at the tanner's yard. So far it is seen on one test island; the trades keep the lengths but do not yet work them up, the woodward is not yet seen swinging at its stems, a stump is one size whatever the tree, and a new world is needed to see any of it."
+        },
+        {
+          "title": "Bulrushes that look like bulrushes",
+          "text": "Wade into a lake's reed bay and the bulrushes now carry round, dark brown seed heads on a thin pale spike, where they had long flat-sided boxes, and their broad leaves turn as they rise. Their stems run clean down into the water, with no pale band at the water line, and the stones up a stony beach no longer wear white caps of foam. So far it is seen in one reed bay and one stony shore of one lake by day; the wash's foam still lies as white dashes and smears along the beach itself, some stones right at the water's edge keep a pale rim, and the water reed's leaves are as they were."
         }
       ],
       "pictures": [
@@ -325,6 +329,46 @@
           "alt": "Two short peeled oak logs lying on the bare earth of a fenced yard, a board fence and a timber framed wall behind. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
           "title": "Oak lengths for the trades, stumps in the wood, bark for the tanner",
           "caption": "Two short peeled oak logs lying on the bare earth of a fenced yard, a board fence and a timber framed wall behind. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "445e7cdcef248866.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A clump of bulrushes standing in the clear shallows of a still lake, dark brown seed heads each on a thin pale spike above the leaves, the far wooded shore mirrored in the water and a reed bed at the right. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Bulrushes, reed stems and lake shingle",
+          "caption": "A clump of bulrushes standing in the clear shallows of a still lake, dark brown seed heads each on a thin pale spike above the leaves, the far wooded shore mirrored in the water and a reed bed at the right. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ed674bba0e5ebe0c.jpg",
+          "width": 960,
+          "height": 1080,
+          "alt": "Bulrushes seen from below against a blue sky with small clouds: round dark brown seed heads, each topped by a thin pale spike, on long straight stalks standing in a lake, a reed bed behind. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Bulrushes, reed stems and lake shingle",
+          "caption": "Bulrushes seen from below against a blue sky with small clouds: round dark brown seed heads, each topped by a thin pale spike, on long straight stalks standing in a lake, a reed bed behind. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "17a32a638def78dd.jpg",
+          "width": 960,
+          "height": 1080,
+          "alt": "The same view drawn the old way, a moment apart: the seed heads are long, flat-sided orange brown boxes. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Bulrushes, reed stems and lake shingle",
+          "caption": "The same view drawn the old way, a moment apart: the seed heads are long, flat-sided orange brown boxes. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "1609119ea5bc33a4.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Looking down into a lake's clear shallows: a clump of bulrush leaves runs from the air down into the water with no pale band where it meets the surface, the stony bed plain beneath and the far wooded shore at the top. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Reeds meet the water cleanly",
+          "caption": "Looking down into a lake's clear shallows: a clump of bulrush leaves runs from the air down into the water with no pale band where it meets the surface, the stony bed plain beneath and the far wooded shore at the top. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "7828ee4963db2c18.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Two stands of bulrushes framing open water on a clear day, their long leaves curving and turning as they rise, round dark seed heads on thin spikes above them and the far shore low across the middle. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Bulrushes, reed stems and lake shingle",
+          "caption": "Two stands of bulrushes framing open water on a clear day, their long leaves curving and turning as they rise, round dark seed heads on thin spikes above them and the far shore low across the middle. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
