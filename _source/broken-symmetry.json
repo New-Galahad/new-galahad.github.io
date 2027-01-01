@@ -1,5 +1,5 @@
 {
-  "revision": "deb18dfd03ba002336a3da341943a2b0ea9b1ff5",
+  "revision": "3eceefce6b875662450c2b191674fb9c373bda91",
   "days": [
     {
       "date": "2026-12-31",
@@ -59,6 +59,10 @@
         {
           "title": "A net that moves with the tide, and a better crab",
           "text": "Set a net panel across the lower shore at low water and come back after the flood: bared again, its rope sags between the stakes and the fish it caught hang in the mesh, where the flood had lifted it taut, and the slack mesh bellies toward the sea whichever stake went in first. A crab turned up under a stone is now a mottled olive shore crab, drawn at its size by its weight, and a pulled handful of mussels shows as many shells as it weighs. A fish on the roasting stick is the one you put there, and it browns as it cooks. So far it is seen on one test island: the shallow sea over the flats barely shows yet, so a covered net looks as if it stood on dry sand, the mussel beds are only specks from standing height, and there are no rises on still water yet."
+        },
+        {
+          "title": "Lakes with beaches, reed bays and islands",
+          "text": "Walk round a lowland lake now and its shores change with the wind and the rock: the shore the wind blows onto is a beach of pale sand and pebbles, while a sheltered bay is a reed bed of bulrushes and water reed on soft silt where your feet sink a little. The larger lakes can hold a small island with its own trees. We saw it on one test island: the islands, the deltas where streams come in and the bare rock round a lake's outlet were seen only from above, the reeds stand at the water's edge rather than out in the shallows, and in places two kinds of shore ground still meet along a hard straight edge."
         }
       ],
       "pictures": [
@@ -325,6 +329,30 @@
           "alt": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Fishing gear seen",
           "caption": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "62607a54e1a1f7ef.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A lake from above its east shore, a snowy mountain and its wooded foothills mirrored in the still water, a pale sand beach along the near shore under trees, and at the left a small island with a tree on it and a pale rim. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Lakes that live",
+          "caption": "A lake from above its east shore, a snowy mountain and its wooded foothills mirrored in the still water, a pale sand beach along the near shore under trees, and at the left a small island with a tree on it and a pale rim. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "88d6fb42548b33d4.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A reed bed on brown wet silt at a lake's edge: bulrushes with brown heads, water reed with pale plumes, flax and rushes, the lake and its wooded far shore at the right and birds in the sky. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Lakes that live",
+          "caption": "A reed bed on brown wet silt at a lake's edge: bulrushes with brown heads, water reed with pale plumes, flax and rushes, the lake and its wooded far shore at the right and birds in the sky. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "7d763518639ad202.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Lakes that live",
+          "caption": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
