@@ -1,5 +1,5 @@
 {
-  "revision": "3eceefce6b875662450c2b191674fb9c373bda91",
+  "revision": "77664e7353a246df9ab49e4cd28da9c750f1a376",
   "days": [
     {
       "date": "2026-12-31",
@@ -63,6 +63,10 @@
         {
           "title": "Lakes with beaches, reed bays and islands",
           "text": "Walk round a lowland lake now and its shores change with the wind and the rock: the shore the wind blows onto is a beach of pale sand and pebbles, while a sheltered bay is a reed bed of bulrushes and water reed on soft silt where your feet sink a little. The larger lakes can hold a small island with its own trees. We saw it on one test island: the islands, the deltas where streams come in and the bare rock round a lake's outlet were seen only from above, the reeds stand at the water's edge rather than out in the shallows, and in places two kinds of shore ground still meet along a hard straight edge."
+        },
+        {
+          "title": "A woodward who fells oaks for their bark",
+          "text": "Walk into the woods outside the village and you may find a felled oak lying where it fell, peeled of its bark so the pale wood shows. One household now works as the town's woodward: it fells a real oak from the forest, peels it in spring and early summer, and sells the bark to the tanner, whose hides now go first into a lime pit filled from the masons' yard. The woodward does not swing an axe yet; it stands by its stem. So far it is seen on one test island: its stems are carted off rather than sold to the town's builders, and the lime pit is not shown, as its close look was only mended after the pictures were taken."
         }
       ],
       "pictures": [
@@ -329,6 +333,14 @@
           "alt": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Fishing gear seen",
           "caption": "A shore crab over rippled sand on the lower shore: a mottled olive shell, tapered legs with amber tips and heavy claws with dark tips, a few dark mussels on a stone nearby. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "283a5eac10ff7aba.jpg",
+          "width": 1920,
+          "height": 920,
+          "alt": "A felled oak lying on the leafy forest floor, peeled of its bark so its pale wood shows, its cut end showing the dark heartwood inside a pale ring, mossy roots and a trunk in the wood behind. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The woodward and the tanner's lime pit",
+          "caption": "A felled oak lying on the leafy forest floor, peeled of its bark so its pale wood shows, its cut end showing the dark heartwood inside a pale ring, mossy roots and a trunk in the wood behind. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "62607a54e1a1f7ef.jpg",
