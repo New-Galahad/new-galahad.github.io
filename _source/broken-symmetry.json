@@ -1,5 +1,5 @@
 {
-  "revision": "f371300accc0a734eb0f74d733ca0985fab17011",
+  "revision": "dc19d31cb3ee4572b907e2424b4e5d0d3fb03e01",
   "days": [
     {
       "date": "2027-01-01",
@@ -51,6 +51,10 @@
         {
           "title": "Hazel for the fold, a hurdle on the back, a crook bent",
           "text": "When a town pens a flock in a fold of woven hurdles, the hazel stools of the nearest wood are now cut back for it, a patch at a time, and they send up new rods from that day. A hurdle lifted out of a fold shows on the carrier's back for other players and counts in their load, and a crook shaved from hazel stays a straight stick until its owner bends the top over a fire, a little at each press, into the hook. In summer the flocks now come home to their folds in the evening light. So far it is seen on one test island; a player weaving a hurdle from hazel they cut was not played through, the flock's way in through the gate gap was not watched, and in winter they still come home after dark."
+        },
+        {
+          "title": "Stumps as wide as their trees, a grey hazel fold",
+          "text": "Walk through the oak wood where the woodward fells and each stump is now as wide as the tree that stood there, round, in its own bark, with pale rings on its sawn top, where every stump had been the same small post. The shepherd's woven hurdles are now hazel's own grey-brown, a felled oak's new shoots rise from a stump of its old trunk, and a lake's still edge has a soft white line in place of short dashes. So far it is seen in one wood, one fold and at one lake by day; the lake's line is a little heavy from a distance, the wash's foam up a flat beach still smears into long ribbons, white dashes stay on the made ground by a lake's outlet, and an oak's new shoots still rise as a single rod."
         }
       ],
       "pictures": [
@@ -397,6 +401,30 @@
           "alt": "At dusk, a flock of sheep along a river bank at its small fold of woven hazel hurdles, some already inside, the rest still strung out along the bank. Taken with a tester's camera, the screen's overlay hidden, cropped to leave out a person.",
           "title": "Hazel for the fold, a hurdle on the back, a crook bent",
           "caption": "At dusk, a flock of sheep along a river bank at its small fold of woven hazel hurdles, some already inside, the rest still strung out along the bank. Taken with a tester's camera, the screen's overlay hidden, cropped to leave out a person."
+        },
+        {
+          "file": "c0c0825d593feede.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A felled tree's stump in a wood's undergrowth, round and as wide as its tree, in dark bark, with faint rings and a pale band round its sawn top. Taken from above with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Stumps as wide as their trees",
+          "caption": "A felled tree's stump in a wood's undergrowth, round and as wide as its tree, in dark bark, with faint rings and a pale band round its sawn top. Taken from above with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "9e5b24cfac2d9a2a.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same stump in the same frame as it was drawn before: a small dark eight-sided post with a flat pale top. Taken from above with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Stumps as wide as their trees",
+          "caption": "The same stump in the same frame as it was drawn before: a small dark eight-sided post with a flat pale top. Taken from above with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "c72ab74372393be7.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The inside corner of a fold of woven hurdles standing in grass and rushes at a wood's edge, its rods in hazel's grey-brown bark. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A fold of grey hazel hurdles",
+          "caption": "The inside corner of a fold of woven hurdles standing in grass and rushes at a wood's edge, its rods in hazel's grey-brown bark. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
