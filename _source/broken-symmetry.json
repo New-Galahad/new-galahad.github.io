@@ -1,5 +1,5 @@
 {
-  "revision": "f699ce4a85856a13c8e5c35c18817eaafd9def15",
+  "revision": "a187f3e1aa0c17da3d798ef81c3e739ea646e08c",
   "days": [
     {
       "date": "2027-01-01",
@@ -35,6 +35,10 @@
         {
           "title": "Reeds standing in the lake",
           "text": "Walk off the bank of a lake's sheltered bay and you wade out among bulrushes and reeds standing in the water, their stems running down through the clear water to the floor. The ground under a reed bay now runs out as a broad, shallow flat, and a lake's windward shore runs up as a gentle shingle beach. So far it is seen in one reed bay and on one shore of one test island by day in clear weather; the reed stems still show a white band at the water line, the bulrush heads are boxy, reeds do not yet stand in slow rivers, and a new world is needed to see any of it."
+        },
+        {
+          "title": "Nettle leaves, fish guts and flakes in the pot",
+          "text": "Look down into a nettle bed and the near leaves now have toothed edges and pale veins, lit smoothly, where they were flat faceted diamonds. Gut a trout on the board and the insides lie beside it as a pink looped gut, glossy dark lobes and a pale sac, not a heap of red boxes, though they still look a little like toys. In the cooking pot the fish is now thin torn flakes lying one over another. And a lime pit's wall no longer wears white splashes running up and down: the dried lime lies in one broken pale band round the pit where the milk stands, with bare dug earth above it. So far it is seen on one test island by day in clear weather, with one nettle bed, one trout, one cold pot and one lime pit; the flakes are plain cream, and fish flakes while the pot cooks, roe and an eel's guts have not been seen yet."
         }
       ],
       "pictures": [
@@ -229,6 +233,70 @@
           "alt": "A lake's shingle shore running away along the water, dark wet pebbles at the water's edge and paler dry shingle rising gently to grass, reeds and woodland on the right, the far trees mirrored in the calm water under a sky of small clouds; flat white smears lie on some of the pebbles. The screen's overlays are hidden. Nobody is in the picture.",
           "title": "Beaches shaped by the wind",
           "caption": "A lake's shingle shore running away along the water, dark wet pebbles at the water's edge and paler dry shingle rising gently to grass, reeds and woodland on the right, the far trees mirrored in the calm water under a sky of small clouds; flat white smears lie on some of the pebbles. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "fc076f0ef96d437c.jpg",
+          "width": 1160,
+          "height": 660,
+          "alt": "A nettle bed seen from above, its leaves long and pointed with toothed edges and pale veins, smoothly lit; a few small white flecks show between the leaves at the top, and an iron pot's rim and hanging chain fill the lower right. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "A nettle bed seen from above, its leaves long and pointed with toothed edges and pale veins, smoothly lit; a few small white flecks show between the leaves at the top, and an iron pot's rim and hanging chain fill the lower right. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "bda3275d41acd69e.jpg",
+          "width": 1160,
+          "height": 660,
+          "alt": "The same view drawn the old way, a moment apart: the nettle leaves are flat faceted diamonds with plain edges and no veins. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "The same view drawn the old way, a moment apart: the nettle leaves are flat faceted diamonds with plain edges and no veins. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "cc2974c1e8e70d12.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A spotted trout lying on a wooden dressing board on bare earth, its guts beside it: a pink looped gut, a few glossy dark red round lobes and a white sac. The shapes are soft and wet but still look simple, a little like toys. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "A spotted trout lying on a wooden dressing board on bare earth, its guts beside it: a pink looped gut, a few glossy dark red round lobes and a white sac. The shapes are soft and wet but still look simple, a little like toys. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "5cbe4cd287499450.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same view drawn the old way, a moment apart: the guts are a heap of red and white boxes. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "The same view drawn the old way, a moment apart: the guts are a heap of red and white boxes. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "aca9491b23126778.jpg",
+          "width": 820,
+          "height": 600,
+          "alt": "Looking down into an iron pot hung on a chain over a nettle bed: the fish in it lies as thin, torn, cream coloured flakes, some lying one over another. The pot is cold, not cooking. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "Looking down into an iron pot hung on a chain over a nettle bed: the fish in it lies as thin, torn, cream coloured flakes, some lying one over another. The pot is cold, not cooking. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "9527f450beacb31f.jpg",
+          "width": 820,
+          "height": 600,
+          "alt": "The same view drawn the old way, a moment apart: the fish lies as thick rounded lumps like pebbles. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Offal and fish flakes, a lime pit's walls, and nettle leaves",
+          "caption": "The same view drawn the old way, a moment apart: the fish lies as thick rounded lumps like pebbles. Part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "9d61b5db0670234f.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A pit dug into grassy ground holding grey milk of lime with lumps of white afloat and a pale hide lying in it; one broken pale band of dried lime runs round the pit's wall just above the milk, with bare brown dug earth above it. Taken in the day's light, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Dried lime on a pit's steep wall",
+          "caption": "A pit dug into grassy ground holding grey milk of lime with lumps of white afloat and a pale hide lying in it; one broken pale band of dried lime runs round the pit's wall just above the milk, with bare brown dug earth above it. Taken in the day's light, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ea5cda4a7459d2b5.jpg",
+          "width": 1600,
+          "height": 717,
+          "alt": "The same lime pit from another side: the pale band of dried lime runs round the wall at the milk's edge with no break where it can be seen, bare earth above it; a fern, a purple flower head and near leaves stand in front and hide part of the right side. The top part of a wider frame; the screen's overlays are hidden. Nobody is in the picture.",
+          "title": "Dried lime on a pit's steep wall",
+          "caption": "The same lime pit from another side: the pale band of dried lime runs round the wall at the milk's edge with no break where it can be seen, bare earth above it; a fern, a purple flower head and near leaves stand in front and hide part of the right side. The top part of a wider frame; the screen's overlays are hidden. Nobody is in the picture."
         },
         {
           "file": "871d18269271cd5e.jpg",
