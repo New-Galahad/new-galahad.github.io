@@ -1,5 +1,5 @@
 {
-  "revision": "19807e89ce1422b2a9c2457e90977bba88ec495f",
+  "revision": "57acc26545e0735ba0c323596c981de15864fa76",
   "days": [
     {
       "date": "2026-12-31",
@@ -71,6 +71,10 @@
         {
           "title": "A fold of hurdles, a crook and a stray",
           "text": "Walk out by the town's farmsteads and a flock with no fenced pen now has a fold of woven hazel hurdles, its gate facing the common; lift a hurdle onto your shoulder with E and stake it again where you like, or back into the gap. The town's shepherd now carries a hazel crook out with the flock. Now and then a sheep wanders off the common: walk round behind it and it walks away from you, so you can steer it home. So far it is seen on one test island: the picture shows the empty fold by day, a hurdle on your shoulder is not drawn for others, and sheep walking into the fold at dusk have not been seen yet."
+        },
+        {
+          "title": "Standing in the flood",
+          "text": "Wade out onto a tidal flat on a spring flood and the sea now stays sea around you: rippled sand and stones show through it and a set net stands in the water with its catch. Before, each wave that passed your eye turned the view to dry sand for a moment. A steep chute below a waterfall no longer breaks into white shards, though it still reads as pale panels rather than tumbling water. So far it is seen on one test island, and a passing bore can still fill the view with white water for a moment."
         }
       ],
       "pictures": [
@@ -369,6 +373,14 @@
           "alt": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Lakes that live",
           "caption": "A beach of rounded stones on pale sand along a lake, under trees, with leaf litter on the wood's floor at the left. Taken at standing height on a walk, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ad1f68adfd22a6fb.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Clear shallow sea over rippled sand and scattered pebbles on a tidal flat, a set net on two stakes standing in it with three fish caught in the mesh; a band of white water runs along the far horizon with a few birds above it. Seen at standing height with the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The flood over the sand",
+          "caption": "Clear shallow sea over rippled sand and scattered pebbles on a tidal flat, a set net on two stakes standing in it with three fish caught in the mesh; a band of white water runs along the far horizon with a few birds above it. Seen at standing height with the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "01f3eec3e68fcb56.jpg",
