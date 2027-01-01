@@ -1,5 +1,5 @@
 {
-  "revision": "4b53c4c6e3948e2b866e0bb05e7663bb57b3f40c",
+  "revision": "0cfb24dce2e198733215d73913beb9c29c9bfac1",
   "days": [
     {
       "date": "2027-01-01",
@@ -11,6 +11,10 @@
         {
           "title": "White water down the chute",
           "text": "Stand below a high waterfall and the steep chute now runs white from its lip to the pool in one sheet, where it used to break into blocks at every step. In the tan yard a pit's liquor now fades into its earth bank at the corners instead of standing over it with a hard pale edge, and at dusk the sea round your feet no longer holds a pale rectangle of sky. So far it is seen on one test island in clear weather; the chute's sides and the pool's edge still end in straight lines in places."
+        },
+        {
+          "title": "A fire under the dye bath",
+          "text": "On the mornings it dyes, the town's dyer now lays and lights a small fire beside its tub and dyes the day's cloth only while it burns, as a player's bath must. Its firewood and its oak bark are bought from the woodward, who peels the bark from the oaks it fells. After the shearing the flocks' keepers sell their wool, and on market day a player can buy the town's own wool at the merchant's counter. The fire is still drawn as a lone flame without a pile of wood under it. So far it is seen on one test island."
         }
       ],
       "pictures": [
@@ -37,6 +41,14 @@
           "alt": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture.",
           "title": "White froth down steep chutes",
           "caption": "White froth in long unbroken strands running down a steep rock chute into a foaming pool at its foot, grey rock walls with tufts of pale grass on both sides, a bright haze over the top of the chute and drops of spray in the air. The screen's overlays are hidden. Nobody is in the picture."
+        },
+        {
+          "file": "871d18269271cd5e.jpg",
+          "width": 1090,
+          "height": 860,
+          "alt": "A small fire burning on bare ground beside the edge of a wooden tub of steaming dye, a plank fence at the left and a low stone wall behind it. The screen's overlays are hidden. Nobody is in the picture.",
+          "title": "The dyer's fire",
+          "caption": "A small fire burning on bare ground beside the edge of a wooden tub of steaming dye, a plank fence at the left and a low stone wall behind it. The screen's overlays are hidden. Nobody is in the picture."
         }
       ]
     },
