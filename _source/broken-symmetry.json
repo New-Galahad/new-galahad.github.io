@@ -1,5 +1,5 @@
 {
-  "revision": "99bb63f0aafbf6a627a71aa946a99118fc6be381",
+  "revision": "b88e2532b9b70d7749990c2cf91983dd400f89dc",
   "days": [
     {
       "date": "2027-01-02",
@@ -51,9 +51,37 @@
         {
           "title": "Oak bark stacked to dry, and a peeled length that is solid wood",
           "text": "The oak bark the woodward peels now lies in its yard as curled slabs, grey and furrowed on top, with cinnamon inner faces and torn edges, stacked rough side up, where before it read as a pile of boards. A peeled oak length in the turner's or the cooper's yard is now solid bare wood with a darker heart and a paler rim on its sawn end, where before it read as a hollow tube with a ring of bark at each end. The woodward now kneels beside the stem it peels, not in it. So far the bare wood still reads a pale cream in sun, with no grain or drying cracks; the bark's edges read bright orange in full sun; firewood drawn clear of a lying length was not seen in a real case."
+        },
+        {
+          "title": "Lone flat-topped hills, and caverns under the chalk",
+          "text": "Walk out across the fields of the test island and a lone hill may rise ahead of you, a butte: a remnant of hard rock made to stand 10 to 70 metres over the plain, flat on top with steep walls, found on most of the ten test islands counted. From the fields it reads as a grassy cone; its flat top and rim show from above. In chalk country the swallow holes now open onto caverns with a stream below, where before the chalk counted as loose earth and no cave could stand there. Beside a lake's outlet the shore now rises to a low rounded rim of rock, about a metre over the water where it was walked, with no seam in its rock, and a waterfall's sheet is now laid down onto its banks. So far a butte's cap and walls look grassy, not rocky; the way into the cavern was a drop, not a path; the outlet's creek is dry in its notch; a straight water edge may still stand over one waterfall's bank."
         }
       ],
       "pictures": [
+        {
+          "file": "6ce0b197ad9b8301.jpg",
+          "width": 1600,
+          "height": 716,
+          "alt": "A lone steep-sided hill rising from striped grassland, its top flat with a low rim, its walls grassy and lumpy, a wooded stream on the left and the sea with a pale sand spit behind. Taken from a tester's camera high over the plain by day, cropped at the top and right, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Buttes",
+          "caption": "A lone steep-sided hill rising from striped grassland, its top flat with a low rim, its walls grassy and lumpy, a wooded stream on the left and the sea with a pale sand spit behind. Taken from a tester's camera high over the plain by day, cropped at the top and right, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "e9ab0f65d177f7be.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "The same kind of lone hill seen from the ground across an open field, where it reads as a grassy cone with a lumpy top against a clear blue sky, the sea at the horizon on either side and tufts of grass in front. Seen at eye height by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Buttes",
+          "caption": "The same kind of lone hill seen from the ground across an open field, where it reads as a grassy cone with a lumpy top against a clear blue sky, the sea at the horizon on either side and tufts of grass in front. Seen at eye height by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "71631cdcd174e744.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A lake's shore where a band of pale grey rock rises from the water's edge as a low rounded rim, dry grass and reeds growing over it, a wooded islet on the still water and woods on the right. Taken from a tester's camera low over the bank by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A low rock rim at lake outlets",
+          "caption": "A lake's shore where a band of pale grey rock rises from the water's edge as a low rounded rim, dry grass and reeds growing over it, a wooded islet on the still water and woods on the right. Taken from a tester's camera low over the bank by day, the screen's overlays hidden. Nobody is in the picture."
+        },
         {
           "file": "f5e0f2167348863a.jpg",
           "width": 1920,
