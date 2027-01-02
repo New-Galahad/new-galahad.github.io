@@ -1,5 +1,5 @@
 {
-  "revision": "a14f045a61b9b1ee1e6dd9d24138d3d1f7d8a47e",
+  "revision": "7678f66152a70510eac4755fe621259d257b0ca8",
   "days": [
     {
       "date": "2027-01-02",
@@ -27,6 +27,10 @@
         {
           "title": "A clear lake shelf, and firewood left to weather",
           "text": "Walk down to a lake where its shore shelves gently and the shallows are now clear water over the stones, with no straight pale strip laid across them. Split firewood in a pile is drawn greyer and darker, as wood left to weather, not like new pale planks. A butcher's stall hangs its meat from the cord when the board is full instead of laying it on the ground, and a long session near the town no longer fills the log with shader errors. So far it is seen on one lake shelf and one pile of oak on a test island by day; the firewood's pieces still have straight edges and its lots cross like a star, and the hung meat reads more like pink bottles than meat and was seen only with a tester's aid."
+        },
+        {
+          "title": "The fisher's punt, and your own fly on the line",
+          "text": "Early in the morning the town's fisher now raises each of its eel baskets by hand and empties a hemp net hung on ash stakes in its water, and its pond, once fished empty, gets some of its fish back each dawn. The fisher also keeps a flat-bottomed oak punt afloat at its bank, its seams caulked with moss. A fly you tie yourself is the one on your line when you re-line the rod and cast, a fish hook can be forged at the anvil, and a house that holds fish shows it in the pot at supper. So far it is seen on one test island; nobody can get in and pole the punt yet, and its boards come from the land, not from the town's woodworkers; the fisher was not seen walking to its baskets or at its net, only the fish gone from them; the fish in the pot is drawn, not eaten."
         }
       ],
       "pictures": [
@@ -109,6 +113,22 @@
           "alt": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Climbable heads, longer drowned valleys, cave streams",
           "caption": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "9a7bddc476a56ad1.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A fly tied by hand hanging on its line over grass and bare ground near a river's edge by day: a grey hook, a banded pale body, a pale hackle at the eye and fine tail fibres. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Your own fly on the line",
+          "caption": "A fly tied by hand hanging on its line over grass and bare ground near a river's edge by day: a grey hook, a banded pale body, a pale hackle at the eye and fine tail fibres. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "88516c1b7ef7678e.jpg",
+          "width": 1600,
+          "height": 810,
+          "alt": "A flat-bottomed wooden punt with square ends afloat beside a sandy bank by day, its pole lying across the thwarts, mossy stones and green and straw-coloured reeds round it and another sandy bank across the water. Cropped off the top, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "The fisher's punt",
+          "caption": "A flat-bottomed wooden punt with square ends afloat beside a sandy bank by day, its pole lying across the thwarts, mossy stones and green and straw-coloured reeds round it and another sandy bank across the water. Cropped off the top, the screen's overlays hidden. Nobody is in the picture."
         },
         {
           "file": "aeae954aebb18254.jpg",
