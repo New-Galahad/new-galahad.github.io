@@ -1,5 +1,5 @@
 {
-  "revision": "b88e2532b9b70d7749990c2cf91983dd400f89dc",
+  "revision": "d939c8229bf86f7d41c7fc65db0e815e1a686014",
   "days": [
     {
       "date": "2027-01-02",
@@ -55,9 +55,29 @@
         {
           "title": "Lone flat-topped hills, and caverns under the chalk",
           "text": "Walk out across the fields of the test island and a lone hill may rise ahead of you, a butte: a remnant of hard rock made to stand 10 to 70 metres over the plain, flat on top with steep walls, found on most of the ten test islands counted. From the fields it reads as a grassy cone; its flat top and rim show from above. In chalk country the swallow holes now open onto caverns with a stream below, where before the chalk counted as loose earth and no cave could stand there. Beside a lake's outlet the shore now rises to a low rounded rim of rock, about a metre over the water where it was walked, with no seam in its rock, and a waterfall's sheet is now laid down onto its banks. So far a butte's cap and walls look grassy, not rocky; the way into the cavern was a drop, not a path; the outlet's creek is dry in its notch; a straight water edge may still stand over one waterfall's bank."
+        },
+        {
+          "title": "A spring that darkens with the light, and peeled oak with its grain",
+          "text": "Walk up to the spring pool in the wood and its bed now shows through green water with the rings on it, where the sand stirred on its bed used to lie over it as a milky sheet; at dusk the pool goes dark with the trees instead of glowing. A peeled oak length in the cooper's yard is a warmer oak with long bands of grain and a few drying checks, sitting snug on its log. The fleck of foam by a cast fly is soft at its edges, not a white cut-out. So far the spring was seen by day in patches of sun and at dusk, not under a fully grey sky, and its rings read as even stripes; the grain bands are even and the checks faint from a walker's height; split billets still poke into a peeled length's end."
         }
       ],
       "pictures": [
+        {
+          "file": "0cc28563f35c89bd.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A small spring pool in a wood by day, patches of sun on the mossy ground before it and a clump of pale reeds at its near edge, a stream running out past them; rings cross the green water over its bed in even stripes, and a pale winding streak runs across the pool. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Spring rings by day and at dusk",
+          "caption": "A small spring pool in a wood by day, patches of sun on the mossy ground before it and a clump of pale reeds at its near edge, a stream running out past them; rings cross the green water over its bed in even stripes, and a pale winding streak runs across the pool. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "450f1a63a220693d.jpg",
+          "width": 1920,
+          "height": 1032,
+          "alt": "Two peeled oak lengths lying on bare ground before a board fence, their bare wood a warm tan with long bands of grain and a thin dark check along the top, the nearer one's sawn end showing its rings; a few split billets poke out from under it. Taken with a tester's camera by day, the screen's overlays hidden, cropped at the top. Nobody is in the picture.",
+          "title": "Peeled oak with its grain",
+          "caption": "Two peeled oak lengths lying on bare ground before a board fence, their bare wood a warm tan with long bands of grain and a thin dark check along the top, the nearer one's sawn end showing its rings; a few split billets poke out from under it. Taken with a tester's camera by day, the screen's overlays hidden, cropped at the top. Nobody is in the picture."
+        },
         {
           "file": "6ce0b197ad9b8301.jpg",
           "width": 1600,
