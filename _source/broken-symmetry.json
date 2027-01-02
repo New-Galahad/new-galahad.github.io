@@ -1,5 +1,5 @@
 {
-  "revision": "11056d1d40ddc91bf64d739f740d7fb13f1b1d4c",
+  "revision": "99bb63f0aafbf6a627a71aa946a99118fc6be381",
   "days": [
     {
       "date": "2027-01-02",
@@ -47,9 +47,29 @@
         {
           "title": "Ribs on the butcher's cloth, a stew in the pot and a clean line on the water",
           "text": "On the butcher's cloth a side of ribs now lies inner face up with its ribs ridged under the lining, and the raw cuts are matt and grained. Look into a pot over its fire and the stew shows a light tan broth with its greens and fish flakes, where it read as a pale cream disc. A cast fishing line no longer hangs a pale sheet down into the water. So far the pot was seen only on a test cooking fire by day, hazy; the side still reads a little mauve and the legs pink; the fly's fleck of foam still casts a pale column, and the line shows bright at night."
+        },
+        {
+          "title": "Oak bark stacked to dry, and a peeled length that is solid wood",
+          "text": "The oak bark the woodward peels now lies in its yard as curled slabs, grey and furrowed on top, with cinnamon inner faces and torn edges, stacked rough side up, where before it read as a pile of boards. A peeled oak length in the turner's or the cooper's yard is now solid bare wood with a darker heart and a paler rim on its sawn end, where before it read as a hollow tube with a ring of bark at each end. The woodward now kneels beside the stem it peels, not in it. So far the bare wood still reads a pale cream in sun, with no grain or drying cracks; the bark's edges read bright orange in full sun; firewood drawn clear of a lying length was not seen in a real case."
         }
       ],
       "pictures": [
+        {
+          "file": "f5e0f2167348863a.jpg",
+          "width": 1920,
+          "height": 1056,
+          "alt": "Three rows of oak bark stacked on bare ground before a board fence, each slab curled across its width, grey and furrowed on top, its torn edges a bright orange-cinnamon; at the back the top slabs of two rows are cupped, their edges standing up. Taken with a tester's camera by day, the screen's overlays hidden, cropped at the top. Nobody is in the picture.",
+          "title": "Bark that reads as bark",
+          "caption": "Three rows of oak bark stacked on bare ground before a board fence, each slab curled across its width, grey and furrowed on top, its torn edges a bright orange-cinnamon; at the back the top slabs of two rows are cupped, their edges standing up. Taken with a tester's camera by day, the screen's overlays hidden, cropped at the top. Nobody is in the picture."
+        },
+        {
+          "file": "f244d5e58c30c465.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A length of peeled oak lying on bare ground by a fence, its bare wood a pale cream, its sawn end a honey-coloured heart inside a paler rim, with fine rings; split firewood at the right edge. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A peeled oak length drawn solid with its rings",
+          "caption": "A length of peeled oak lying on bare ground by a fence, its bare wood a pale cream, its sawn end a honey-coloured heart inside a paler rim, with fine rings; split firewood at the right edge. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture."
+        },
         {
           "file": "eec6db306123d35d.jpg",
           "width": 800,
