@@ -1,5 +1,5 @@
 {
-  "revision": "f2e641a87107c3c4fab9918addede23386ce2710",
+  "revision": "13319ccc7a610fb0e97c730e4de06b42dfcfdce5",
   "days": [
     {
       "date": "2027-01-02",
@@ -11,9 +11,29 @@
         {
           "title": "A cascade you can climb out of, cave streams that wind, longer drowned valleys",
           "text": "Swept into the white water at the foot of a cascade, you can now climb out onto either bank and scramble up beside it to the top. Down in the caves, a cavern's stream winds from side to side across its floor, its water and foam following each bend, and more swallow holes open into caverns than before. On chalk and other soft rock the drowned river valleys reach further inland, one of them about 800 m up between white cliffs, and the odd white chalk pillars beside a hillside spring's pool are gone. So far it is seen on two test islands by day; the banks are hard going among boulders, a cascade's sheet of water can still stand over its bank, the cave water meets the floor in a crisp line, and one cavern on one test island is no longer made. A new world is needed."
+        },
+        {
+          "title": "Clear far water and split firewood",
+          "text": "Look low across a big lake and the far water now shows the sky and the far shore, not a wall of pale upright streaks. A dropped load of firewood now lies as split pieces, bark on their backs and the grain along their faces. On market days the butcher's mutton is now drawn as joints, not flat red folds. So far it is seen on one lake and one dropped load on a test island by day in clear weather; the split faces read pale and new, and the mutton was added to the stall by a tester's aid."
         }
       ],
       "pictures": [
+        {
+          "file": "dab32d8ad0daa973.jpg",
+          "width": 1800,
+          "height": 620,
+          "alt": "A wide lake by day seen low from its shore, the far water smooth and blue with fine ripples up to a low far shore, no pale streaks across it, rounded stones seen through the clear shallows in front. Cropped above a pale patch in the shallows and at the left, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Clear far water and split firewood",
+          "caption": "A wide lake by day seen low from its shore, the far water smooth and blue with fine ripples up to a low far shore, no pale streaks across it, rounded stones seen through the clear shallows in front. Cropped above a pale patch in the shallows and at the left, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "d112974d1189937b.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "Six split pieces of firewood lying crossed in a small pile on wet mud beside puddles, each with a dark strip of bark along its back and pale wood on its split faces and ends, a few fallen leaves about. Taken by day from a little above, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Clear far water and split firewood",
+          "caption": "Six split pieces of firewood lying crossed in a small pile on wet mud beside puddles, each with a dark strip of bark along its back and pale wood on its split faces and ends, a few fallen leaves about. Taken by day from a little above, the screen's overlays hidden. Nobody is in the picture."
+        },
         {
           "file": "c343524bf6ebc0f2.jpg",
           "width": 1600,
