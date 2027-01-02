@@ -1,5 +1,5 @@
 {
-  "revision": "f821b672bf40de26b9d09c734ebf802600bf70a3",
+  "revision": "f2e641a87107c3c4fab9918addede23386ce2710",
   "days": [
     {
       "date": "2027-01-02",
@@ -7,6 +7,10 @@
         {
           "title": "Folded reed leaves, and rings on a spring pool",
           "text": "Look closely at a bulrush by a lake and each leaf now shows its shallow fold along the midrib: one half lighter, the other darker, with a crease down the middle, and the water reed's nearest leaves are folded the same way. Where a spring rises into a small pool, the wind's ripples are now calmed over the spring's head, so its slow rings spread across the water. In your own hand, the fingers now close round a crook's shank. So far it is seen on one reed bed and one spring pool by day in still air; the fold shows only on the nearest leaves and depends on the sun's side, the rings are as strong at every spring, and the woodward's bark is not yet drawn, as the game does not yet send it to players."
+        },
+        {
+          "title": "A cascade you can climb out of, cave streams that wind, longer drowned valleys",
+          "text": "Swept into the white water at the foot of a cascade, you can now climb out onto either bank and scramble up beside it to the top. Down in the caves, a cavern's stream winds from side to side across its floor, its water and foam following each bend, and more swallow holes open into caverns than before. On chalk and other soft rock the drowned river valleys reach further inland, one of them about 800 m up between white cliffs, and the odd white chalk pillars beside a hillside spring's pool are gone. So far it is seen on two test islands by day; the banks are hard going among boulders, a cascade's sheet of water can still stand over its bank, the cave water meets the floor in a crisp line, and one cavern on one test island is no longer made. A new world is needed."
         }
       ],
       "pictures": [
@@ -25,6 +29,30 @@
           "alt": "A small clear pool by day with bands of ripples spreading across its far half, the stony bed seen through the near water, grass and a mossy chalk outcrop on the bank beyond. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Folded reed leaves, spring rings, the crook in hand",
           "caption": "A small clear pool by day with bands of ripples spreading across its far half, the stony bed seen through the near water, grass and a mossy chalk outcrop on the bank beyond. Taken with a tester's camera, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "4d81e2017038c17b.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Calm sea water filling a narrow valley between two white chalk cliffs on a clear day, looking down it toward the sea, a grassy slope and a bare bank on the right. Taken standing in the water far up the valley, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Climbable heads, longer drowned valleys, cave streams",
+          "caption": "Calm sea water filling a narrow valley between two white chalk cliffs on a clear day, looking down it toward the sea, a grassy slope and a bare bank on the right. Taken standing in the water far up the valley, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "4524abb8ec2ab486.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A small still pool in long grass at the foot of a steep chalk slope on a clear day, with no chalk pillars beside it, the pale chalk bare with patches of turf and a lone bush, trees along the top and the slope's shadow across the near grass. Taken on foot, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Climbable heads, longer drowned valleys, cave streams",
+          "caption": "A small still pool in long grass at the foot of a steep chalk slope on a clear day, with no chalk pillars beside it, the pale chalk bare with patches of turf and a lone bush, trees along the top and the slope's shadow across the near grass. Taken on foot, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "ddd3d42874a2a34a.jpg",
+          "width": 1120,
+          "height": 630,
+          "alt": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Climbable heads, longer drowned valleys, cave streams",
+          "caption": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
