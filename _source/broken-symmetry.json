@@ -1,5 +1,5 @@
 {
-  "revision": "dc19d31cb3ee4572b907e2424b4e5d0d3fb03e01",
+  "revision": "74c882925ce9ce7871147f357cc694d0d51bfa03",
   "days": [
     {
       "date": "2027-01-01",
@@ -55,6 +55,10 @@
         {
           "title": "Stumps as wide as their trees, a grey hazel fold",
           "text": "Walk through the oak wood where the woodward fells and each stump is now as wide as the tree that stood there, round, in its own bark, with pale rings on its sawn top, where every stump had been the same small post. The shepherd's woven hurdles are now hazel's own grey-brown, a felled oak's new shoots rise from a stump of its old trunk, and a lake's still edge has a soft white line in place of short dashes. So far it is seen in one wood, one fold and at one lake by day; the lake's line is a little heavy from a distance, the wash's foam up a flat beach still smears into long ribbons, white dashes stay on the made ground by a lake's outlet, and an oak's new shoots still rise as a single rod."
+        },
+        {
+          "title": "Bark strips at the peeling, a spring pool welling",
+          "text": "Start peeling an oak with the barking iron and a strip of bark now lifts at the front and lies turned back over the bare wood, cinnamon side up, where the bark had stopped in a clean cut. The small pools where a spring rises are clearer toward the spring, over a pale sandy bed, and a crook you bend at a fire shows its hook in your own hand. So far it is seen on one oak and one spring pool by day; the strip lies flat and a little orange in full sun, the spring's slow rings are not seen, the hand holds the crook beside its shank rather than round it, and a crook not bent this session is still drawn straight."
         }
       ],
       "pictures": [
@@ -425,6 +429,30 @@
           "alt": "The inside corner of a fold of woven hurdles standing in grass and rushes at a wood's edge, its rods in hazel's grey-brown bark. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture.",
           "title": "A fold of grey hazel hurdles",
           "caption": "The inside corner of a fold of woven hurdles standing in grass and rushes at a wood's edge, its rods in hazel's grey-brown bark. Taken with a tester's camera by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "64f935316fc8c24d.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "A part-peeled oak stem lying on stony ground, pale bare wood to the left and its dark bark to the right, with one strip of bark turned back over the bare wood, its orange inner face up, and a small curl at the bark's front. Taken by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Bark strips at the peeling, a spring pool welling",
+          "caption": "A part-peeled oak stem lying on stony ground, pale bare wood to the left and its dark bark to the right, with one strip of bark turned back over the bare wood, its orange inner face up, and a small curl at the bark's front. Taken by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "12619265d24bb5f6.jpg",
+          "width": 1920,
+          "height": 1080,
+          "alt": "The same oak stem in the same frame as it was drawn before: the bark stops in a clean cut at the front of the peeling, with only a thin ring. Taken by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Bark strips at the peeling, a spring pool welling",
+          "caption": "The same oak stem in the same frame as it was drawn before: the bark stops in a clean cut at the front of the peeling, with only a thin ring. Taken by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "d757eeec9430ca3f.jpg",
+          "width": 1240,
+          "height": 1026,
+          "alt": "A small pool in rough grass where a spring rises, its water clearer and its bed pale and sandy on the side toward the spring. Taken by day, the screen's overlays hidden, cropped at both sides. Nobody is in the picture.",
+          "title": "Bark strips at the peeling, a spring pool welling",
+          "caption": "A small pool in rough grass where a spring rises, its water clearer and its bed pale and sandy on the side toward the spring. Taken by day, the screen's overlays hidden, cropped at both sides. Nobody is in the picture."
         }
       ]
     },
