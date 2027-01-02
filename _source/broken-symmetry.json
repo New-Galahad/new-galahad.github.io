@@ -1,5 +1,5 @@
 {
-  "revision": "dbeaf40bb3b63f4e86b7d077ec9ac250173c3f83",
+  "revision": "2889b1c7f3a34522aad7721602ee3bfa79111b82",
   "days": [
     {
       "date": "2027-01-02",
@@ -19,6 +19,10 @@
         {
           "title": "A town butcher, and the dyer's copper over its fire",
           "text": "A town that keeps sheep now has a butcher. The day before market day it buys a grown sheep from the largest flock, pays the keeper, and joints it at noon; the skins go to the tanner and the mutton is sold in the square. The town dyer keeps a stack of split firewood by its fire, can put alum or its own fires' ash into the bath to hold more shades, and now buys a copper kettle from the merchant and sets it on three stones over the fire, where the day's bath steams. So far it is seen on one test island; only sheep are slaughtered, the butcher's work is not yet drawn stroke by stroke and the mutton is drawn with stand-in shapes; only oak firewood was seen; the mordant changes no colour on screen yet; and the copper is bought in, not made in the town."
+        },
+        {
+          "title": "Reeds along the slow rivers, and a rim at a lake's outlet",
+          "text": "Wade into the quiet edge of a slow river now and you walk among reeds and bulrushes standing in the water, as they already stood in the lakes' shallow bays; a cascade or a fast creek keeps bare banks. Where a lake drains, a band of bare rock now runs along its shore either side of the outlet, cut by the creek's notch. So far it is seen on one river and one lake of a test island; the rim is about a metre high and reads mostly as pale rock, its creek ran dry in the summer it was seen, and how slow and how thick the reeds grow are start values."
         }
       ],
       "pictures": [
@@ -109,6 +113,22 @@
           "alt": "A hemp net hangs between two ash stakes across a channel, its floats riding the water.",
           "title": "The fisher's net",
           "caption": "A hemp net hangs between two ash stakes across a channel, its floats riding the water."
+        },
+        {
+          "file": "6b039b2804d831ca.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Tall green reeds with brown flower heads standing in the shallow edge of a slow green river in summer, a gravel bank and a strip of pale grit beside them, ferns and leafy woods behind and a snowy peak above. Seen from the water at eye height by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Reeds along slow rivers and rock lips at lake outlets",
+          "caption": "Tall green reeds with brown flower heads standing in the shallow edge of a slow green river in summer, a gravel bank and a strip of pale grit beside them, ferns and leafy woods behind and a snowy peak above. Seen from the water at eye height by day, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "4a2d77e50bff404d.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "Last year's pale straw reeds standing in the shallow margin of a green river under a low cut bank, bare early spring woods on the slope behind and faint streaks of rain in the upper right. Seen from the water at eye height by day, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "Reeds along slow rivers and rock lips at lake outlets",
+          "caption": "Last year's pale straw reeds standing in the shallow margin of a green river under a low cut bank, bare early spring woods on the slope behind and faint streaks of rain in the upper right. Seen from the water at eye height by day, the screen's overlays hidden. Nobody is in the picture."
         }
       ]
     },
