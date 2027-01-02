@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://newgalahad.com/devlog/broken-symmetry/2027-01-02/</loc>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/broken-symmetry/c343524bf6ebc0f2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/broken-symmetry/903734cbd12d07a9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://newgalahad.com/devlog/broken-symmetry/2027-01-01/</loc>
     <image:image>
       <image:loc>https://newgalahad.com/assets/broken-symmetry/88c43971aea558ea.jpg</image:loc>
@@ -1745,6 +1754,9 @@
   </url>
   <url>
     <loc>https://newgalahad.com/devlog/broken-symmetry/</loc>
+    <image:image>
+      <image:loc>https://newgalahad.com/assets/broken-symmetry/c343524bf6ebc0f2.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://newgalahad.com/assets/broken-symmetry/88c43971aea558ea.jpg</image:loc>
     </image:image>
