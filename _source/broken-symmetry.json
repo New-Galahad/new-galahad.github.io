@@ -1,5 +1,5 @@
 {
-  "revision": "13319ccc7a610fb0e97c730e4de06b42dfcfdce5",
+  "revision": "dbeaf40bb3b63f4e86b7d077ec9ac250173c3f83",
   "days": [
     {
       "date": "2027-01-02",
@@ -15,9 +15,37 @@
         {
           "title": "Clear far water and split firewood",
           "text": "Look low across a big lake and the far water now shows the sky and the far shore, not a wall of pale upright streaks. A dropped load of firewood now lies as split pieces, bark on their backs and the grain along their faces. On market days the butcher's mutton is now drawn as joints, not flat red folds. So far it is seen on one lake and one dropped load on a test island by day in clear weather; the split faces read pale and new, and the mutton was added to the stall by a tester's aid."
+        },
+        {
+          "title": "A town butcher, and the dyer's copper over its fire",
+          "text": "A town that keeps sheep now has a butcher. The day before market day it buys a grown sheep from the largest flock, pays the keeper, and joints it at noon; the skins go to the tanner and the mutton is sold in the square. The town dyer keeps a stack of split firewood by its fire, can put alum or its own fires' ash into the bath to hold more shades, and now buys a copper kettle from the merchant and sets it on three stones over the fire, where the day's bath steams. So far it is seen on one test island; only sheep are slaughtered, the butcher's work is not yet drawn stroke by stroke and the mutton is drawn with stand-in shapes; only oak firewood was seen; the mordant changes no colour on screen yet; and the copper is bought in, not made in the town."
         }
       ],
       "pictures": [
+        {
+          "file": "f41b49b97536db33.jpg",
+          "width": 1920,
+          "height": 840,
+          "alt": "A bellied copper kettle of hammered copper, its lower belly black with soot, set on three grey stones over a glowing fire, steam rising from the bath inside it. A wooden tub of water in the corner, a plank fence behind and the kettle's round shadow on the bare ground. Taken by day from a little above, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A town butcher, and the dyer's copper over its fire",
+          "caption": "A bellied copper kettle of hammered copper, its lower belly black with soot, set on three grey stones over a glowing fire, steam rising from the bath inside it. A wooden tub of water in the corner, a plank fence behind and the kettle's round shadow on the bare ground. Taken by day from a little above, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "0aa12bc7dfe59328.jpg",
+          "width": 810,
+          "height": 760,
+          "alt": "A small pile of split oak firewood on bare trodden ground, dark bark on the backs and pale split faces, one piece burning beside it with a tall flame, the rim of a wooden tub at the top. Taken by day from above, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A town butcher, and the dyer's copper over its fire",
+          "caption": "A small pile of split oak firewood on bare trodden ground, dark bark on the backs and pale split faces, one piece burning beside it with a tall flame, the rim of a wooden tub at the top. Taken by day from above, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "970a6d8374a876f9.jpg",
+          "width": 605,
+          "height": 660,
+          "alt": "Mutton for sale on market day, drawn for now as two plain red stand-in shapes on a linen cloth on sandy ground, with bits of straw about. Seen from above, the screen's overlays hidden. Nobody is in the picture.",
+          "title": "A town butcher, and the dyer's copper over its fire",
+          "caption": "Mutton for sale on market day, drawn for now as two plain red stand-in shapes on a linen cloth on sandy ground, with bits of straw about. Seen from above, the screen's overlays hidden. Nobody is in the picture."
+        },
         {
           "file": "dab32d8ad0daa973.jpg",
           "width": 1800,
@@ -73,6 +101,14 @@
           "alt": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture.",
           "title": "Climbable heads, longer drowned valleys, cave streams",
           "caption": "A cave stream winding across a cavern's stone floor in its shallow channel, flecks of white foam on the water, lit by a lamp. Taken from the tester's camera and cropped to the floor, the screen's overlays hidden. Nobody is in the picture."
+        },
+        {
+          "file": "aeae954aebb18254.jpg",
+          "width": 1600,
+          "height": 900,
+          "alt": "A hemp net hangs between two ash stakes across a channel, its floats riding the water.",
+          "title": "The fisher's net",
+          "caption": "A hemp net hangs between two ash stakes across a channel, its floats riding the water."
         }
       ]
     },
